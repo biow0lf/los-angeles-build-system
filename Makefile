@@ -23,6 +23,8 @@ PLATFORM := linux/amd64
 # it cleanly (not just a seed/placeholder) -- see BOOTSTRAP.md.
 PUBLISHED_REPO := https://pub-3a8f2e6595544a6a883e17caa4383bdd.r2.dev
 
+#PUBLISHED_REPO := /20261112
+
 # melange's own caches (fetched sources, downloaded apk packages) default to
 # paths that would land inside the --rm'd outer docker container's own
 # filesystem, not the bind-mounted $(CURDIR):/work -- so without pointing
@@ -103,6 +105,23 @@ build-package: build-builder-image
 		--cache-dir=$(CURDIR)/$(MELANGE_CACHE_DIR)/sources \
 		--apk-cache-dir=$(MELANGE_CACHE_DIR)/apk \
 		$(SOURCE_DIR_FLAG)
+
+bubble-build:
+	mkdir -p packages-out $(MELANGE_CACHE_DIR)/apk $(MELANGE_CACHE_DIR)/sources
+
+	melange build packages/$(PKG).yaml \
+		--arch $(ARCH) \
+		--runner=bubblewrap \
+		--repository-append=packages-out \
+		--repository-append=$(PUBLISHED_REPO) \
+		--keyring-append=keys/melange.rsa.pub \
+		--signing-key=keys/melange.rsa \
+		--out-dir=./packages-out \
+		--pipeline-dir=pipelines \
+		--cache-dir=$(CURDIR)/$(MELANGE_CACHE_DIR)/sources \
+		--apk-cache-dir=$(MELANGE_CACHE_DIR)/apk \
+		$(SOURCE_DIR_FLAG)
+
 
 # MERGE_SOURCE (optional): an existing APKINDEX.tar.gz whose entries get
 # merged in -- used by CI's incremental publish flow (build-packages.yml's

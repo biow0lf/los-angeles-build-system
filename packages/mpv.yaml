@@ -4,7 +4,7 @@
 package:
   name: mpv
   version: 0.42.0
-  epoch: 0
+  epoch: 1
   description: "Media player"
   url: https://github.com/mpv-player/mpv
   copyright:
@@ -22,12 +22,15 @@ environment:
       - alsa-lib-dev
       - libdrm-dev
       - pipewire-dev
+      - pulseaudio-dev
       - libdisplay-info-dev
+      - mesa-dev
       - mesa-gbm
       - wayland-dev
       - wayland-protocols-dev
       - libva-dev
       - python-3.13
+      - libxfixes-dev
 
 pipeline:
   - uses: fetch
@@ -42,3 +45,12 @@ pipeline:
   - uses: meson/install
 
   - uses: strip
+
+subpackages:
+  - name: mpv-dev
+    pipeline:
+      - uses: split/dev
+    dependencies:
+      runtime:
+        - mpv=${{package.full-version}}
+    description: "Media player (dev files)"

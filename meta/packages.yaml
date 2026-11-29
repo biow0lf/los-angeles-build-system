@@ -1,5 +1,14 @@
 packages:
   - glad
+  - physfs
+  - sdl2_image
+  - supertux
+  - glm
+  - cutefish-toolkit
+  - cutefish-framework
+  - cutefish-core
+  - cutefish-compositor
+  - cutefish-filemanager
   - alsa-firmware
   - alsa-oss
   - alsa-ucm-conf

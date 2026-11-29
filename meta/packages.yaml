@@ -9,6 +9,7 @@ packages:
   - cutefish-core
   - cutefish-compositor
   - cutefish-filemanager
+  - cutefish-icons
   - alsa-firmware
   - alsa-oss
   - alsa-ucm-conf

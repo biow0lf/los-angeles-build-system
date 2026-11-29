@@ -1,0 +1,57 @@
+# SPDX-FileCopyrightText: 2026 Igor Zubkov <igor.zubkov@gmail.com>
+# SPDX-License-Identifier: MIT
+
+package:
+  name: openal
+  version: 1.25.2
+  epoch: 0
+  description: "Cross-platform 3D audio library, software implementation"
+  url: https://github.com/kcat/openal-soft
+  copyright:
+    - license: LGPL-2.0-or-later
+
+environment:
+  contents:
+    packages:
+      - build-base
+      - busybox
+      - alsa-lib-dev
+      - pulseaudio-dev
+      - pipewire-dev
+      - dbus-dev
+      - git
+      - zlib-dev
+      - jack-dev
+      - cmake
+      - ninja-build
+
+pipeline:
+  - uses: fetch
+    with:
+      uri: https://github.com/kcat/openal-soft/archive/refs/tags/1.25.2.tar.gz
+      expected-sha256: fb27e5839aa11f0e5b9d33756965291fad5d6909ab928ea1f796f4a1a6877894
+
+  - runs: |
+      cmake -B output -G Ninja \
+        -DCMAKE_MAKE_PROGRAM="/usr/lib/ninja-build/bin/ninja" \
+        -DCMAKE_INSTALL_PREFIX=/usr \
+        -DCMAKE_INSTALL_LIBDIR=lib \
+        -DCMAKE_BUILD_TYPE=Release \
+        -DCMAKE_VERBOSE_MAKEFILE=ON
+
+  - runs: |
+      VERBOSE=1 cmake --build output
+
+  - runs: |
+      DESTDIR="${{targets.contextdir}}" cmake --install output
+
+  - uses: strip
+
+subpackages:
+  - name: openal-dev
+    pipeline:
+      - uses: split/dev
+    dependencies:
+      runtime:
+        - openal=${{package.full-version}}
+    description: openal dev

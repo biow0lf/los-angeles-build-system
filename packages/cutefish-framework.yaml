@@ -1,0 +1,62 @@
+# SPDX-FileCopyrightText: 2026 Igor Zubkov <igor.zubkov@gmail.com>
+# SPDX-License-Identifier: MIT
+
+package:
+  name: cutefish-framework
+  version: 0.1
+  epoch: 0
+  description: "Shared system APIs for Cutefish components and applications"
+  url: https://github.com/cutefishos/cutefish-framework
+  copyright:
+    - license: BSD-3
+
+environment:
+  contents:
+    packages:
+      - build-base
+      - busybox
+      - bash
+      - curl
+      - cutefish-toolkit-dev
+      - gtest-dev
+      - pipewire-dev
+      - wireplumber
+      - systemd-dev
+      - dbus
+      - icu-dev
+      - libpng-dev
+      - fontconfig-dev
+      - freetype-dev
+      - harfbuzz-dev
+      - lcms2-dev
+      - openjpeg-dev
+      - libjpeg-turbo-dev
+      - highway-dev
+      - abseil-cpp-20250127-dev
+
+pipeline:
+  - uses: git-checkout
+    with:
+      repository: https://github.com/cutefishos/cutefish-framework
+      depth: -1
+      expected-commit: c738f9b2bc5d6e58b0ff0d79b7269daa32602aeb
+
+  - runs: |
+      scripts/fetch-pdfium.sh
+
+  - uses: cmake/configure
+
+  - uses: cmake/build
+
+  - uses: cmake/install
+
+  - uses: strip
+
+subpackages:
+  - name: cutefish-framework-dev
+    pipeline:
+      - uses: split/dev
+    dependencies:
+      runtime:
+        - cutefish-framework=${{package.full-version}}
+    description: cutefish-framework dev

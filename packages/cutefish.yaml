@@ -4,7 +4,7 @@
 package:
   name: cutefish
   version: 0.0.0
-  epoch: 2
+  epoch: 3
   description: "Cutefish OS meta package"
   dependencies:
     runtime:
@@ -15,6 +15,7 @@ package:
       - cutefish-filemanager
       - cutefish-icons
       - cutefish-wallpapers
+      - cutefish-settings
 
 environment:
   contents:

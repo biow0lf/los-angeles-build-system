@@ -4,7 +4,7 @@
 package:
   name: supertux
   version: 0.7.0.1
-  epoch: 0
+  epoch: 1
   description: "SuperTux (game)"
   url: https://github.com/SuperTux/supertux
   copyright:
@@ -26,6 +26,7 @@ environment:
       - libogg-dev
       - libvorbis-dev
       - curl-dev
+      - glew-dev
 
 pipeline:
   - uses: fetch
@@ -34,6 +35,10 @@ pipeline:
       expected-sha256: c3a3813bc57b8267960e4fcc33afe5f5cb468abe2a288fe58da4f288d0d7442c
 
   - uses: cmake/configure
+    with:
+      opts: |
+        -DINSTALL_SUBDIR_BIN=bin \
+        -DENABLE_DISCORD=ON
 
   - uses: cmake/build
 

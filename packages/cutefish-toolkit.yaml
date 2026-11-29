@@ -4,7 +4,7 @@
 package:
   name: cutefish-toolkit
   version: 0.1
-  epoch: 0
+  epoch: 1
   description: "The UI toolkit of the Cutefish desktop"
   url: https://github.com/cutefishos/cutefish-toolkit
   copyright:
@@ -48,3 +48,12 @@ pipeline:
   - uses: cmake/install
 
   - uses: strip
+
+subpackages:
+  - name: cutefish-toolkit-dev
+    pipeline:
+      - uses: split/dev
+    dependencies:
+      runtime:
+        - cutefish-toolkit=${{package.full-version}}
+    description: cutefish-toolkit dev

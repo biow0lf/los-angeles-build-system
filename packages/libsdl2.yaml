@@ -28,6 +28,8 @@ environment:
       - dbus-dev
       - systemd-dev
       - libxkbcommon-dev
+      - libxext-dev
+      - libxi-dev
 
 pipeline:
   - uses: git-checkout

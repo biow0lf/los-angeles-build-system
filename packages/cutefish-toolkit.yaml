@@ -1,0 +1,50 @@
+# SPDX-FileCopyrightText: 2026 Igor Zubkov <igor.zubkov@gmail.com>
+# SPDX-License-Identifier: MIT
+
+package:
+  name: cutefish-toolkit
+  version: 0.1
+  epoch: 0
+  description: "The UI toolkit of the Cutefish desktop"
+  url: https://github.com/cutefishos/cutefish-toolkit
+  copyright:
+    - license: BSD-3
+
+environment:
+  contents:
+    packages:
+      - build-base
+      - busybox
+      - bash
+      - python-3.13
+      - wayland-dev
+      - wayland-protocols-dev
+      - libglvnd-dev
+      - fontconfig-dev
+      - libxkbcommon-dev
+      - systemd-dev
+      - icu-dev
+      - libwebp-dev
+      - tiff-dev
+      - libheif-dev
+      - libjxl-dev
+      - harfbuzz-dev
+      - clang-22
+
+pipeline:
+  - uses: git-checkout
+    with:
+      repository: https://github.com/cutefishos/cutefish-toolkit
+      depth: -1
+      expected-commit: 99bbba3763f9ea76dceecdacebfa909d8fdab2d2
+
+  - runs: |
+      scripts/fetch-skia.sh
+
+  - uses: cmake/configure
+
+  - uses: cmake/build
+
+  - uses: cmake/install
+
+  - uses: strip

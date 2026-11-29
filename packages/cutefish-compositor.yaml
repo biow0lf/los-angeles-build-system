@@ -1,0 +1,47 @@
+# SPDX-FileCopyrightText: 2026 Igor Zubkov <igor.zubkov@gmail.com>
+# SPDX-License-Identifier: MIT
+
+package:
+  name: cutefish-compositor
+  version: 0.1
+  epoch: 0
+  description: "The Cutefish Wayland compositor"
+  url: https://github.com/cutefishos/cutefish-compositor
+  copyright:
+    - license: BSD-3, APSL
+
+environment:
+  contents:
+    packages:
+      - build-base
+      - busybox
+      - cutefish-toolkit-dev
+      - cutefish-framework-dev
+      - harfbuzz-dev
+      - freetype-dev
+      - fontconfig-dev
+      - icu-dev
+      - wayland-dev
+      - wayland-protocols-dev
+      - seatd-dev
+      - libdrm-dev
+      - mesa-dev
+      - libxkbcommon-dev
+      - libinput-dev
+      - linux-pam-dev
+      - pipewire-dev
+
+pipeline:
+  - uses: git-checkout
+    with:
+      repository: https://github.com/cutefishos/cutefish-compositor
+      depth: -1
+      expected-commit: 1c0a07717e147d625dcd5cc7014a6af329006dcd
+
+  - uses: cmake/configure
+
+  - uses: cmake/build
+
+  - uses: cmake/install
+
+  - uses: strip

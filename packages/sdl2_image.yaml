@@ -1,0 +1,46 @@
+# SPDX-FileCopyrightText: 2026 Igor Zubkov <igor.zubkov@gmail.com>
+# SPDX-License-Identifier: MIT
+
+package:
+  name: sdl2_image
+  version: 2.8.12
+  epoch: 0
+  description: "Image decoding for many popular formats for Simple Directmedia Layer"
+  url: https://github.com/libsdl-org/SDL_image
+  copyright:
+    - license: Zlib
+
+environment:
+  contents:
+    packages:
+      - build-base
+      - busybox
+      - libsdl2-dev
+      - file
+      - libavif-dev
+      - libjxl-dev
+      - tiff-dev
+      - libwebp-dev
+
+pipeline:
+  - uses: fetch
+    with:
+      uri: https://github.com/libsdl-org/SDL_image/releases/download/release-2.8.12/SDL2_image-2.8.12.tar.gz
+      expected-sha256: 393f5efb50536ec13ca4f4affb69cc9966d3c3f969e6c5e701faddf9f9785381
+
+  - uses: autoconf/configure
+
+  - uses: autoconf/make
+
+  - uses: autoconf/make-install
+
+  - uses: strip
+
+subpackages:
+  - name: sdl2_image-dev
+    pipeline:
+      - uses: split/dev
+    dependencies:
+      runtime:
+        - sdl2_image=${{package.full-version}}
+    description: sdl2_image dev

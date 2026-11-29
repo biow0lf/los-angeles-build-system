@@ -26,6 +26,7 @@ environment:
       - seatd-dev
       - libdrm-dev
       - mesa-dev
+      - mesa-gbm
       - libxkbcommon-dev
       - libinput-dev
       - linux-pam-dev

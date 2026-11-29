@@ -1,0 +1,42 @@
+# SPDX-FileCopyrightText: 2026 Igor Zubkov <igor.zubkov@gmail.com>
+# SPDX-License-Identifier: MIT
+
+package:
+  name: supertux
+  version: 0.7.0.1
+  epoch: 0
+  description: "SuperTux (game)"
+  url: https://github.com/SuperTux/supertux
+  copyright:
+    - license: "GPLv3"
+
+environment:
+  contents:
+    packages:
+      - build-base
+      - busybox
+      - libpng-dev
+      - physfs-dev
+      - fmt-dev
+      - glm
+      - freetype-dev
+      - libsdl2-dev
+      - sdl2_image-dev
+      - openal-dev
+      - libogg-dev
+      - libvorbis-dev
+      - curl-dev
+
+pipeline:
+  - uses: fetch
+    with:
+      uri: https://github.com/SuperTux/supertux/releases/download/v${{package.version}}/SuperTux-v${{package.version}}-Source.tar.gz
+      expected-sha256: c3a3813bc57b8267960e4fcc33afe5f5cb468abe2a288fe58da4f288d0d7442c
+
+  - uses: cmake/configure
+
+  - uses: cmake/build
+
+  - uses: cmake/install
+
+  - uses: strip

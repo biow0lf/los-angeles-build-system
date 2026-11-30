@@ -4,7 +4,7 @@
 package:
   name: cutefish
   version: 0.0.0
-  epoch: 4
+  epoch: 5
   description: "Cutefish OS meta package"
   dependencies:
     runtime:
@@ -21,7 +21,7 @@ package:
       # - cutefish-dm
       # - cutefish-qt-plugins
       # - cutefish-text-editor
-      # - cutefish-video-player
+      - cutefish-video-player
       # - cutefish-calendar
       # - cutefish-calculator
       # - cutefish-clock

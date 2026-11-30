@@ -21,6 +21,8 @@ environment:
       - systemd-dev
       - gettext-dev
       - gtk-doc
+      - gobject-introspection-dev
+      - glib-gir
 
 pipeline:
   - uses: fetch

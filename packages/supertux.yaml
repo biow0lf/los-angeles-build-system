@@ -4,7 +4,7 @@
 package:
   name: supertux
   version: 0.7.0.1
-  epoch: 1
+  epoch: 2
   description: "SuperTux (game)"
   url: https://github.com/SuperTux/supertux
   copyright:
@@ -27,6 +27,7 @@ environment:
       - libvorbis-dev
       - curl-dev
       - glew-dev
+      - gtest-dev
 
 pipeline:
   - uses: fetch

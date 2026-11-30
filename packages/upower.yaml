@@ -1,0 +1,38 @@
+# SPDX-FileCopyrightText: 2026 Igor Zubkov <igor.zubkov@gmail.com>
+# SPDX-License-Identifier: MIT
+
+package:
+  name: upower
+  version: 1.91.5
+  epoch: 0
+  description: "Abstraction for enumerating power devices, listening to device events and querying history and statistics"
+  url: https://gitlab.freedesktop.org/upower/upower/
+  copyright:
+    - license: GPL-2.0-or-later
+
+environment:
+  contents:
+    packages:
+      - build-base
+      - busybox
+      - glib-dev
+      - libgudev-dev
+      - polkit-dev
+      - systemd-dev
+      - gettext-dev
+      - gtk-doc
+
+pipeline:
+  - uses: fetch
+    with:
+      uri: https://gitlab.freedesktop.org/upower/upower/-/archive/v1.91.5/upower-v1.91.5.tar.bz2
+      expected-sha256: c465a1c7fc05d00ac2bc7321c19b9b7e479410d8392bd7eb3e714275729629fd
+
+  - uses: meson/configure
+
+  - uses: meson/compile
+
+  - uses: meson/install
+
+  - uses: strip
+

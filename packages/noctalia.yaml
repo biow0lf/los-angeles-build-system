@@ -4,11 +4,15 @@
 package:
   name: noctalia
   version: 5.6.0
-  epoch: 0
+  epoch: 1
   description: "A sleek, customizable desktop shell crafted for Wayland"
   url: https://noctalia.dev/
   copyright:
     - license: "MIT"
+  dependencies:
+    runtime:
+      - sound-theme-freedesktop
+      - upower
 
 environment:
   contents:

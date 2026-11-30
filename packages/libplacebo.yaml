@@ -4,7 +4,7 @@
 package:
   name: libplacebo
   version: 7.387.0
-  epoch: 0
+  epoch: 1
   description: "Reusable library for GPU-accelerated video/image rendering primitives"
   url: https://github.com/haasn/libplacebo
   copyright:
@@ -20,9 +20,13 @@ environment:
       - vulkan-headers-dev
       - glslang-dev
       - libsdl2-dev
+      - sdl2_image-dev
       - python-3.13
       - py3.13-jinja2
       - ffmpeg-9.0-dev
+      - lcms2-dev
+      - xxhash-dev
+      - libglvnd-dev
 
 pipeline:
   - uses: fetch

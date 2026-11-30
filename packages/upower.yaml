@@ -36,3 +36,12 @@ pipeline:
 
   - uses: strip
 
+subpackages:
+  - name: upower-dev
+    pipeline:
+      - uses: split/dev
+    dependencies:
+      runtime:
+        - upower=${{package.full-version}}
+    description: upower dev
+

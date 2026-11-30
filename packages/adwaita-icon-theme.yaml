@@ -1,0 +1,33 @@
+# SPDX-FileCopyrightText: 2026 Igor Zubkov <igor.zubkov@gmail.com>
+# SPDX-License-Identifier: MIT
+
+package:
+  name: adwaita-icon-theme
+  version: 51.0
+  epoch: 0
+  description: "Adwaita icon theme"
+  url: https://download.gnome.org/sources/adwaita-icon-theme/
+  copyright:
+    - license: CC-BY-SA-3.0 OR LGPL-3.0-only
+
+environment:
+  contents:
+    packages:
+      - build-base
+      - busybox
+      - gtk-4
+
+pipeline:
+  - uses: fetch
+    with:
+      uri: https://download.gnome.org/sources/adwaita-icon-theme/51/adwaita-icon-theme-51.0.tar.xz
+      expected-sha256: ba561cf3c96305a47179fa5605856ad695c9238ea07f7093aebd9ba80c4e323b
+
+  - uses: meson/configure
+
+  - uses: meson/compile
+
+  - uses: meson/install
+
+  - uses: strip
+

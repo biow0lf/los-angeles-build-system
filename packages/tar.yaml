@@ -4,7 +4,7 @@
 package:
   name: tar
   version: 1.35
-  epoch: 0
+  epoch: 1
   description: Utility used to store, backup, and transport files
   url: https://www.gnu.org/software/tar/
   copyright:
@@ -17,6 +17,7 @@ environment:
       - busybox
       - acl-dev
       - gettext-dev
+      - libselinux-dev
   environment:
     FORCE_UNSAFE_CONFIGURE: 1 # Disable warning
 
@@ -35,6 +36,9 @@ pipeline:
   # 2026/12/01 11:57:21 WARN configure: WARNING: libacl development library was not found or not usable.
   # 2026/12/01 11:57:21 WARN configure: WARNING: GNU tar will be built without ACL support.
   - uses: autoconf/configure
+    with:
+      opts: |
+        --disable-silent-rules
 
   - uses: autoconf/make
 

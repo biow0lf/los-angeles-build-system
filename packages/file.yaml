@@ -1,0 +1,55 @@
+# SPDX-FileCopyrightText: 2026 Igor Zubkov <igor.zubkov@gmail.com>
+# SPDX-License-Identifier: MIT
+
+package:
+  name: file
+  version: 5.48
+  epoch: 3
+  description: File type identification utility
+  url: https://astron.com/pub/file/
+  copyright:
+    - license: BSD-2-Clause
+
+environment:
+  contents:
+    packages:
+      - build-base
+      - busybox
+      - zlib-dev
+      - xz-dev
+      - zstd-dev
+      - bzip2-dev
+      - libseccomp-dev
+
+pipeline:
+  - uses: fetch
+    with:
+      uri: https://astron.com/pub/file/file-${{package.version}}.tar.gz
+      expected-sha256: ed14656883b23a364b4057c05595d93252da9bc473d30106519519d0da141283
+
+  # 2026/12/01 20:30:47 INFO checking for LZ_decompress_open in -llz... no
+  # 2026/12/01 20:30:48 INFO checking for lrzip_new in -llrzip... no
+  - uses: autoconf/configure
+    with:
+      opts: |
+        --disable-silent-rules \
+        --enable-fsect-man5
+
+  - uses: autoconf/make
+
+  - name: make check
+    runs: |
+      make check
+
+  - uses: autoconf/make-install
+
+  - uses: strip
+
+subpackages:
+  - name: file-dev
+    pipeline:
+      - uses: split/dev
+    dependencies:
+      runtime:
+        - file=${{package.full-version}}
+    description: file dev

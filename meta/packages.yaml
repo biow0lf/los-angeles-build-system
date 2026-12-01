@@ -3,6 +3,7 @@ packages:
   - make
   - m4
   - man-pages
+  - sed
 
   # - glad
   # - physfs

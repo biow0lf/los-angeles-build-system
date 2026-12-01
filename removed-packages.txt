@@ -1,0 +1,7 @@
+gnutar
+gnutar-doc
+gnutar-rmt
+libmagic-dev
+libmagic
+file-doc
+

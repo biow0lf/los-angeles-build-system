@@ -2,6 +2,7 @@ packages:
   - tar
   - make
   - m4
+  - man-pages
 
   # - glad
   # - physfs

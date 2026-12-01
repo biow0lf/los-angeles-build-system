@@ -3,7 +3,7 @@
 
 package:
   name: iana-etc
-  version: 20261022
+  version: 20261124
   epoch: 0
   description: "/etc/protocols and /etc/services files from IANA's Assigned Internet Protocol Numbers"
   url: https://github.com/Mic92/iana-etc/
@@ -14,15 +14,12 @@ environment:
   contents:
     packages:
       - busybox
-      - wolfi-baselayout
 
 pipeline:
   - uses: fetch
     with:
-      uri: https://github.com/Mic92/iana-etc/releases/download/20261022/iana-etc-20261022.tar.gz
-      expected-sha256: 8ea9429c691634056ad8c292cf94df8e4cc5e828dceef658490bcbab132dee7c
+      uri: https://github.com/Mic92/iana-etc/releases/download/${{package.version}}/iana-etc-${{package.version}}.tar.gz
+      expected-sha256: 33eb4ed9228137b781ae7735e91c6360c9691788194856b7b18c5c4dc1a3c219
 
   - runs: |
-      mkdir -p "${{targets.destdir}}/etc"
-
-      install -m 644 services protocols "${{targets.destdir}}/etc"
+      install -Dm644 services protocols -t "${{targets.destdir}}/etc"

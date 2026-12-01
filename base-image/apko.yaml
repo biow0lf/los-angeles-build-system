@@ -17,7 +17,7 @@ contents:
     - bash-binsh
     - coreutils
     - posix-libc-utils
-    - gnutar
+    - tar
     - gawk
     - grep
     - gzip

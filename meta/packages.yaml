@@ -5,6 +5,7 @@ packages:
   - man-pages
   - sed
   - iana-etc
+  - file
 
   # - glad
   # - physfs
@@ -72,7 +73,6 @@ packages:
   # - hyprutils
   # - hyprwayland-scanner
   # - hyprwire
-  # - iana-etc
   # - kanshi
   # - labwc
   # - lib32-zlib
@@ -100,7 +100,6 @@ packages:
   # - los-angeles-linux-base
   # - los-angeles-linux-release
   # - lowdown
-  # - man-pages
   # - mangowm
   # - mcfly
   # - md4c

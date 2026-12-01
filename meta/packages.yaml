@@ -6,6 +6,7 @@ packages:
   - sed
   - iana-etc
   - file
+  - gzip
 
   # - glad
   # - physfs

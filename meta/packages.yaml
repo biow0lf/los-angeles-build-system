@@ -1,6 +1,7 @@
 packages:
   - tar
   - make
+  - m4
 
   # - glad
   # - physfs

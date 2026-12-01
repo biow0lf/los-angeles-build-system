@@ -4,6 +4,7 @@ packages:
   - m4
   - man-pages
   - sed
+  - iana-etc
 
   # - glad
   # - physfs

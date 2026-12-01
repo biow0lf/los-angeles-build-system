@@ -33,8 +33,6 @@ pipeline:
       patches: |
         tar-1.35-acl_fix-1.patch
 
-  # 2026/12/01 11:57:21 WARN configure: WARNING: libacl development library was not found or not usable.
-  # 2026/12/01 11:57:21 WARN configure: WARNING: GNU tar will be built without ACL support.
   - uses: autoconf/configure
     with:
       opts: |

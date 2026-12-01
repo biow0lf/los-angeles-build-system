@@ -1,149 +1,155 @@
 packages:
-  - glad
-  - physfs
-  - sdl2_image
-  - supertux
-  - glm
-  - cutefish-toolkit
-  - cutefish-framework
-  - cutefish-core
-  - cutefish-compositor
-  - cutefish-filemanager
-  - cutefish-icons
-  - alsa-firmware
-  - alsa-oss
-  - alsa-ucm-conf
-  - aquamarine
-  - calamares
-  - cliamp
-  - concord
-  - dbus-broker
-  - dejagnu
-  - difi
-  - directx-headers
-  - dos2unix
-  - dracut
-  - dust
-  - dysk
-  - edgepad
-  - efibootmgr
-  - efivar
-  - elementary-wallpapers
-  - exo
-  - expect
-  - fast_float
-  - fwupd
-  - garcon
-  - greetd
-  - grub
-  - gst-plugins-bad
-  - gst-plugins-base
-  - gst-plugins-good
-  - gstreamer
-  - gtk-layer-shell
-  - hyprcursor
-  - hyprgraphics
-  - hypridle
-  - hyprland
-  - hyprland-protocols
-  - hyprland-qt-support
-  - hyprlang
-  - hyprlauncher
-  - hyprlock
-  - hyprpaper
-  - hyprpicker
-  - hyprpolkitagent
-  - hyprpwcenter
-  - hyprqt6engine
-  - hyprshutdown
-  - hyprsunset
-  - hyprsysteminfo
-  - hyprtoolkit
-  - hyprutils
-  - hyprwayland-scanner
-  - hyprwire
-  - iana-etc
-  - kanshi
-  - labwc
-  - lib32-zlib
-  - libao
-  - libcanberra
-  - libdisplay-info
-  - libdrm
-  - libei
-  - libgudev
-  - libliftoff
-  - libmbim
-  - libndp
-  - libplacebo
-  - libqalculate
-  - libqmi
-  - libqrtr-glib
-  - libsfdo
-  - libxfce4ui
-  - libxfce4util
-  - linux-firmware
-  - linux-headers
-  - linux-zen
-  - llvm-22-spirv
-  - llvm-23-spirv
-  - los-angeles-linux-base
-  - los-angeles-linux-release
-  - lowdown
-  - man-pages
-  - mangowm
-  - mcfly
-  - md4c
-  - mesa
-  - mobile-broadband-provider-info
-  - modemmanager
-  - moor
-  - mpg123
-  - mpv
-  - muparser
-  - neohtop
-  - nettle-3
-  - networkmanager
-  - noctalia
-  - noctalia-greeter
-  - onefetch
-  - paprefs
-  - pavucontrol
-  - po4a
-  - procps-ng
-  - quickshell
-  - scenefx
-  - sdbus-cpp
-  - seatd
-  - simdutf
-  - slk
-  - sound-theme-freedesktop
-  - squashfs-tools
-  - stb
-  - stb_image_resize
-  - the_silver_searcher
-  - tomlplusplus
-  - ttf-jetbrains-mono
-  - umbriel
-  - unfriendly-devtools
-  - unfriendly-keys
-  - venus-protocol
-  - vibez
-  - vlc
-  - vorbis-tools
-  - vte
-  - which
-  - wireplumber
-  - wlopm
-  - wlr-randr
-  - wlroots
-  - wpa_supplicant
-  - xcb-util-errors
-  - xdg-desktop-portal-hyprland
-  - xdg-desktop-portal-umbriel
-  - xfce-base-meta
-  - xfce4-terminal
-  - xfconf
-  - xwayland
-  - yt-dlp
-  - zlib
+  - tar
+  - make
+
+  # - glad
+  # - physfs
+  # - sdl2_image
+  # - supertux
+  # - glm
+  # - lzfse
+  # - cutefish-toolkit
+  # - cutefish-framework
+  # - cutefish-core
+  # - cutefish-compositor
+  # - cutefish-filemanager
+  # - cutefish-icons
+  # - cutefish-wallpapers
+  # - cutefish-settings
+  # - alsa-firmware
+  # - alsa-oss
+  # - alsa-ucm-conf
+  # - aquamarine
+  # - calamares
+  # - cliamp
+  # - concord
+  # - dbus-broker
+  # - dejagnu
+  # - difi
+  # - directx-headers
+  # - dos2unix
+  # - dracut
+  # - dust
+  # - dysk
+  # - edgepad
+  # - efibootmgr
+  # - efivar
+  # - elementary-wallpapers
+  # - exo
+  # - expect
+  # - fast_float
+  # - fwupd
+  # - garcon
+  # - greetd
+  # - grub
+  # - gst-plugins-bad
+  # - gst-plugins-base
+  # - gst-plugins-good
+  # - gstreamer
+  # - gtk-layer-shell
+  # - hyprcursor
+  # - hyprgraphics
+  # - hypridle
+  # - hyprland
+  # - hyprland-protocols
+  # - hyprland-qt-support
+  # - hyprlang
+  # - hyprlauncher
+  # - hyprlock
+  # - hyprpaper
+  # - hyprpicker
+  # - hyprpolkitagent
+  # - hyprpwcenter
+  # - hyprqt6engine
+  # - hyprshutdown
+  # - hyprsunset
+  # - hyprsysteminfo
+  # - hyprtoolkit
+  # - hyprutils
+  # - hyprwayland-scanner
+  # - hyprwire
+  # - iana-etc
+  # - kanshi
+  # - labwc
+  # - lib32-zlib
+  # - libao
+  # - libcanberra
+  # - libdisplay-info
+  # - libdrm
+  # - libei
+  # - libgudev
+  # - libliftoff
+  # - libmbim
+  # - libndp
+  # - libplacebo
+  # - libqalculate
+  # - libqmi
+  # - libqrtr-glib
+  # - libsfdo
+  # - libxfce4ui
+  # - libxfce4util
+  # - linux-firmware
+  # - linux-headers
+  # - linux-zen
+  # - llvm-22-spirv
+  # - llvm-23-spirv
+  # - los-angeles-linux-base
+  # - los-angeles-linux-release
+  # - lowdown
+  # - man-pages
+  # - mangowm
+  # - mcfly
+  # - md4c
+  # - mesa
+  # - mobile-broadband-provider-info
+  # - modemmanager
+  # - moor
+  # - mpg123
+  # - mpv
+  # - muparser
+  # - neohtop
+  # - nettle-3
+  # - networkmanager
+  # - noctalia
+  # - noctalia-greeter
+  # - onefetch
+  # - paprefs
+  # - pavucontrol
+  # - po4a
+  # - procps-ng
+  # - quickshell
+  # - scenefx
+  # - sdbus-cpp
+  # - seatd
+  # - simdutf
+  # - slk
+  # - sound-theme-freedesktop
+  # - squashfs-tools
+  # - stb
+  # - stb_image_resize
+  # - the_silver_searcher
+  # - tomlplusplus
+  # - ttf-jetbrains-mono
+  # - umbriel
+  # - unfriendly-devtools
+  # - unfriendly-keys
+  # - venus-protocol
+  # - vibez
+  # - vlc
+  # - vorbis-tools
+  # - vte
+  # - which
+  # - wireplumber
+  # - wlopm
+  # - wlr-randr
+  # - wlroots
+  # - wpa_supplicant
+  # - xcb-util-errors
+  # - xdg-desktop-portal-hyprland
+  # - xdg-desktop-portal-umbriel
+  # - xfce-base-meta
+  # - xfce4-terminal
+  # - xfconf
+  # - xwayland
+  # - yt-dlp
+  # - zlib

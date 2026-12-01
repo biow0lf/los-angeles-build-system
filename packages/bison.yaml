@@ -1,0 +1,46 @@
+# SPDX-FileCopyrightText: 2026 Igor Zubkov <igor.zubkov@gmail.com>
+# SPDX-License-Identifier: MIT
+
+package:
+  name: bison
+  version: 3.8.2
+  epoch: 65
+  description: The GNU general-purpose parser generator
+  url: https://www.gnu.org/software/bison/
+  copyright:
+    - license: GPL-3.0-or-later
+  dependencies:
+    runtime:
+      - m4
+
+environment:
+  contents:
+    packages:
+      - build-base
+      - busybox
+      - gettext-dev
+
+pipeline:
+  - uses: fetch
+    with:
+      uri: https://ftp.gnu.org/gnu/bison/bison-${{package.version}}.tar.gz
+      expected-sha256: 06c9e13bdf7eb24d4ceb6b59205a4f67c2c7e7213119644430fe82fbd14a0abb
+
+  # 2026/12/01 22:40:11 WARN configure: WARNING: bypassing lex because flex is required
+  # 2026/12/01 22:42:53 INFO checking for readline... no
+  # 2026/12/01 22:42:54 INFO checking for readline/readline.h... no
+  # 2026/12/01 22:42:54 INFO checking for readline/history.h... no
+  - uses: autoconf/configure
+    with:
+      opts: |
+        --disable-silent-rules
+
+  - uses: autoconf/make
+
+  - name: "make check"
+    runs: |
+      make check
+
+  - uses: autoconf/make-install
+
+  - uses: strip

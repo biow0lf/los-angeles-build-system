@@ -10,3 +10,5 @@ gzip-doc
 sed-doc
 m4-doc
 make-doc
+gawk-doc
+gawk-lang

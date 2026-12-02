@@ -8,6 +8,8 @@ apk add plymouth
 
 ## Configuration
 
+Add plymouth files to initrd:
+
 ```shell
 dracut -f --regenerate-all
 ```

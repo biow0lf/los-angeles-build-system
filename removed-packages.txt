@@ -4,4 +4,9 @@ gnutar-rmt
 libmagic-dev
 libmagic
 file-doc
-
+bison-doc
+bison-lang
+gzip-doc
+sed-doc
+m4-doc
+make-doc

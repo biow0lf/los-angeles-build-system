@@ -1,0 +1,13 @@
+diff -urN plymouth-26.134.222.orig/scripts/generate-version.sh plymouth-26.134.222/scripts/generate-version.sh
+--- plymouth-26.134.222.orig/scripts/generate-version.sh	2026-05-14 07:14:47.000000000 +0200
++++ plymouth-26.134.222/scripts/generate-version.sh	2026-12-02 12:23:00.047614808 +0100
+@@ -1,4 +1,9 @@
+ #!/bin/sh
++
++cat ../version
++
++exit 0
++
+ exec 3>&2 2> /dev/null
+ SRCDIR=$(dirname "$0")/..
+ cd "$SRCDIR"

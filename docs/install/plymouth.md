@@ -12,6 +12,8 @@ apk add plymouth
 dracut -f --regenerate-all
 ```
 
+Add `splash` to kernel params in `/boot/grub/grub.cfg` for kernel.
+
 ## Final
 
 After reboot, plymouth should work with default theme.

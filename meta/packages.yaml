@@ -8,6 +8,7 @@ packages:
   - file
   - gzip
   - bison
+  - gawk
 
   # - glad
   # - physfs

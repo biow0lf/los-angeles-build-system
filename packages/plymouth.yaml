@@ -38,9 +38,28 @@ pipeline:
         plymouth-version.patch
 
   - uses: meson/configure
+    with:
+      opts: |
+        --sbindir=/usr/bin
 
   - uses: meson/compile
 
   - uses: meson/install
 
+  # TODO: /usr/lib/tmpfiles.d/ ?
+  - runs: |
+      rm -rf ${{targets.destdir}}/run
+
+  # - runs: |
+  #     ls -R ${{targets.destdir}}/
+
   - uses: strip
+
+subpackages:
+  - name: plymouth-dev
+    pipeline:
+      - uses: split/dev
+    dependencies:
+      runtime:
+        - plymouth=${{package.full-version}}
+    description: plymouth dev

@@ -4,7 +4,7 @@
 package:
   name: plymouth
   version: 26.134.222
-  epoch: 0
+  epoch: 1
   description: Graphical boot splash screen
   url: https://wiki.freedesktop.org/Software/Plymouth/
   copyright:
@@ -46,12 +46,8 @@ pipeline:
 
   - uses: meson/install
 
-  # TODO: /usr/lib/tmpfiles.d/ ?
   - runs: |
       rm -rf ${{targets.destdir}}/run
-
-  # - runs: |
-  #     ls -R ${{targets.destdir}}/
 
   - uses: strip
 

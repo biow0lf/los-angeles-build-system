@@ -15,6 +15,7 @@ packages:
   - dracut
   - mangowm
   - python
+  - libtorrent
 
   # - glad
   # - sdl2_image

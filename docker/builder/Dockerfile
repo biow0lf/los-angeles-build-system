@@ -17,8 +17,12 @@
 # run from here against the target rootfs's /boot, not installed as an apk
 # package inside that rootfs.
 
-FROM cgr.dev/chainguard/wolfi-base:latest AS tools
-RUN apk add --no-cache melange apko
+FROM docker.io/biow0lf/apko:1.5.3-r0-amd64 AS apko
+
+FROM docker.io/biow0lf/melange:0.66.0-r1-amd64 AS melange
+
+# FROM cgr.dev/chainguard/wolfi-base:latest AS tools
+# RUN apk add --no-cache melange apko
 
 FROM alpine:3.20
 
@@ -48,7 +52,7 @@ RUN apk add --no-cache \
       #   recreate device nodes (/dev/null etc.) from `docker export`'s
       #   archive format, even as root with full capabilities.
 
-COPY --from=tools /usr/bin/melange /usr/bin/melange
-COPY --from=tools /usr/bin/apko /usr/bin/apko
+COPY --from=melange /usr/bin/melange /usr/bin/melange
+COPY --from=apko /usr/bin/apko /usr/bin/apko
 
 WORKDIR /work

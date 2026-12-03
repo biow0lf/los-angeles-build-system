@@ -14,6 +14,7 @@ packages:
   - plymouth
   - dracut
   - mangowm
+  - python
 
   # - glad
   # - sdl2_image

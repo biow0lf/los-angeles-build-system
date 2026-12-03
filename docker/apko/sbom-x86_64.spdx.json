@@ -1,0 +1,351 @@
+{
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "name": "sbom-sha256:b081f211a314bb2bc9cbaae89630316eec18af519e0dd6c54492fe6d40acdaa5",
+  "spdxVersion": "SPDX-2.3",
+  "creationInfo": {
+    "created": "1970-01-01T00:00:00Z",
+    "creators": [
+      "Tool: apko (1.5.5)",
+      "Organization: Chainguard, Inc"
+    ],
+    "licenseListVersion": "3.27"
+  },
+  "dataLicense": "CC0-1.0",
+  "documentNamespace": "https://spdx.org/spdxdocs/apko/",
+  "documentDescribes": [
+    "SPDXRef-Package-Image-sha256-2ba530f4f10ac937b4fe11642a1571bf6cc6c218095ed10d0b9a720d9ab9e111"
+  ],
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-Package-Image-sha256-2ba530f4f10ac937b4fe11642a1571bf6cc6c218095ed10d0b9a720d9ab9e111",
+      "name": "sha256:2ba530f4f10ac937b4fe11642a1571bf6cc6c218095ed10d0b9a720d9ab9e111",
+      "versionInfo": "sha256:2ba530f4f10ac937b4fe11642a1571bf6cc6c218095ed10d0b9a720d9ab9e111",
+      "filesAnalyzed": false,
+      "description": "apko container image",
+      "downloadLocation": "NOASSERTION",
+      "supplier": "Organization: Unfriendly OS",
+      "primaryPackagePurpose": "CONTAINER",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "2ba530f4f10ac937b4fe11642a1571bf6cc6c218095ed10d0b9a720d9ab9e111"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:oci/apko@sha256:2ba530f4f10ac937b4fe11642a1571bf6cc6c218095ed10d0b9a720d9ab9e111?arch=amd64\u0026mediaType=application%2Fvnd.oci.image.manifest.v1%2Bjson\u0026os=linux",
+          "referenceType": "purl"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-ImageLayer-sha256-b081f211a314bb2bc9cbaae89630316eec18af519e0dd6c54492fe6d40acdaa5",
+      "name": "sha256:b081f211a314bb2bc9cbaae89630316eec18af519e0dd6c54492fe6d40acdaa5",
+      "versionInfo": "20261016",
+      "filesAnalyzed": false,
+      "description": "apko operating system layer",
+      "downloadLocation": "NOASSERTION",
+      "supplier": "Organization: Unfriendly OS",
+      "primaryPackagePurpose": "CONTAINER",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:oci/apko@sha256:b081f211a314bb2bc9cbaae89630316eec18af519e0dd6c54492fe6d40acdaa5?arch=amd64\u0026mediaType=application%2Fvnd.oci.image.layer.v1.tar%2Bgzip\u0026os=linux",
+          "referenceType": "purl"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-OperatingSystem-unfriendly",
+      "name": "unfriendly",
+      "versionInfo": "20261016",
+      "filesAnalyzed": false,
+      "description": "Operating System",
+      "downloadLocation": "NOASSERTION",
+      "supplier": "Organization: Unfriendly OS",
+      "primaryPackagePurpose": "OPERATING_SYSTEM"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-apk-iana-etc-20261124-r0",
+      "name": "iana-etc",
+      "versionInfo": "20261124-r0",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "MIT",
+      "downloadLocation": "NOASSERTION",
+      "originator": "Organization: Unknown",
+      "supplier": "Organization: Unknown",
+      "copyrightText": "NOASSERTION",
+      "primaryPackagePurpose": "APPLICATION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:apk/unknown/iana-etc@20261124-r0?arch=x86_64",
+          "referenceType": "purl"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-Melange-packages-iana-etc.yaml-04863b0aa11143214e88bfcaeb61907312bfbd0b",
+      "name": "packages/iana-etc.yaml",
+      "versionInfo": "04863b0aa11143214e88bfcaeb61907312bfbd0b",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "downloadLocation": "NOASSERTION",
+      "originator": "Organization: Unknown",
+      "supplier": "Organization: Unknown",
+      "primaryPackagePurpose": "INSTALL",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:github/https:/%2Funknown%2Funknown%2Funknown@04863b0aa11143214e88bfcaeb61907312bfbd0b#packages/iana-etc.yaml",
+          "referenceType": "purl"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-Source-iana-etc-20261124-0",
+      "name": "iana-etc",
+      "versionInfo": "20261124",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "downloadLocation": "https://github.com/Mic92/iana-etc/releases/download/20261124/iana-etc-20261124.tar.gz",
+      "originator": "Organization: Unknown",
+      "supplier": "Organization: Unknown",
+      "primaryPackagePurpose": "SOURCE",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "33eb4ed9228137b781ae7735e91c6360c9691788194856b7b18c5c4dc1a3c219"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:generic/iana-etc@20261124?checksum=sha256:33eb4ed9228137b781ae7735e91c6360c9691788194856b7b18c5c4dc1a3c219\u0026download_url=https:%2F%2Fgithub.com%2FMic92%2Fiana-etc%2Freleases%2Fdownload%2F20261124%2Fiana-etc-20261124.tar.gz",
+          "referenceType": "purl"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-apk-wolfi-baselayout-20261016-r34",
+      "name": "wolfi-baselayout",
+      "versionInfo": "20261016-r34",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "MIT",
+      "downloadLocation": "NOASSERTION",
+      "originator": "Organization: Unknown",
+      "supplier": "Organization: Unknown",
+      "copyrightText": "NOASSERTION",
+      "primaryPackagePurpose": "APPLICATION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:apk/unknown/wolfi-baselayout@20261016-r34?arch=x86_64",
+          "referenceType": "purl"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-Melange-packages-wolfi-baselayout.yaml-c4b443997372ab8845ce55b27440233963bd8036",
+      "name": "packages/wolfi-baselayout.yaml",
+      "versionInfo": "c4b443997372ab8845ce55b27440233963bd8036",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "downloadLocation": "NOASSERTION",
+      "originator": "Organization: Unknown",
+      "supplier": "Organization: Unknown",
+      "primaryPackagePurpose": "INSTALL",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:github/https:/%2Funknown%2Funknown%2Funknown@c4b443997372ab8845ce55b27440233963bd8036#packages/wolfi-baselayout.yaml",
+          "referenceType": "purl"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-apk-ca-certificates-bundle-20261020-r0",
+      "name": "ca-certificates-bundle",
+      "versionInfo": "20261020-r0",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "MPL-2.0 AND MIT",
+      "downloadLocation": "NOASSERTION",
+      "originator": "Organization: Unknown",
+      "supplier": "Organization: Unknown",
+      "copyrightText": "NOASSERTION",
+      "primaryPackagePurpose": "APPLICATION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:apk/unknown/ca-certificates-bundle@20261020-r0?arch=x86_64",
+          "referenceType": "purl"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-Melange-packages-ca-certificates.yaml-d828a14db486caa26536a086440560d5e0f2b2ca",
+      "name": "packages/ca-certificates.yaml",
+      "versionInfo": "d828a14db486caa26536a086440560d5e0f2b2ca",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "downloadLocation": "NOASSERTION",
+      "originator": "Organization: Unknown",
+      "supplier": "Organization: Unknown",
+      "primaryPackagePurpose": "INSTALL",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:github/https:/%2Funknown%2Funknown%2Funknown@d828a14db486caa26536a086440560d5e0f2b2ca#packages/ca-certificates.yaml",
+          "referenceType": "purl"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-Source-git.alpinelinux.org-ca-certificates-20261020-2058424fda70ee478bcce872dcf141a0c5499ee0-0",
+      "name": "ca-certificates",
+      "versionInfo": "20261020",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "MPL-2.0 AND MIT",
+      "downloadLocation": "https://tarballs.cgr.dev/c/97e86df4b9e1385f56f5635f227cc75e5a59147a8d06d05d0c08241d7204a92d-2058424fda70ee478bcce872dcf141a0c5499ee0.tar.gz",
+      "originator": "Organization: Unknown",
+      "supplier": "Organization: Unknown",
+      "primaryPackagePurpose": "SOURCE",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:generic/ca-certificates@20261020?vcs_url=git%2Bhttps:%2F%2Fgit.alpinelinux.org%2Fca-certificates%402058424fda70ee478bcce872dcf141a0c5499ee0",
+          "referenceType": "purl"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-apk-apko-1.5.3-r0",
+      "name": "apko",
+      "versionInfo": "1.5.3-r0",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "Apache-2.0",
+      "downloadLocation": "NOASSERTION",
+      "originator": "Organization: Unknown",
+      "supplier": "Organization: Unknown",
+      "copyrightText": "NOASSERTION",
+      "primaryPackagePurpose": "APPLICATION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:apk/unknown/apko@1.5.3-r0?arch=x86_64",
+          "referenceType": "purl"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-Melange-packages-apko.yaml-342ea6076d95cfc8be49ef11af26f54d5899c1ab",
+      "name": "packages/apko.yaml",
+      "versionInfo": "342ea6076d95cfc8be49ef11af26f54d5899c1ab",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "downloadLocation": "NOASSERTION",
+      "originator": "Organization: Unknown",
+      "supplier": "Organization: Unknown",
+      "primaryPackagePurpose": "INSTALL",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:github/https:/%2Funknown%2Funknown%2Funknown@342ea6076d95cfc8be49ef11af26f54d5899c1ab#packages/apko.yaml",
+          "referenceType": "purl"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-Source-github.com-chainguard-dev-apko-v1.5.3-f278240c79db12ba10d4fa13dbc64abaf896f51f-0",
+      "name": "apko",
+      "versionInfo": "v1.5.3",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "Apache-2.0",
+      "downloadLocation": "https://github.com/chainguard-dev/apko/archive/f278240c79db12ba10d4fa13dbc64abaf896f51f.tar.gz",
+      "originator": "Organization: Chainguard-Dev",
+      "supplier": "Organization: Chainguard-Dev",
+      "primaryPackagePurpose": "SOURCE",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:github/chainguard-dev/apko@v1.5.3",
+          "referenceType": "purl"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "spdxElementId": "SPDXRef-Package-Image-sha256-2ba530f4f10ac937b4fe11642a1571bf6cc6c218095ed10d0b9a720d9ab9e111",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Package-ImageLayer-sha256-b081f211a314bb2bc9cbaae89630316eec18af519e0dd6c54492fe6d40acdaa5"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-apk-iana-etc-20261124-r0",
+      "relationshipType": "DESCRIBED_BY",
+      "relatedSpdxElement": "SPDXRef-Package-Melange-packages-iana-etc.yaml-04863b0aa11143214e88bfcaeb61907312bfbd0b"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-apk-iana-etc-20261124-r0",
+      "relationshipType": "GENERATED_FROM",
+      "relatedSpdxElement": "SPDXRef-Package-Source-iana-etc-20261124-0"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Image-sha256-2ba530f4f10ac937b4fe11642a1571bf6cc6c218095ed10d0b9a720d9ab9e111",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Package-apk-iana-etc-20261124-r0"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-apk-wolfi-baselayout-20261016-r34",
+      "relationshipType": "DESCRIBED_BY",
+      "relatedSpdxElement": "SPDXRef-Package-Melange-packages-wolfi-baselayout.yaml-c4b443997372ab8845ce55b27440233963bd8036"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Image-sha256-2ba530f4f10ac937b4fe11642a1571bf6cc6c218095ed10d0b9a720d9ab9e111",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Package-apk-wolfi-baselayout-20261016-r34"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-apk-ca-certificates-bundle-20261020-r0",
+      "relationshipType": "DESCRIBED_BY",
+      "relatedSpdxElement": "SPDXRef-Package-Melange-packages-ca-certificates.yaml-d828a14db486caa26536a086440560d5e0f2b2ca"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-apk-ca-certificates-bundle-20261020-r0",
+      "relationshipType": "GENERATED_FROM",
+      "relatedSpdxElement": "SPDXRef-Package-Source-git.alpinelinux.org-ca-certificates-20261020-2058424fda70ee478bcce872dcf141a0c5499ee0-0"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Image-sha256-2ba530f4f10ac937b4fe11642a1571bf6cc6c218095ed10d0b9a720d9ab9e111",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Package-apk-ca-certificates-bundle-20261020-r0"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-apk-apko-1.5.3-r0",
+      "relationshipType": "DESCRIBED_BY",
+      "relatedSpdxElement": "SPDXRef-Package-Melange-packages-apko.yaml-342ea6076d95cfc8be49ef11af26f54d5899c1ab"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-apk-apko-1.5.3-r0",
+      "relationshipType": "GENERATED_FROM",
+      "relatedSpdxElement": "SPDXRef-Package-Source-github.com-chainguard-dev-apko-v1.5.3-f278240c79db12ba10d4fa13dbc64abaf896f51f-0"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Image-sha256-2ba530f4f10ac937b4fe11642a1571bf6cc6c218095ed10d0b9a720d9ab9e111",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Package-apk-apko-1.5.3-r0"
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "version": "v1",
+  "config": {
+    "name": "apko.yaml",
+    "checksum": "sha256-zpQwuxu9T6d6TE2vQqfezGwoypPltuO0bvpEGQh1UPQ="
+  },
+  "contents": {
+    "keyring": [
+      {
+        "name": "../../keys/melange.rsa.pub",
+        "url": "../../keys/melange.rsa.pub",
+        "content": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAxLewgMFJTxfZ/GMIrtfM\n+cUv7IqnMEaDR+obvZq1MEBGsstF6ECrlf6gtmr7wweXRFzfrsi2fvy57U+EC88e\nsZF8776jXD51dHXF1bW+tYISIV3/cFb31PRFD0Ajk2PDj3vFOgH+ZzCkAJ3Y9neK\nwAciC1K9pdP3BNxKblD/dCoRwYLdf90XNBlniUjXEVoLJoYf8JIjY0klNXK9eAmQ\ntIG07uYnTQ0U9SzXLj8kSJAT0T0vZcO4ZQ5PgXQ36p9IDBpUzTbrfPGdv22gEq3u\nWMkblOLJBAutrYp3EeeGgTppsDBLM4zptSd1AhBdeqyoqhAs/ziBsUhGvdMVFOkZ\ntIGrg/7ef30y8Yv7CpE6W6QBcTtmrfq9JexBnSZ9WLKrsbU511E8/rapwxfwQSDK\n68Y4xUXXyfDFYknwU6QT7H/TeqBYnWm9avcaMKRIN7RW5W4Chkz5kXzN0z387NVl\nBeLHRR1wKJqW0fqYA/NlVBIODfzyBJWqXB8AidaWOOK2rEcdVcl4+z0Q2OuPtbtA\ngumpTeLdzWDjMCOfT42Keyk5pK1XCACFBxDpRyVvU7xg2aLhdJTcves+U5PAo0kk\nqOIvFK0/xpWPDm2957eqJYqOy2Ie8tP7QnvqOvhhIha+QcAOBOhDLupUiwUq/9cq\nnQxeEsTGu8MuIInEcQNiV/kCAwEAAQ==\n-----END PUBLIC KEY-----\n"
+      }
+    ],
+    "build_repositories": [],
+    "runtime_repositories": [],
+    "repositories": [
+      {
+        "name": "pub-3a8f2e6595544a6a883e17caa4383bdd.r2.dev/x86_64",
+        "url": "https://pub-3a8f2e6595544a6a883e17caa4383bdd.r2.dev/x86_64/APKINDEX.tar.gz",
+        "architecture": "x86_64"
+      }
+    ],
+    "packages": [
+      {
+        "name": "iana-etc",
+        "url": "https://pub-3a8f2e6595544a6a883e17caa4383bdd.r2.dev/x86_64/iana-etc-20261124-r0.apk",
+        "version": "20261124-r0",
+        "architecture": "x86_64",
+        "signature": {
+          "range": "bytes=0-685",
+          "checksum": "sha1-0vPA9vbZzSms2L7x63Ff4CVvxTk="
+        },
+        "control": {
+          "range": "bytes=686-3700",
+          "checksum": "sha1-MDwwk/oHnuVDKDHr2kEFGHxHmQE="
+        },
+        "data": {
+          "range": "bytes=3701-148513",
+          "checksum": "sha256-7Ap2swyF7aHeP8PlJ/L4l5h6ht3xj9X2pSLEWbQo688="
+        },
+        "checksum": "Q1MDwwk/oHnuVDKDHr2kEFGHxHmQE="
+      },
+      {
+        "name": "wolfi-baselayout",
+        "url": "https://pub-3a8f2e6595544a6a883e17caa4383bdd.r2.dev/x86_64/wolfi-baselayout-20261016-r34.apk",
+        "version": "20261016-r34",
+        "architecture": "x86_64",
+        "signature": {
+          "range": "bytes=0-683",
+          "checksum": "sha1-0Tvj54M10iWlL1q9LTnFHGMFoJs="
+        },
+        "control": {
+          "range": "bytes=684-2569",
+          "checksum": "sha1-SaSxwkS/HkFtegGELieKyftmeAY="
+        },
+        "data": {
+          "range": "bytes=2570-7123",
+          "checksum": "sha256-e8YBFkYIFi0/RMm5DQNkldm4D2eiMvwvmPPuGD2OMHc="
+        },
+        "checksum": "Q1SaSxwkS/HkFtegGELieKyftmeAY="
+      },
+      {
+        "name": "ca-certificates-bundle",
+        "url": "https://pub-3a8f2e6595544a6a883e17caa4383bdd.r2.dev/x86_64/ca-certificates-bundle-20261020-r0.apk",
+        "version": "20261020-r0",
+        "architecture": "x86_64",
+        "signature": {
+          "range": "bytes=0-692",
+          "checksum": "sha1-4akvy/APiBtI2B4aGkyMo0O6qnY="
+        },
+        "control": {
+          "range": "bytes=693-16956",
+          "checksum": "sha1-mx+jcwVUXgb1oHoIIa6TLyyQ3ng="
+        },
+        "data": {
+          "range": "bytes=16957-124563",
+          "checksum": "sha256-axtfrBRKKvFoSRxmy+79/PSeLrsHxLH9FlTWZStkmgE="
+        },
+        "checksum": "Q1mx+jcwVUXgb1oHoIIa6TLyyQ3ng="
+      },
+      {
+        "name": "apko",
+        "url": "https://pub-3a8f2e6595544a6a883e17caa4383bdd.r2.dev/x86_64/apko-1.5.3-r0.apk",
+        "version": "1.5.3-r0",
+        "architecture": "x86_64",
+        "signature": {
+          "range": "bytes=0-686",
+          "checksum": "sha1-CbyybGM3na9Oo1K1vhRbZuUjdH4="
+        },
+        "control": {
+          "range": "bytes=687-19095",
+          "checksum": "sha1-05AjCG1BcnR3b40De8WJzZOxJyA="
+        },
+        "data": {
+          "range": "bytes=19096-12737455",
+          "checksum": "sha256-RIcPaM3z1qPCbv3R+0Z8/+SjItzsCgRQZHjxSZElKT0="
+        },
+        "checksum": "Q105AjCG1BcnR3b40De8WJzZOxJyA="
+      }
+    ]
+  }
+}

@@ -1,6 +1,6 @@
 {
   "SPDXID": "SPDXRef-DOCUMENT",
-  "name": "sbom-sha256:b081f211a314bb2bc9cbaae89630316eec18af519e0dd6c54492fe6d40acdaa5",
+  "name": "sbom-sha256:01039904a44039f27cb676b699bb5b1c47c3b0e03e54dcfa638b55c47d70bc38",
   "spdxVersion": "SPDX-2.3",
   "creationInfo": {
     "created": "1970-01-01T00:00:00Z",
@@ -13,13 +13,13 @@
   "dataLicense": "CC0-1.0",
   "documentNamespace": "https://spdx.org/spdxdocs/apko/",
   "documentDescribes": [
-    "SPDXRef-Package-Image-sha256-2ba530f4f10ac937b4fe11642a1571bf6cc6c218095ed10d0b9a720d9ab9e111"
+    "SPDXRef-Package-Image-sha256-c97522562d4d3ebad984ebe875e29e95105e5906ec2beb17139d2fa67f3150b9"
   ],
   "packages": [
     {
-      "SPDXID": "SPDXRef-Package-Image-sha256-2ba530f4f10ac937b4fe11642a1571bf6cc6c218095ed10d0b9a720d9ab9e111",
-      "name": "sha256:2ba530f4f10ac937b4fe11642a1571bf6cc6c218095ed10d0b9a720d9ab9e111",
-      "versionInfo": "sha256:2ba530f4f10ac937b4fe11642a1571bf6cc6c218095ed10d0b9a720d9ab9e111",
+      "SPDXID": "SPDXRef-Package-Image-sha256-c97522562d4d3ebad984ebe875e29e95105e5906ec2beb17139d2fa67f3150b9",
+      "name": "sha256:c97522562d4d3ebad984ebe875e29e95105e5906ec2beb17139d2fa67f3150b9",
+      "versionInfo": "sha256:c97522562d4d3ebad984ebe875e29e95105e5906ec2beb17139d2fa67f3150b9",
       "filesAnalyzed": false,
       "description": "apko container image",
       "downloadLocation": "NOASSERTION",
@@ -28,20 +28,20 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "2ba530f4f10ac937b4fe11642a1571bf6cc6c218095ed10d0b9a720d9ab9e111"
+          "checksumValue": "c97522562d4d3ebad984ebe875e29e95105e5906ec2beb17139d2fa67f3150b9"
         }
       ],
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:oci/apko@sha256:2ba530f4f10ac937b4fe11642a1571bf6cc6c218095ed10d0b9a720d9ab9e111?arch=amd64\u0026mediaType=application%2Fvnd.oci.image.manifest.v1%2Bjson\u0026os=linux",
+          "referenceLocator": "pkg:oci/apko@sha256:c97522562d4d3ebad984ebe875e29e95105e5906ec2beb17139d2fa67f3150b9?arch=amd64\u0026mediaType=application%2Fvnd.oci.image.manifest.v1%2Bjson\u0026os=linux",
           "referenceType": "purl"
         }
       ]
     },
     {
-      "SPDXID": "SPDXRef-Package-ImageLayer-sha256-b081f211a314bb2bc9cbaae89630316eec18af519e0dd6c54492fe6d40acdaa5",
-      "name": "sha256:b081f211a314bb2bc9cbaae89630316eec18af519e0dd6c54492fe6d40acdaa5",
+      "SPDXID": "SPDXRef-Package-ImageLayer-sha256-01039904a44039f27cb676b699bb5b1c47c3b0e03e54dcfa638b55c47d70bc38",
+      "name": "sha256:01039904a44039f27cb676b699bb5b1c47c3b0e03e54dcfa638b55c47d70bc38",
       "versionInfo": "20261016",
       "filesAnalyzed": false,
       "description": "apko operating system layer",
@@ -51,7 +51,7 @@
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:oci/apko@sha256:b081f211a314bb2bc9cbaae89630316eec18af519e0dd6c54492fe6d40acdaa5?arch=amd64\u0026mediaType=application%2Fvnd.oci.image.layer.v1.tar%2Bgzip\u0026os=linux",
+          "referenceLocator": "pkg:oci/apko@sha256:01039904a44039f27cb676b699bb5b1c47c3b0e03e54dcfa638b55c47d70bc38?arch=amd64\u0026mediaType=application%2Fvnd.oci.image.layer.v1.tar%2Bgzip\u0026os=linux",
           "referenceType": "purl"
         }
       ]
@@ -288,9 +288,9 @@
   ],
   "relationships": [
     {
-      "spdxElementId": "SPDXRef-Package-Image-sha256-2ba530f4f10ac937b4fe11642a1571bf6cc6c218095ed10d0b9a720d9ab9e111",
+      "spdxElementId": "SPDXRef-Package-Image-sha256-c97522562d4d3ebad984ebe875e29e95105e5906ec2beb17139d2fa67f3150b9",
       "relationshipType": "CONTAINS",
-      "relatedSpdxElement": "SPDXRef-Package-ImageLayer-sha256-b081f211a314bb2bc9cbaae89630316eec18af519e0dd6c54492fe6d40acdaa5"
+      "relatedSpdxElement": "SPDXRef-Package-ImageLayer-sha256-01039904a44039f27cb676b699bb5b1c47c3b0e03e54dcfa638b55c47d70bc38"
     },
     {
       "spdxElementId": "SPDXRef-Package-apk-iana-etc-20261124-r0",
@@ -303,7 +303,7 @@
       "relatedSpdxElement": "SPDXRef-Package-Source-iana-etc-20261124-0"
     },
     {
-      "spdxElementId": "SPDXRef-Package-Image-sha256-2ba530f4f10ac937b4fe11642a1571bf6cc6c218095ed10d0b9a720d9ab9e111",
+      "spdxElementId": "SPDXRef-Package-Image-sha256-c97522562d4d3ebad984ebe875e29e95105e5906ec2beb17139d2fa67f3150b9",
       "relationshipType": "CONTAINS",
       "relatedSpdxElement": "SPDXRef-Package-apk-iana-etc-20261124-r0"
     },
@@ -313,7 +313,7 @@
       "relatedSpdxElement": "SPDXRef-Package-Melange-packages-wolfi-baselayout.yaml-c4b443997372ab8845ce55b27440233963bd8036"
     },
     {
-      "spdxElementId": "SPDXRef-Package-Image-sha256-2ba530f4f10ac937b4fe11642a1571bf6cc6c218095ed10d0b9a720d9ab9e111",
+      "spdxElementId": "SPDXRef-Package-Image-sha256-c97522562d4d3ebad984ebe875e29e95105e5906ec2beb17139d2fa67f3150b9",
       "relationshipType": "CONTAINS",
       "relatedSpdxElement": "SPDXRef-Package-apk-wolfi-baselayout-20261016-r34"
     },
@@ -328,7 +328,7 @@
       "relatedSpdxElement": "SPDXRef-Package-Source-git.alpinelinux.org-ca-certificates-20261020-2058424fda70ee478bcce872dcf141a0c5499ee0-0"
     },
     {
-      "spdxElementId": "SPDXRef-Package-Image-sha256-2ba530f4f10ac937b4fe11642a1571bf6cc6c218095ed10d0b9a720d9ab9e111",
+      "spdxElementId": "SPDXRef-Package-Image-sha256-c97522562d4d3ebad984ebe875e29e95105e5906ec2beb17139d2fa67f3150b9",
       "relationshipType": "CONTAINS",
       "relatedSpdxElement": "SPDXRef-Package-apk-ca-certificates-bundle-20261020-r0"
     },
@@ -343,7 +343,7 @@
       "relatedSpdxElement": "SPDXRef-Package-Source-github.com-chainguard-dev-apko-v1.5.3-f278240c79db12ba10d4fa13dbc64abaf896f51f-0"
     },
     {
-      "spdxElementId": "SPDXRef-Package-Image-sha256-2ba530f4f10ac937b4fe11642a1571bf6cc6c218095ed10d0b9a720d9ab9e111",
+      "spdxElementId": "SPDXRef-Package-Image-sha256-c97522562d4d3ebad984ebe875e29e95105e5906ec2beb17139d2fa67f3150b9",
       "relationshipType": "CONTAINS",
       "relatedSpdxElement": "SPDXRef-Package-apk-apko-1.5.3-r0"
     }

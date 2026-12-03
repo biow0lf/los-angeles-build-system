@@ -1,6 +1,6 @@
 {
   "SPDXID": "SPDXRef-DOCUMENT",
-  "name": "sbom-sha256:d8dd1196078877863ff170d00030571d5bd8eaf58c94a10da29011807fde9a68",
+  "name": "sbom-sha256:3777437ad943e61c3b048435b1e31a682aa5044ae9e41a4c1da5cab52e0f3755",
   "spdxVersion": "SPDX-2.3",
   "creationInfo": {
     "created": "1970-01-01T00:00:00Z",
@@ -13,13 +13,13 @@
   "dataLicense": "CC0-1.0",
   "documentNamespace": "https://spdx.org/spdxdocs/apko/",
   "documentDescribes": [
-    "SPDXRef-Package-sha256-d8dd1196078877863ff170d00030571d5bd8eaf58c94a10da29011807fde9a68"
+    "SPDXRef-Package-sha256-3777437ad943e61c3b048435b1e31a682aa5044ae9e41a4c1da5cab52e0f3755"
   ],
   "packages": [
     {
-      "SPDXID": "SPDXRef-Package-sha256-d8dd1196078877863ff170d00030571d5bd8eaf58c94a10da29011807fde9a68",
-      "name": "sha256:d8dd1196078877863ff170d00030571d5bd8eaf58c94a10da29011807fde9a68",
-      "versionInfo": "sha256:d8dd1196078877863ff170d00030571d5bd8eaf58c94a10da29011807fde9a68",
+      "SPDXID": "SPDXRef-Package-sha256-3777437ad943e61c3b048435b1e31a682aa5044ae9e41a4c1da5cab52e0f3755",
+      "name": "sha256:3777437ad943e61c3b048435b1e31a682aa5044ae9e41a4c1da5cab52e0f3755",
+      "versionInfo": "sha256:3777437ad943e61c3b048435b1e31a682aa5044ae9e41a4c1da5cab52e0f3755",
       "filesAnalyzed": false,
       "description": "Multi-arch image index",
       "downloadLocation": "NOASSERTION",
@@ -29,21 +29,21 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "d8dd1196078877863ff170d00030571d5bd8eaf58c94a10da29011807fde9a68"
+          "checksumValue": "3777437ad943e61c3b048435b1e31a682aa5044ae9e41a4c1da5cab52e0f3755"
         }
       ],
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:oci/apko@sha256:d8dd1196078877863ff170d00030571d5bd8eaf58c94a10da29011807fde9a68?mediaType=application%2Fvnd.oci.image.index.v1%2Bjson",
+          "referenceLocator": "pkg:oci/apko@sha256:3777437ad943e61c3b048435b1e31a682aa5044ae9e41a4c1da5cab52e0f3755?mediaType=application%2Fvnd.oci.image.index.v1%2Bjson",
           "referenceType": "purl"
         }
       ]
     },
     {
-      "SPDXID": "SPDXRef-Package-sha256-2ba530f4f10ac937b4fe11642a1571bf6cc6c218095ed10d0b9a720d9ab9e111",
-      "name": "sha256:2ba530f4f10ac937b4fe11642a1571bf6cc6c218095ed10d0b9a720d9ab9e111",
-      "versionInfo": "sha256:2ba530f4f10ac937b4fe11642a1571bf6cc6c218095ed10d0b9a720d9ab9e111",
+      "SPDXID": "SPDXRef-Package-sha256-c97522562d4d3ebad984ebe875e29e95105e5906ec2beb17139d2fa67f3150b9",
+      "name": "sha256:c97522562d4d3ebad984ebe875e29e95105e5906ec2beb17139d2fa67f3150b9",
+      "versionInfo": "sha256:c97522562d4d3ebad984ebe875e29e95105e5906ec2beb17139d2fa67f3150b9",
       "filesAnalyzed": false,
       "downloadLocation": "NOASSERTION",
       "supplier": "Organization: Chainguard, Inc.",
@@ -51,13 +51,13 @@
       "checksums": [
         {
           "algorithm": "SHA256",
-          "checksumValue": "2ba530f4f10ac937b4fe11642a1571bf6cc6c218095ed10d0b9a720d9ab9e111"
+          "checksumValue": "c97522562d4d3ebad984ebe875e29e95105e5906ec2beb17139d2fa67f3150b9"
         }
       ],
       "externalRefs": [
         {
           "referenceCategory": "PACKAGE-MANAGER",
-          "referenceLocator": "pkg:oci/apko@sha256:2ba530f4f10ac937b4fe11642a1571bf6cc6c218095ed10d0b9a720d9ab9e111?arch=amd64\u0026mediaType=application%2Fvnd.oci.image.manifest.v1%2Bjson\u0026os=linux",
+          "referenceLocator": "pkg:oci/apko@sha256:c97522562d4d3ebad984ebe875e29e95105e5906ec2beb17139d2fa67f3150b9?arch=amd64\u0026mediaType=application%2Fvnd.oci.image.manifest.v1%2Bjson\u0026os=linux",
           "referenceType": "purl"
         }
       ]
@@ -65,9 +65,9 @@
   ],
   "relationships": [
     {
-      "spdxElementId": "SPDXRef-Package-sha256-d8dd1196078877863ff170d00030571d5bd8eaf58c94a10da29011807fde9a68",
+      "spdxElementId": "SPDXRef-Package-sha256-3777437ad943e61c3b048435b1e31a682aa5044ae9e41a4c1da5cab52e0f3755",
       "relationshipType": "VARIANT_OF",
-      "relatedSpdxElement": "SPDXRef-Package-sha256-2ba530f4f10ac937b4fe11642a1571bf6cc6c218095ed10d0b9a720d9ab9e111"
+      "relatedSpdxElement": "SPDXRef-Package-sha256-c97522562d4d3ebad984ebe875e29e95105e5906ec2beb17139d2fa67f3150b9"
     }
   ]
 }

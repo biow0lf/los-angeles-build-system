@@ -1,0 +1,331 @@
+{
+  "version": "v1",
+  "config": {
+    "name": "melange.yaml",
+    "checksum": "sha256-HLQkTN5c4GDDG5r0qnUxZNXVcGGez8ZFhCpYz3fW6NU="
+  },
+  "contents": {
+    "keyring": [
+      {
+        "name": "../../keys/melange.rsa.pub",
+        "url": "../../keys/melange.rsa.pub",
+        "content": "-----BEGIN PUBLIC KEY-----\nMIICIjANBgkqhkiG9w0BAQEFAAOCAg8AMIICCgKCAgEAxLewgMFJTxfZ/GMIrtfM\n+cUv7IqnMEaDR+obvZq1MEBGsstF6ECrlf6gtmr7wweXRFzfrsi2fvy57U+EC88e\nsZF8776jXD51dHXF1bW+tYISIV3/cFb31PRFD0Ajk2PDj3vFOgH+ZzCkAJ3Y9neK\nwAciC1K9pdP3BNxKblD/dCoRwYLdf90XNBlniUjXEVoLJoYf8JIjY0klNXK9eAmQ\ntIG07uYnTQ0U9SzXLj8kSJAT0T0vZcO4ZQ5PgXQ36p9IDBpUzTbrfPGdv22gEq3u\nWMkblOLJBAutrYp3EeeGgTppsDBLM4zptSd1AhBdeqyoqhAs/ziBsUhGvdMVFOkZ\ntIGrg/7ef30y8Yv7CpE6W6QBcTtmrfq9JexBnSZ9WLKrsbU511E8/rapwxfwQSDK\n68Y4xUXXyfDFYknwU6QT7H/TeqBYnWm9avcaMKRIN7RW5W4Chkz5kXzN0z387NVl\nBeLHRR1wKJqW0fqYA/NlVBIODfzyBJWqXB8AidaWOOK2rEcdVcl4+z0Q2OuPtbtA\ngumpTeLdzWDjMCOfT42Keyk5pK1XCACFBxDpRyVvU7xg2aLhdJTcves+U5PAo0kk\nqOIvFK0/xpWPDm2957eqJYqOy2Ie8tP7QnvqOvhhIha+QcAOBOhDLupUiwUq/9cq\nnQxeEsTGu8MuIInEcQNiV/kCAwEAAQ==\n-----END PUBLIC KEY-----\n"
+      }
+    ],
+    "build_repositories": [],
+    "runtime_repositories": [],
+    "repositories": [
+      {
+        "name": "pub-3a8f2e6595544a6a883e17caa4383bdd.r2.dev/x86_64",
+        "url": "https://pub-3a8f2e6595544a6a883e17caa4383bdd.r2.dev/x86_64/APKINDEX.tar.gz",
+        "architecture": "x86_64"
+      }
+    ],
+    "packages": [
+      {
+        "name": "wolfi-baselayout",
+        "url": "https://pub-3a8f2e6595544a6a883e17caa4383bdd.r2.dev/x86_64/wolfi-baselayout-20261016-r34.apk",
+        "version": "20261016-r34",
+        "architecture": "x86_64",
+        "signature": {
+          "range": "bytes=0-683",
+          "checksum": "sha1-0Tvj54M10iWlL1q9LTnFHGMFoJs="
+        },
+        "control": {
+          "range": "bytes=684-2569",
+          "checksum": "sha1-SaSxwkS/HkFtegGELieKyftmeAY="
+        },
+        "data": {
+          "range": "bytes=2570-7123",
+          "checksum": "sha256-e8YBFkYIFi0/RMm5DQNkldm4D2eiMvwvmPPuGD2OMHc="
+        },
+        "checksum": "Q1SaSxwkS/HkFtegGELieKyftmeAY="
+      },
+      {
+        "name": "ca-certificates-bundle",
+        "url": "https://pub-3a8f2e6595544a6a883e17caa4383bdd.r2.dev/x86_64/ca-certificates-bundle-20261020-r0.apk",
+        "version": "20261020-r0",
+        "architecture": "x86_64",
+        "signature": {
+          "range": "bytes=0-692",
+          "checksum": "sha1-4akvy/APiBtI2B4aGkyMo0O6qnY="
+        },
+        "control": {
+          "range": "bytes=693-16956",
+          "checksum": "sha1-mx+jcwVUXgb1oHoIIa6TLyyQ3ng="
+        },
+        "data": {
+          "range": "bytes=16957-124563",
+          "checksum": "sha256-axtfrBRKKvFoSRxmy+79/PSeLrsHxLH9FlTWZStkmgE="
+        },
+        "checksum": "Q1mx+jcwVUXgb1oHoIIa6TLyyQ3ng="
+      },
+      {
+        "name": "iana-etc",
+        "url": "https://pub-3a8f2e6595544a6a883e17caa4383bdd.r2.dev/x86_64/iana-etc-20261124-r0.apk",
+        "version": "20261124-r0",
+        "architecture": "x86_64",
+        "signature": {
+          "range": "bytes=0-685",
+          "checksum": "sha1-0vPA9vbZzSms2L7x63Ff4CVvxTk="
+        },
+        "control": {
+          "range": "bytes=686-3700",
+          "checksum": "sha1-MDwwk/oHnuVDKDHr2kEFGHxHmQE="
+        },
+        "data": {
+          "range": "bytes=3701-148513",
+          "checksum": "sha256-7Ap2swyF7aHeP8PlJ/L4l5h6ht3xj9X2pSLEWbQo688="
+        },
+        "checksum": "Q1MDwwk/oHnuVDKDHr2kEFGHxHmQE="
+      },
+      {
+        "name": "ld-linux-2.44",
+        "url": "https://pub-3a8f2e6595544a6a883e17caa4383bdd.r2.dev/x86_64/ld-linux-2.44-2.44-r14.apk",
+        "version": "2.44-r14",
+        "architecture": "x86_64",
+        "signature": {
+          "range": "bytes=0-685",
+          "checksum": "sha1-qh2m9zM5aMYMcM8/PzQLyjFAx28="
+        },
+        "control": {
+          "range": "bytes=686-23131",
+          "checksum": "sha1-hVMSGDFtWs+PHMjCqbjbJwmUDD0="
+        },
+        "data": {
+          "range": "bytes=23132-162604",
+          "checksum": "sha256-SOorQf+pUsZqwWdcxj5JfgcNxTHCTDoIL5GuihZppoA="
+        },
+        "checksum": "Q1hVMSGDFtWs+PHMjCqbjbJwmUDD0="
+      },
+      {
+        "name": "glibc-2.44-locale-posix",
+        "url": "https://pub-3a8f2e6595544a6a883e17caa4383bdd.r2.dev/x86_64/glibc-2.44-locale-posix-2.44-r14.apk",
+        "version": "2.44-r14",
+        "architecture": "x86_64",
+        "signature": {
+          "range": "bytes=0-687",
+          "checksum": "sha1-TkmheBwyD5YK5gOiEMFqMWp4odM="
+        },
+        "control": {
+          "range": "bytes=688-23095",
+          "checksum": "sha1-QtYvRolSc2IMyi6JAlwpATO5nXE="
+        },
+        "data": {
+          "range": "bytes=23096-99617",
+          "checksum": "sha256-A5CwOszFdzCsCprUeyI0AgqcBZfvH7+tNj6Ulp/3Ikg="
+        },
+        "checksum": "Q1QtYvRolSc2IMyi6JAlwpATO5nXE="
+      },
+      {
+        "name": "libgcc",
+        "url": "https://pub-3a8f2e6595544a6a883e17caa4383bdd.r2.dev/x86_64/libgcc-16.2.0-r4.apk",
+        "version": "16.2.0-r4",
+        "architecture": "x86_64",
+        "signature": {
+          "range": "bytes=0-690",
+          "checksum": "sha1-UYlOn8grlMLUuYVqm0pbT5zcHn4="
+        },
+        "control": {
+          "range": "bytes=691-18353",
+          "checksum": "sha1-zrZK1HJ/YwIFCVDereJRCc6QjTs="
+        },
+        "data": {
+          "range": "bytes=18354-113674",
+          "checksum": "sha256-rc5ZqeHFPpqMIW1CgaJVIyplEv1nx54XagG8ULDU3zg="
+        },
+        "checksum": "Q1zrZK1HJ/YwIFCVDereJRCc6QjTs="
+      },
+      {
+        "name": "glibc-2.44",
+        "url": "https://pub-3a8f2e6595544a6a883e17caa4383bdd.r2.dev/x86_64/glibc-2.44-2.44-r14.apk",
+        "version": "2.44-r14",
+        "architecture": "x86_64",
+        "signature": {
+          "range": "bytes=0-690",
+          "checksum": "sha1-lScnhzmX0/moX0MCda3Stz4bO0w="
+        },
+        "control": {
+          "range": "bytes=691-23331",
+          "checksum": "sha1-xKfsLBEqUfxDvnu+0Bzpiqkceyk="
+        },
+        "data": {
+          "range": "bytes=23332-3169512",
+          "checksum": "sha256-duAXbQQNQfxYIU4+QXVS/9JBU/8eFThAZVCup8U4suo="
+        },
+        "checksum": "Q1xKfsLBEqUfxDvnu+0Bzpiqkceyk="
+      },
+      {
+        "name": "libpcre2-8-0",
+        "url": "https://pub-3a8f2e6595544a6a883e17caa4383bdd.r2.dev/x86_64/libpcre2-8-0-10.49-r1.apk",
+        "version": "10.49-r1",
+        "architecture": "x86_64",
+        "signature": {
+          "range": "bytes=0-689",
+          "checksum": "sha1-9CHCeFaJjYvw9c74Q7OUDm5mHZM="
+        },
+        "control": {
+          "range": "bytes=690-15260",
+          "checksum": "sha1-xmmIv4UVPVGxcSiMmbpVfUMBaeg="
+        },
+        "data": {
+          "range": "bytes=15261-329635",
+          "checksum": "sha256-UtjLcbF1VyzINUJBq7VfbRN2NLt5VKY0ulcWZwedezY="
+        },
+        "checksum": "Q1xmmIv4UVPVGxcSiMmbpVfUMBaeg="
+      },
+      {
+        "name": "libsepol",
+        "url": "https://pub-3a8f2e6595544a6a883e17caa4383bdd.r2.dev/x86_64/libsepol-3.11-r3.apk",
+        "version": "3.11-r3",
+        "architecture": "x86_64",
+        "signature": {
+          "range": "bytes=0-689",
+          "checksum": "sha1-5x8NhH5ErxO9ZfGae5uAIlNUwcI="
+        },
+        "control": {
+          "range": "bytes=690-9233",
+          "checksum": "sha1-kJc0audEGqPTyyYXDDGnb9Ao0Cc="
+        },
+        "data": {
+          "range": "bytes=9234-457128",
+          "checksum": "sha256-7slf32023r90WCmEi30TfBwDWtqAev1q6ptCw61z42I="
+        },
+        "checksum": "Q1kJc0audEGqPTyyYXDDGnb9Ao0Cc="
+      },
+      {
+        "name": "libselinux",
+        "url": "https://pub-3a8f2e6595544a6a883e17caa4383bdd.r2.dev/x86_64/libselinux-3.11-r2.apk",
+        "version": "3.11-r2",
+        "architecture": "x86_64",
+        "signature": {
+          "range": "bytes=0-689",
+          "checksum": "sha1-P5YA6mGOPcz1FiHqcaHpqtdKrOs="
+        },
+        "control": {
+          "range": "bytes=690-10908",
+          "checksum": "sha1-Wkz4KDbd82ZpArOc8M7HlZ9R9As="
+        },
+        "data": {
+          "range": "bytes=10909-261319",
+          "checksum": "sha256-0rl3TLTKoLhkUQ98Ec0nqVcoQmLZnEaZl2B4ojT3wmU="
+        },
+        "checksum": "Q1Wkz4KDbd82ZpArOc8M7HlZ9R9As="
+      },
+      {
+        "name": "libxcrypt",
+        "url": "https://pub-3a8f2e6595544a6a883e17caa4383bdd.r2.dev/x86_64/libxcrypt-4.5.2-r5.apk",
+        "version": "4.5.2-r5",
+        "architecture": "x86_64",
+        "signature": {
+          "range": "bytes=0-688",
+          "checksum": "sha1-vGRCH6Ng7SPIhutUVvHz0nNtHKQ="
+        },
+        "control": {
+          "range": "bytes=689-11229",
+          "checksum": "sha1-zGttOlYX/9ffI9E5b4Cogum1IxQ="
+        },
+        "data": {
+          "range": "bytes=11230-108523",
+          "checksum": "sha256-rREHhZG6uAhe57BgA7v/xQQSkTAaVCeA351mnhbjiCo="
+        },
+        "checksum": "Q1zGttOlYX/9ffI9E5b4Cogum1IxQ="
+      },
+      {
+        "name": "libcrypt1-2.44",
+        "url": "https://pub-3a8f2e6595544a6a883e17caa4383bdd.r2.dev/x86_64/libcrypt1-2.44-2.44-r14.apk",
+        "version": "2.44-r14",
+        "architecture": "x86_64",
+        "signature": {
+          "range": "bytes=0-687",
+          "checksum": "sha1-aMI/3GGM2oa4Lsie3TdRnxUnmX4="
+        },
+        "control": {
+          "range": "bytes=688-23132",
+          "checksum": "sha1-LM+/8gQm7hd2pN300PEjogrXLHY="
+        },
+        "data": {
+          "range": "bytes=23133-24509",
+          "checksum": "sha256-FJatwQfEEl5UYikATrVeMdyeCTGbdwNV7RkcNC0gtBA="
+        },
+        "checksum": "Q1LM+/8gQm7hd2pN300PEjogrXLHY="
+      },
+      {
+        "name": "linux-pam",
+        "url": "https://pub-3a8f2e6595544a6a883e17caa4383bdd.r2.dev/x86_64/linux-pam-1.7.3-r0.apk",
+        "version": "1.7.3-r0",
+        "architecture": "x86_64",
+        "signature": {
+          "range": "bytes=0-684",
+          "checksum": "sha1-969VH+GgzewBg7OF4PwcLfEkfBo="
+        },
+        "control": {
+          "range": "bytes=685-9395",
+          "checksum": "sha1-Daiks5xZDmaMwieyg/vaYl+dreg="
+        },
+        "data": {
+          "range": "bytes=9396-900666",
+          "checksum": "sha256-Dizq6YbM7gOSSb5ME9+PoaEqBTp3/q2eXFUM5S3uRGA="
+        },
+        "checksum": "Q1Daiks5xZDmaMwieyg/vaYl+dreg="
+      },
+      {
+        "name": "libcap",
+        "url": "https://pub-3a8f2e6595544a6a883e17caa4383bdd.r2.dev/x86_64/libcap-2.78-r3.apk",
+        "version": "2.78-r3",
+        "architecture": "x86_64",
+        "signature": {
+          "range": "bytes=0-687",
+          "checksum": "sha1-CpaIodP1TtH4nHX3cPksqDCaTzQ="
+        },
+        "control": {
+          "range": "bytes=688-9840",
+          "checksum": "sha1-xbteJc9wvNUpzxVx92+ZN3nTrN8="
+        },
+        "data": {
+          "range": "bytes=9841-47582",
+          "checksum": "sha256-A/QudMLjJH9Ut+FmjQ9ZzKpxLelOLJLUr7ikZuDA8PE="
+        },
+        "checksum": "Q1xbteJc9wvNUpzxVx92+ZN3nTrN8="
+      },
+      {
+        "name": "bubblewrap",
+        "url": "https://pub-3a8f2e6595544a6a883e17caa4383bdd.r2.dev/x86_64/bubblewrap-0.13.0-r0.apk",
+        "version": "0.13.0-r0",
+        "architecture": "x86_64",
+        "signature": {
+          "range": "bytes=0-686",
+          "checksum": "sha1-i5pzlgNvyX3vtqqnXRTSm72ze9U="
+        },
+        "control": {
+          "range": "bytes=687-7114",
+          "checksum": "sha1-TC2C8KtDNOTvNQHHU5CXQQft93k="
+        },
+        "data": {
+          "range": "bytes=7115-94175",
+          "checksum": "sha256-n7uBfgvXhLtD2DoXYYxp6nob4X8Wuil1itE9wfHFuf0="
+        },
+        "checksum": "Q1TC2C8KtDNOTvNQHHU5CXQQft93k="
+      },
+      {
+        "name": "melange",
+        "url": "https://pub-3a8f2e6595544a6a883e17caa4383bdd.r2.dev/x86_64/melange-0.66.0-r1.apk",
+        "version": "0.66.0-r1",
+        "architecture": "x86_64",
+        "signature": {
+          "range": "bytes=0-682",
+          "checksum": "sha1-XDDwOhJuV7omDhmZb0hRCxFRX70="
+        },
+        "control": {
+          "range": "bytes=683-15628",
+          "checksum": "sha1-gVeJwGOoFvjocfvQPAx/39yUPRw="
+        },
+        "data": {
+          "range": "bytes=15629-15477879",
+          "checksum": "sha256-v4gL9ew5rMeMkEd4cXqsBtawEa61ofGHYuASTLZYIJE="
+        },
+        "checksum": "Q1gVeJwGOoFvjocfvQPAx/39yUPRw="
+      }
+    ]
+  }
+}

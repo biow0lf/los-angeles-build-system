@@ -1,0 +1,1133 @@
+{
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "name": "sbom-sha256:f060c803032aa241b01343a3449af069183e0692f0197faf0aef1f8b70355773",
+  "spdxVersion": "SPDX-2.3",
+  "creationInfo": {
+    "created": "1970-01-01T00:00:00Z",
+    "creators": [
+      "Tool: apko (1.5.5)",
+      "Organization: Chainguard, Inc"
+    ],
+    "licenseListVersion": "3.27"
+  },
+  "dataLicense": "CC0-1.0",
+  "documentNamespace": "https://spdx.org/spdxdocs/apko/",
+  "documentDescribes": [
+    "SPDXRef-Package-Image-sha256-37ad7b4a17096339d9c2f7ce8341747eb4f21b5b826b37cbdf27600c87092c50"
+  ],
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-Package-Image-sha256-37ad7b4a17096339d9c2f7ce8341747eb4f21b5b826b37cbdf27600c87092c50",
+      "name": "sha256:37ad7b4a17096339d9c2f7ce8341747eb4f21b5b826b37cbdf27600c87092c50",
+      "versionInfo": "sha256:37ad7b4a17096339d9c2f7ce8341747eb4f21b5b826b37cbdf27600c87092c50",
+      "filesAnalyzed": false,
+      "description": "apko container image",
+      "downloadLocation": "NOASSERTION",
+      "supplier": "Organization: Unfriendly OS",
+      "primaryPackagePurpose": "CONTAINER",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "37ad7b4a17096339d9c2f7ce8341747eb4f21b5b826b37cbdf27600c87092c50"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:oci/melange@sha256:37ad7b4a17096339d9c2f7ce8341747eb4f21b5b826b37cbdf27600c87092c50?arch=amd64\u0026mediaType=application%2Fvnd.oci.image.manifest.v1%2Bjson\u0026os=linux",
+          "referenceType": "purl"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-ImageLayer-sha256-f060c803032aa241b01343a3449af069183e0692f0197faf0aef1f8b70355773",
+      "name": "sha256:f060c803032aa241b01343a3449af069183e0692f0197faf0aef1f8b70355773",
+      "versionInfo": "20261016",
+      "filesAnalyzed": false,
+      "description": "apko operating system layer",
+      "downloadLocation": "NOASSERTION",
+      "supplier": "Organization: Unfriendly OS",
+      "primaryPackagePurpose": "CONTAINER",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:oci/melange@sha256:f060c803032aa241b01343a3449af069183e0692f0197faf0aef1f8b70355773?arch=amd64\u0026mediaType=application%2Fvnd.oci.image.layer.v1.tar%2Bgzip\u0026os=linux",
+          "referenceType": "purl"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-OperatingSystem-unfriendly",
+      "name": "unfriendly",
+      "versionInfo": "20261016",
+      "filesAnalyzed": false,
+      "description": "Operating System",
+      "downloadLocation": "NOASSERTION",
+      "supplier": "Organization: Unfriendly OS",
+      "primaryPackagePurpose": "OPERATING_SYSTEM"
+    },
+    {
+      "SPDXID": "SPDXRef-Package-apk-wolfi-baselayout-20261016-r34",
+      "name": "wolfi-baselayout",
+      "versionInfo": "20261016-r34",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "MIT",
+      "downloadLocation": "NOASSERTION",
+      "originator": "Organization: Unknown",
+      "supplier": "Organization: Unknown",
+      "copyrightText": "NOASSERTION",
+      "primaryPackagePurpose": "APPLICATION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:apk/unknown/wolfi-baselayout@20261016-r34?arch=x86_64",
+          "referenceType": "purl"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-Melange-packages-wolfi-baselayout.yaml-c4b443997372ab8845ce55b27440233963bd8036",
+      "name": "packages/wolfi-baselayout.yaml",
+      "versionInfo": "c4b443997372ab8845ce55b27440233963bd8036",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "downloadLocation": "NOASSERTION",
+      "originator": "Organization: Unknown",
+      "supplier": "Organization: Unknown",
+      "primaryPackagePurpose": "INSTALL",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:github/https:/%2Funknown%2Funknown%2Funknown@c4b443997372ab8845ce55b27440233963bd8036#packages/wolfi-baselayout.yaml",
+          "referenceType": "purl"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-apk-ca-certificates-bundle-20261020-r0",
+      "name": "ca-certificates-bundle",
+      "versionInfo": "20261020-r0",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "MPL-2.0 AND MIT",
+      "downloadLocation": "NOASSERTION",
+      "originator": "Organization: Unknown",
+      "supplier": "Organization: Unknown",
+      "copyrightText": "NOASSERTION",
+      "primaryPackagePurpose": "APPLICATION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:apk/unknown/ca-certificates-bundle@20261020-r0?arch=x86_64",
+          "referenceType": "purl"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-Melange-packages-ca-certificates.yaml-d828a14db486caa26536a086440560d5e0f2b2ca",
+      "name": "packages/ca-certificates.yaml",
+      "versionInfo": "d828a14db486caa26536a086440560d5e0f2b2ca",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "downloadLocation": "NOASSERTION",
+      "originator": "Organization: Unknown",
+      "supplier": "Organization: Unknown",
+      "primaryPackagePurpose": "INSTALL",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:github/https:/%2Funknown%2Funknown%2Funknown@d828a14db486caa26536a086440560d5e0f2b2ca#packages/ca-certificates.yaml",
+          "referenceType": "purl"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-Source-git.alpinelinux.org-ca-certificates-20261020-2058424fda70ee478bcce872dcf141a0c5499ee0-0",
+      "name": "ca-certificates",
+      "versionInfo": "20261020",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "MPL-2.0 AND MIT",
+      "downloadLocation": "https://tarballs.cgr.dev/c/97e86df4b9e1385f56f5635f227cc75e5a59147a8d06d05d0c08241d7204a92d-2058424fda70ee478bcce872dcf141a0c5499ee0.tar.gz",
+      "originator": "Organization: Unknown",
+      "supplier": "Organization: Unknown",
+      "primaryPackagePurpose": "SOURCE",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:generic/ca-certificates@20261020?vcs_url=git%2Bhttps:%2F%2Fgit.alpinelinux.org%2Fca-certificates%402058424fda70ee478bcce872dcf141a0c5499ee0",
+          "referenceType": "purl"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-apk-iana-etc-20261124-r0",
+      "name": "iana-etc",
+      "versionInfo": "20261124-r0",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "MIT",
+      "downloadLocation": "NOASSERTION",
+      "originator": "Organization: Unknown",
+      "supplier": "Organization: Unknown",
+      "copyrightText": "NOASSERTION",
+      "primaryPackagePurpose": "APPLICATION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:apk/unknown/iana-etc@20261124-r0?arch=x86_64",
+          "referenceType": "purl"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-Melange-packages-iana-etc.yaml-04863b0aa11143214e88bfcaeb61907312bfbd0b",
+      "name": "packages/iana-etc.yaml",
+      "versionInfo": "04863b0aa11143214e88bfcaeb61907312bfbd0b",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "downloadLocation": "NOASSERTION",
+      "originator": "Organization: Unknown",
+      "supplier": "Organization: Unknown",
+      "primaryPackagePurpose": "INSTALL",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:github/https:/%2Funknown%2Funknown%2Funknown@04863b0aa11143214e88bfcaeb61907312bfbd0b#packages/iana-etc.yaml",
+          "referenceType": "purl"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-Source-iana-etc-20261124-0",
+      "name": "iana-etc",
+      "versionInfo": "20261124",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "downloadLocation": "https://github.com/Mic92/iana-etc/releases/download/20261124/iana-etc-20261124.tar.gz",
+      "originator": "Organization: Unknown",
+      "supplier": "Organization: Unknown",
+      "primaryPackagePurpose": "SOURCE",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "33eb4ed9228137b781ae7735e91c6360c9691788194856b7b18c5c4dc1a3c219"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:generic/iana-etc@20261124?checksum=sha256:33eb4ed9228137b781ae7735e91c6360c9691788194856b7b18c5c4dc1a3c219\u0026download_url=https:%2F%2Fgithub.com%2FMic92%2Fiana-etc%2Freleases%2Fdownload%2F20261124%2Fiana-etc-20261124.tar.gz",
+          "referenceType": "purl"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-apk-ld-linux-2.44-2.44-r14",
+      "name": "ld-linux-2.44",
+      "versionInfo": "2.44-r14",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "LGPL-2.1-or-later",
+      "downloadLocation": "NOASSERTION",
+      "originator": "Organization: Unknown",
+      "supplier": "Organization: Unknown",
+      "copyrightText": "NOASSERTION",
+      "primaryPackagePurpose": "APPLICATION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:apk/unknown/ld-linux-2.44@2.44-r14?arch=x86_64",
+          "referenceType": "purl"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:gnu:glibc:2.44:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-Melange-packages-glibc-2.44.yaml-9b1437ba3a6c440492f89aab47285222d2ea666f",
+      "name": "packages/glibc-2.44.yaml",
+      "versionInfo": "9b1437ba3a6c440492f89aab47285222d2ea666f",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "downloadLocation": "NOASSERTION",
+      "originator": "Organization: Unknown",
+      "supplier": "Organization: Unknown",
+      "primaryPackagePurpose": "INSTALL",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:github/https:/%2Funknown%2Funknown%2Funknown@9b1437ba3a6c440492f89aab47285222d2ea666f#packages/glibc-2.44.yaml",
+          "referenceType": "purl"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-Source-gitlab.com-gnutools-glibc.git-release-2.44-master-c5c6fc6f449dbc95e3a68cacd61852dc0a48e57c-0",
+      "name": "gnutools/glibc",
+      "versionInfo": "c5c6fc6f449dbc95e3a68cacd61852dc0a48e57c",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "LGPL-2.1-or-later",
+      "downloadLocation": "https://tarballs.cgr.dev/g/9390037ac2ec26cf74ce7c6709d852e0ce67205355e04fbdb9b9549f47a5bb40-c5c6fc6f449dbc95e3a68cacd61852dc0a48e57c.tar.gz",
+      "originator": "Organization: Unknown",
+      "supplier": "Organization: Unknown",
+      "primaryPackagePurpose": "SOURCE",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:generic/gnutools%2Fglibc@c5c6fc6f449dbc95e3a68cacd61852dc0a48e57c?vcs_url=git%2Bhttps:%2F%2Fgitlab.com%2Fgnutools%2Fglibc.git%40c5c6fc6f449dbc95e3a68cacd61852dc0a48e57c",
+          "referenceType": "purl"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-apk-glibc-2.44-locale-posix-2.44-r14",
+      "name": "glibc-2.44-locale-posix",
+      "versionInfo": "2.44-r14",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "LGPL-2.1-or-later",
+      "downloadLocation": "NOASSERTION",
+      "originator": "Organization: Unknown",
+      "supplier": "Organization: Unknown",
+      "copyrightText": "NOASSERTION",
+      "primaryPackagePurpose": "APPLICATION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:apk/unknown/glibc-2.44-locale-posix@2.44-r14?arch=x86_64",
+          "referenceType": "purl"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:gnu:glibc:2.44:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-apk-libgcc-16.2.0-r4",
+      "name": "libgcc",
+      "versionInfo": "16.2.0-r4",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "GPL-3.0-or-later WITH GCC-exception-3.1",
+      "downloadLocation": "NOASSERTION",
+      "originator": "Organization: Unknown",
+      "supplier": "Organization: Unknown",
+      "copyrightText": "NOASSERTION",
+      "primaryPackagePurpose": "APPLICATION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:apk/unknown/libgcc@16.2.0-r4?arch=x86_64",
+          "referenceType": "purl"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-Melange-packages-gcc.yaml-43eab03ceef56d0e3c897cdd8ab72418d245b1d4",
+      "name": "packages/gcc.yaml",
+      "versionInfo": "43eab03ceef56d0e3c897cdd8ab72418d245b1d4",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "downloadLocation": "NOASSERTION",
+      "originator": "Organization: Unknown",
+      "supplier": "Organization: Unknown",
+      "primaryPackagePurpose": "INSTALL",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:github/https:/%2Funknown%2Funknown%2Funknown@43eab03ceef56d0e3c897cdd8ab72418d245b1d4#packages/gcc.yaml",
+          "referenceType": "purl"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-Source-gitlab.com-gnutools-gcc.git-releases-gcc-16.2.0-78d4ac73dd391005b895a6148cd9831e28e1208b-0",
+      "name": "gnutools/gcc",
+      "versionInfo": "releases/gcc-16.2.0",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "GPL-3.0-or-later WITH GCC-exception-3.1",
+      "downloadLocation": "https://tarballs.cgr.dev/g/dc3e72361e36d33e861a0662815d63a4f1b8578521cc6935343a4aa87327bdec-78d4ac73dd391005b895a6148cd9831e28e1208b.tar.gz",
+      "originator": "Organization: Unknown",
+      "supplier": "Organization: Unknown",
+      "primaryPackagePurpose": "SOURCE",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:generic/gnutools%2Fgcc@releases%2Fgcc-16.2.0?vcs_url=git%2Bhttps:%2F%2Fgitlab.com%2Fgnutools%2Fgcc.git%4078d4ac73dd391005b895a6148cd9831e28e1208b",
+          "referenceType": "purl"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-apk-glibc-2.44-2.44-r14",
+      "name": "glibc-2.44",
+      "versionInfo": "2.44-r14",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "LGPL-2.1-or-later",
+      "downloadLocation": "NOASSERTION",
+      "originator": "Organization: Unknown",
+      "supplier": "Organization: Unknown",
+      "copyrightText": "NOASSERTION",
+      "primaryPackagePurpose": "APPLICATION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:apk/unknown/glibc-2.44@2.44-r14?arch=x86_64",
+          "referenceType": "purl"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:gnu:glibc:2.44:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-apk-libpcre2-8-0-10.49-r1",
+      "name": "libpcre2-8-0",
+      "versionInfo": "10.49-r1",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "BSD-3-Clause",
+      "downloadLocation": "NOASSERTION",
+      "originator": "Organization: Unknown",
+      "supplier": "Organization: Unknown",
+      "copyrightText": "NOASSERTION",
+      "primaryPackagePurpose": "APPLICATION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:apk/unknown/libpcre2-8-0@10.49-r1?arch=x86_64",
+          "referenceType": "purl"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-Melange-packages-pcre2.yaml-205e2c1905b34a7137352f146b72b1319cbeaa60",
+      "name": "packages/pcre2.yaml",
+      "versionInfo": "205e2c1905b34a7137352f146b72b1319cbeaa60",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "downloadLocation": "NOASSERTION",
+      "originator": "Organization: Unknown",
+      "supplier": "Organization: Unknown",
+      "primaryPackagePurpose": "INSTALL",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:github/https:/%2Funknown%2Funknown%2Funknown@205e2c1905b34a7137352f146b72b1319cbeaa60#packages/pcre2.yaml",
+          "referenceType": "purl"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-Source-github.com-PCRE2Project-pcre2.git-pcre2-10.49-6f9d7c1373262c541324a16a358785b33ef116cf-0",
+      "name": "pcre2",
+      "versionInfo": "pcre2-10.49",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "BSD-3-Clause",
+      "downloadLocation": "https://github.com/PCRE2Project/pcre2/archive/6f9d7c1373262c541324a16a358785b33ef116cf.tar.gz",
+      "originator": "Organization: Pcre2project",
+      "supplier": "Organization: Pcre2project",
+      "primaryPackagePurpose": "SOURCE",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:github/pcre2project/pcre2@pcre2-10.49",
+          "referenceType": "purl"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-apk-libsepol-3.11-r3",
+      "name": "libsepol",
+      "versionInfo": "3.11-r3",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "LGPL-2.1",
+      "downloadLocation": "NOASSERTION",
+      "originator": "Organization: Unknown",
+      "supplier": "Organization: Unknown",
+      "copyrightText": "NOASSERTION",
+      "primaryPackagePurpose": "APPLICATION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:apk/unknown/libsepol@3.11-r3?arch=x86_64",
+          "referenceType": "purl"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-Melange-packages-libsepol.yaml-7f7e6860d08d9a02d760169ae039f6aa95836441",
+      "name": "packages/libsepol.yaml",
+      "versionInfo": "7f7e6860d08d9a02d760169ae039f6aa95836441",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "downloadLocation": "NOASSERTION",
+      "originator": "Organization: Unknown",
+      "supplier": "Organization: Unknown",
+      "primaryPackagePurpose": "INSTALL",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:github/https:/%2Funknown%2Funknown%2Funknown@7f7e6860d08d9a02d760169ae039f6aa95836441#packages/libsepol.yaml",
+          "referenceType": "purl"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-Source-github.com-SELinuxProject-selinux.git-libsepol-3.11-2233a23a4d4f1bf29054037babec13f30d038e65-0",
+      "name": "selinux",
+      "versionInfo": "libsepol-3.11",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "LGPL-2.1",
+      "downloadLocation": "https://github.com/SELinuxProject/selinux/archive/2233a23a4d4f1bf29054037babec13f30d038e65.tar.gz",
+      "originator": "Organization: Selinuxproject",
+      "supplier": "Organization: Selinuxproject",
+      "primaryPackagePurpose": "SOURCE",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:github/selinuxproject/selinux@libsepol-3.11",
+          "referenceType": "purl"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-apk-libselinux-3.11-r2",
+      "name": "libselinux",
+      "versionInfo": "3.11-r2",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "libselinux-1.0",
+      "downloadLocation": "NOASSERTION",
+      "originator": "Organization: Unknown",
+      "supplier": "Organization: Unknown",
+      "copyrightText": "NOASSERTION",
+      "primaryPackagePurpose": "APPLICATION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:apk/unknown/libselinux@3.11-r2?arch=x86_64",
+          "referenceType": "purl"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-Melange-packages-libselinux.yaml-7f7e6860d08d9a02d760169ae039f6aa95836441",
+      "name": "packages/libselinux.yaml",
+      "versionInfo": "7f7e6860d08d9a02d760169ae039f6aa95836441",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "downloadLocation": "NOASSERTION",
+      "originator": "Organization: Unknown",
+      "supplier": "Organization: Unknown",
+      "primaryPackagePurpose": "INSTALL",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:github/https:/%2Funknown%2Funknown%2Funknown@7f7e6860d08d9a02d760169ae039f6aa95836441#packages/libselinux.yaml",
+          "referenceType": "purl"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-Source-github.com-SELinuxProject-selinux.git-libselinux-3.11-2233a23a4d4f1bf29054037babec13f30d038e65-0",
+      "name": "selinux",
+      "versionInfo": "libselinux-3.11",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "libselinux-1.0",
+      "downloadLocation": "https://github.com/SELinuxProject/selinux/archive/2233a23a4d4f1bf29054037babec13f30d038e65.tar.gz",
+      "originator": "Organization: Selinuxproject",
+      "supplier": "Organization: Selinuxproject",
+      "primaryPackagePurpose": "SOURCE",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:github/selinuxproject/selinux@libselinux-3.11",
+          "referenceType": "purl"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-apk-libxcrypt-4.5.2-r5",
+      "name": "libxcrypt",
+      "versionInfo": "4.5.2-r5",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "GPL-2.0-or-later AND LGPL-2.1-or-later",
+      "downloadLocation": "NOASSERTION",
+      "originator": "Organization: Unknown",
+      "supplier": "Organization: Unknown",
+      "copyrightText": "NOASSERTION",
+      "primaryPackagePurpose": "APPLICATION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:apk/unknown/libxcrypt@4.5.2-r5?arch=x86_64",
+          "referenceType": "purl"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-Melange-packages-libxcrypt.yaml-4b3a29670e2236e083fe1a19f979353ebbc90cde",
+      "name": "packages/libxcrypt.yaml",
+      "versionInfo": "4b3a29670e2236e083fe1a19f979353ebbc90cde",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "downloadLocation": "NOASSERTION",
+      "originator": "Organization: Unknown",
+      "supplier": "Organization: Unknown",
+      "primaryPackagePurpose": "INSTALL",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:github/https:/%2Funknown%2Funknown%2Funknown@4b3a29670e2236e083fe1a19f979353ebbc90cde#packages/libxcrypt.yaml",
+          "referenceType": "purl"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-Source-github.com-besser82-libxcrypt-v4.5.2-db70b42bd7b2a5b00a8580c8dec0aa66791c950a-0",
+      "name": "libxcrypt",
+      "versionInfo": "v4.5.2",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "GPL-2.0-or-later AND LGPL-2.1-or-later",
+      "downloadLocation": "https://github.com/besser82/libxcrypt/archive/db70b42bd7b2a5b00a8580c8dec0aa66791c950a.tar.gz",
+      "originator": "Organization: Besser82",
+      "supplier": "Organization: Besser82",
+      "primaryPackagePurpose": "SOURCE",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:github/besser82/libxcrypt@v4.5.2",
+          "referenceType": "purl"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-apk-libcrypt1-2.44-2.44-r14",
+      "name": "libcrypt1-2.44",
+      "versionInfo": "2.44-r14",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "LGPL-2.1-or-later",
+      "downloadLocation": "NOASSERTION",
+      "originator": "Organization: Unknown",
+      "supplier": "Organization: Unknown",
+      "copyrightText": "NOASSERTION",
+      "primaryPackagePurpose": "APPLICATION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:apk/unknown/libcrypt1-2.44@2.44-r14?arch=x86_64",
+          "referenceType": "purl"
+        },
+        {
+          "referenceCategory": "SECURITY",
+          "referenceLocator": "cpe:2.3:a:gnu:glibc:2.44:*:*:*:*:*:*:*",
+          "referenceType": "cpe23Type"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-apk-linux-pam-1.7.3-r0",
+      "name": "linux-pam",
+      "versionInfo": "1.7.3-r0",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "BSD-3-Clause",
+      "downloadLocation": "NOASSERTION",
+      "originator": "Organization: Unknown",
+      "supplier": "Organization: Unknown",
+      "copyrightText": "NOASSERTION",
+      "primaryPackagePurpose": "APPLICATION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:apk/unknown/linux-pam@1.7.3-r0?arch=x86_64",
+          "referenceType": "purl"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-Melange-packages-linux-pam.yaml-7f7e6860d08d9a02d760169ae039f6aa95836441",
+      "name": "packages/linux-pam.yaml",
+      "versionInfo": "7f7e6860d08d9a02d760169ae039f6aa95836441",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "downloadLocation": "NOASSERTION",
+      "originator": "Organization: Unknown",
+      "supplier": "Organization: Unknown",
+      "primaryPackagePurpose": "INSTALL",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:github/https:/%2Funknown%2Funknown%2Funknown@7f7e6860d08d9a02d760169ae039f6aa95836441#packages/linux-pam.yaml",
+          "referenceType": "purl"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-Source-github.com-linux-pam-linux-pam-v1.7.3-28fce1fd55b003fec90f34e5bc785e9439b216f2-0",
+      "name": "linux-pam",
+      "versionInfo": "v1.7.3",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "BSD-3-Clause",
+      "downloadLocation": "https://github.com/linux-pam/linux-pam/archive/28fce1fd55b003fec90f34e5bc785e9439b216f2.tar.gz",
+      "originator": "Organization: Linux-Pam",
+      "supplier": "Organization: Linux-Pam",
+      "primaryPackagePurpose": "SOURCE",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:github/linux-pam/linux-pam@v1.7.3",
+          "referenceType": "purl"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-apk-libcap-2.78-r3",
+      "name": "libcap",
+      "versionInfo": "2.78-r3",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "BSD-3-Clause OR GPL-2.0-only",
+      "downloadLocation": "NOASSERTION",
+      "originator": "Organization: Unknown",
+      "supplier": "Organization: Unknown",
+      "copyrightText": "NOASSERTION",
+      "primaryPackagePurpose": "APPLICATION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:apk/unknown/libcap@2.78-r3?arch=x86_64",
+          "referenceType": "purl"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-Melange-packages-libcap.yaml-7f7e6860d08d9a02d760169ae039f6aa95836441",
+      "name": "packages/libcap.yaml",
+      "versionInfo": "7f7e6860d08d9a02d760169ae039f6aa95836441",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "downloadLocation": "NOASSERTION",
+      "originator": "Organization: Unknown",
+      "supplier": "Organization: Unknown",
+      "primaryPackagePurpose": "INSTALL",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:github/https:/%2Funknown%2Funknown%2Funknown@7f7e6860d08d9a02d760169ae039f6aa95836441#packages/libcap.yaml",
+          "referenceType": "purl"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-Source-kernel.googlesource.com-pub-scm-libs-libcap-libcap.git-v1.2.78-a1fef85d27d0ee12729a64d1c9b2183c6007e56a-0",
+      "name": "pub/scm/libs/libcap/libcap",
+      "versionInfo": "v1.2.78",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "BSD-3-Clause OR GPL-2.0-only",
+      "downloadLocation": "https://tarballs.cgr.dev/p/2cbe19de954e2ea87cde2fed7d6ffc31e3722faa9bb7581ba03958d77d1a69a2-a1fef85d27d0ee12729a64d1c9b2183c6007e56a.tar.gz",
+      "originator": "Organization: Unknown",
+      "supplier": "Organization: Unknown",
+      "primaryPackagePurpose": "SOURCE",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:generic/pub%2Fscm%2Flibs%2Flibcap%2Flibcap@v1.2.78?vcs_url=git%2Bhttps:%2F%2Fkernel.googlesource.com%2Fpub%2Fscm%2Flibs%2Flibcap%2Flibcap.git%40a1fef85d27d0ee12729a64d1c9b2183c6007e56a",
+          "referenceType": "purl"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-apk-bubblewrap-0.13.0-r0",
+      "name": "bubblewrap",
+      "versionInfo": "0.13.0-r0",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "LGPL-2.0-or-later",
+      "downloadLocation": "NOASSERTION",
+      "originator": "Organization: Unknown",
+      "supplier": "Organization: Unknown",
+      "copyrightText": "NOASSERTION",
+      "primaryPackagePurpose": "APPLICATION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:apk/unknown/bubblewrap@0.13.0-r0?arch=x86_64",
+          "referenceType": "purl"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-Melange-packages-bubblewrap.yaml-7f7e6860d08d9a02d760169ae039f6aa95836441",
+      "name": "packages/bubblewrap.yaml",
+      "versionInfo": "7f7e6860d08d9a02d760169ae039f6aa95836441",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "downloadLocation": "NOASSERTION",
+      "originator": "Organization: Unknown",
+      "supplier": "Organization: Unknown",
+      "primaryPackagePurpose": "INSTALL",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:github/https:/%2Funknown%2Funknown%2Funknown@7f7e6860d08d9a02d760169ae039f6aa95836441#packages/bubblewrap.yaml",
+          "referenceType": "purl"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-Source-github.com-containers-bubblewrap-v0.13.0-719a4fd474d44b26906bcf2b1b0fb6eddd8d56d0-0",
+      "name": "bubblewrap",
+      "versionInfo": "v0.13.0",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "LGPL-2.0-or-later",
+      "downloadLocation": "https://github.com/containers/bubblewrap/archive/719a4fd474d44b26906bcf2b1b0fb6eddd8d56d0.tar.gz",
+      "originator": "Organization: Containers",
+      "supplier": "Organization: Containers",
+      "primaryPackagePurpose": "SOURCE",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:github/containers/bubblewrap@v0.13.0",
+          "referenceType": "purl"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-apk-melange-0.66.0-r1",
+      "name": "melange",
+      "versionInfo": "0.66.0-r1",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "Apache-2.0",
+      "downloadLocation": "NOASSERTION",
+      "originator": "Organization: Unknown",
+      "supplier": "Organization: Unknown",
+      "copyrightText": "NOASSERTION",
+      "primaryPackagePurpose": "APPLICATION",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:apk/unknown/melange@0.66.0-r1?arch=x86_64",
+          "referenceType": "purl"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-Melange-packages-melange.yaml-4b5d9a43c14e4b73cc6d1ee5cebfef94e8b8625c",
+      "name": "packages/melange.yaml",
+      "versionInfo": "4b5d9a43c14e4b73cc6d1ee5cebfef94e8b8625c",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "NOASSERTION",
+      "downloadLocation": "NOASSERTION",
+      "originator": "Organization: Unknown",
+      "supplier": "Organization: Unknown",
+      "primaryPackagePurpose": "INSTALL",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:github/https:/%2Funknown%2Funknown%2Funknown@4b5d9a43c14e4b73cc6d1ee5cebfef94e8b8625c#packages/melange.yaml",
+          "referenceType": "purl"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-Source-github.com-chainguard-dev-melange-v0.66.0-8019783a15a242405ece98f7df100ca31f753e97-0",
+      "name": "melange",
+      "versionInfo": "v0.66.0",
+      "filesAnalyzed": false,
+      "licenseConcluded": "NOASSERTION",
+      "licenseDeclared": "Apache-2.0",
+      "downloadLocation": "https://github.com/chainguard-dev/melange/archive/8019783a15a242405ece98f7df100ca31f753e97.tar.gz",
+      "originator": "Organization: Chainguard-Dev",
+      "supplier": "Organization: Chainguard-Dev",
+      "primaryPackagePurpose": "SOURCE",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:github/chainguard-dev/melange@v0.66.0",
+          "referenceType": "purl"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "spdxElementId": "SPDXRef-Package-Image-sha256-37ad7b4a17096339d9c2f7ce8341747eb4f21b5b826b37cbdf27600c87092c50",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Package-ImageLayer-sha256-f060c803032aa241b01343a3449af069183e0692f0197faf0aef1f8b70355773"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-apk-wolfi-baselayout-20261016-r34",
+      "relationshipType": "DESCRIBED_BY",
+      "relatedSpdxElement": "SPDXRef-Package-Melange-packages-wolfi-baselayout.yaml-c4b443997372ab8845ce55b27440233963bd8036"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Image-sha256-37ad7b4a17096339d9c2f7ce8341747eb4f21b5b826b37cbdf27600c87092c50",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Package-apk-wolfi-baselayout-20261016-r34"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-apk-ca-certificates-bundle-20261020-r0",
+      "relationshipType": "DESCRIBED_BY",
+      "relatedSpdxElement": "SPDXRef-Package-Melange-packages-ca-certificates.yaml-d828a14db486caa26536a086440560d5e0f2b2ca"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-apk-ca-certificates-bundle-20261020-r0",
+      "relationshipType": "GENERATED_FROM",
+      "relatedSpdxElement": "SPDXRef-Package-Source-git.alpinelinux.org-ca-certificates-20261020-2058424fda70ee478bcce872dcf141a0c5499ee0-0"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Image-sha256-37ad7b4a17096339d9c2f7ce8341747eb4f21b5b826b37cbdf27600c87092c50",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Package-apk-ca-certificates-bundle-20261020-r0"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-apk-iana-etc-20261124-r0",
+      "relationshipType": "DESCRIBED_BY",
+      "relatedSpdxElement": "SPDXRef-Package-Melange-packages-iana-etc.yaml-04863b0aa11143214e88bfcaeb61907312bfbd0b"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-apk-iana-etc-20261124-r0",
+      "relationshipType": "GENERATED_FROM",
+      "relatedSpdxElement": "SPDXRef-Package-Source-iana-etc-20261124-0"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Image-sha256-37ad7b4a17096339d9c2f7ce8341747eb4f21b5b826b37cbdf27600c87092c50",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Package-apk-iana-etc-20261124-r0"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-apk-ld-linux-2.44-2.44-r14",
+      "relationshipType": "DESCRIBED_BY",
+      "relatedSpdxElement": "SPDXRef-Package-Melange-packages-glibc-2.44.yaml-9b1437ba3a6c440492f89aab47285222d2ea666f"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-apk-ld-linux-2.44-2.44-r14",
+      "relationshipType": "GENERATED_FROM",
+      "relatedSpdxElement": "SPDXRef-Package-Source-gitlab.com-gnutools-glibc.git-release-2.44-master-c5c6fc6f449dbc95e3a68cacd61852dc0a48e57c-0"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Image-sha256-37ad7b4a17096339d9c2f7ce8341747eb4f21b5b826b37cbdf27600c87092c50",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Package-apk-ld-linux-2.44-2.44-r14"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-apk-glibc-2.44-locale-posix-2.44-r14",
+      "relationshipType": "DESCRIBED_BY",
+      "relatedSpdxElement": "SPDXRef-Package-Melange-packages-glibc-2.44.yaml-9b1437ba3a6c440492f89aab47285222d2ea666f"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-apk-glibc-2.44-locale-posix-2.44-r14",
+      "relationshipType": "GENERATED_FROM",
+      "relatedSpdxElement": "SPDXRef-Package-Source-gitlab.com-gnutools-glibc.git-release-2.44-master-c5c6fc6f449dbc95e3a68cacd61852dc0a48e57c-0"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Image-sha256-37ad7b4a17096339d9c2f7ce8341747eb4f21b5b826b37cbdf27600c87092c50",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Package-apk-glibc-2.44-locale-posix-2.44-r14"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-apk-libgcc-16.2.0-r4",
+      "relationshipType": "DESCRIBED_BY",
+      "relatedSpdxElement": "SPDXRef-Package-Melange-packages-gcc.yaml-43eab03ceef56d0e3c897cdd8ab72418d245b1d4"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-apk-libgcc-16.2.0-r4",
+      "relationshipType": "GENERATED_FROM",
+      "relatedSpdxElement": "SPDXRef-Package-Source-gitlab.com-gnutools-gcc.git-releases-gcc-16.2.0-78d4ac73dd391005b895a6148cd9831e28e1208b-0"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Image-sha256-37ad7b4a17096339d9c2f7ce8341747eb4f21b5b826b37cbdf27600c87092c50",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Package-apk-libgcc-16.2.0-r4"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-apk-glibc-2.44-2.44-r14",
+      "relationshipType": "DESCRIBED_BY",
+      "relatedSpdxElement": "SPDXRef-Package-Melange-packages-glibc-2.44.yaml-9b1437ba3a6c440492f89aab47285222d2ea666f"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-apk-glibc-2.44-2.44-r14",
+      "relationshipType": "GENERATED_FROM",
+      "relatedSpdxElement": "SPDXRef-Package-Source-gitlab.com-gnutools-glibc.git-release-2.44-master-c5c6fc6f449dbc95e3a68cacd61852dc0a48e57c-0"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Image-sha256-37ad7b4a17096339d9c2f7ce8341747eb4f21b5b826b37cbdf27600c87092c50",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Package-apk-glibc-2.44-2.44-r14"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-apk-libpcre2-8-0-10.49-r1",
+      "relationshipType": "DESCRIBED_BY",
+      "relatedSpdxElement": "SPDXRef-Package-Melange-packages-pcre2.yaml-205e2c1905b34a7137352f146b72b1319cbeaa60"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-apk-libpcre2-8-0-10.49-r1",
+      "relationshipType": "GENERATED_FROM",
+      "relatedSpdxElement": "SPDXRef-Package-Source-github.com-PCRE2Project-pcre2.git-pcre2-10.49-6f9d7c1373262c541324a16a358785b33ef116cf-0"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Image-sha256-37ad7b4a17096339d9c2f7ce8341747eb4f21b5b826b37cbdf27600c87092c50",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Package-apk-libpcre2-8-0-10.49-r1"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-apk-libsepol-3.11-r3",
+      "relationshipType": "DESCRIBED_BY",
+      "relatedSpdxElement": "SPDXRef-Package-Melange-packages-libsepol.yaml-7f7e6860d08d9a02d760169ae039f6aa95836441"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-apk-libsepol-3.11-r3",
+      "relationshipType": "GENERATED_FROM",
+      "relatedSpdxElement": "SPDXRef-Package-Source-github.com-SELinuxProject-selinux.git-libsepol-3.11-2233a23a4d4f1bf29054037babec13f30d038e65-0"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Image-sha256-37ad7b4a17096339d9c2f7ce8341747eb4f21b5b826b37cbdf27600c87092c50",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Package-apk-libsepol-3.11-r3"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-apk-libselinux-3.11-r2",
+      "relationshipType": "DESCRIBED_BY",
+      "relatedSpdxElement": "SPDXRef-Package-Melange-packages-libselinux.yaml-7f7e6860d08d9a02d760169ae039f6aa95836441"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-apk-libselinux-3.11-r2",
+      "relationshipType": "GENERATED_FROM",
+      "relatedSpdxElement": "SPDXRef-Package-Source-github.com-SELinuxProject-selinux.git-libselinux-3.11-2233a23a4d4f1bf29054037babec13f30d038e65-0"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Image-sha256-37ad7b4a17096339d9c2f7ce8341747eb4f21b5b826b37cbdf27600c87092c50",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Package-apk-libselinux-3.11-r2"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-apk-libxcrypt-4.5.2-r5",
+      "relationshipType": "DESCRIBED_BY",
+      "relatedSpdxElement": "SPDXRef-Package-Melange-packages-libxcrypt.yaml-4b3a29670e2236e083fe1a19f979353ebbc90cde"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-apk-libxcrypt-4.5.2-r5",
+      "relationshipType": "GENERATED_FROM",
+      "relatedSpdxElement": "SPDXRef-Package-Source-github.com-besser82-libxcrypt-v4.5.2-db70b42bd7b2a5b00a8580c8dec0aa66791c950a-0"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Image-sha256-37ad7b4a17096339d9c2f7ce8341747eb4f21b5b826b37cbdf27600c87092c50",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Package-apk-libxcrypt-4.5.2-r5"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-apk-libcrypt1-2.44-2.44-r14",
+      "relationshipType": "DESCRIBED_BY",
+      "relatedSpdxElement": "SPDXRef-Package-Melange-packages-glibc-2.44.yaml-9b1437ba3a6c440492f89aab47285222d2ea666f"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-apk-libcrypt1-2.44-2.44-r14",
+      "relationshipType": "GENERATED_FROM",
+      "relatedSpdxElement": "SPDXRef-Package-Source-gitlab.com-gnutools-glibc.git-release-2.44-master-c5c6fc6f449dbc95e3a68cacd61852dc0a48e57c-0"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Image-sha256-37ad7b4a17096339d9c2f7ce8341747eb4f21b5b826b37cbdf27600c87092c50",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Package-apk-libcrypt1-2.44-2.44-r14"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-apk-linux-pam-1.7.3-r0",
+      "relationshipType": "DESCRIBED_BY",
+      "relatedSpdxElement": "SPDXRef-Package-Melange-packages-linux-pam.yaml-7f7e6860d08d9a02d760169ae039f6aa95836441"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-apk-linux-pam-1.7.3-r0",
+      "relationshipType": "GENERATED_FROM",
+      "relatedSpdxElement": "SPDXRef-Package-Source-github.com-linux-pam-linux-pam-v1.7.3-28fce1fd55b003fec90f34e5bc785e9439b216f2-0"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Image-sha256-37ad7b4a17096339d9c2f7ce8341747eb4f21b5b826b37cbdf27600c87092c50",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Package-apk-linux-pam-1.7.3-r0"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-apk-libcap-2.78-r3",
+      "relationshipType": "DESCRIBED_BY",
+      "relatedSpdxElement": "SPDXRef-Package-Melange-packages-libcap.yaml-7f7e6860d08d9a02d760169ae039f6aa95836441"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-apk-libcap-2.78-r3",
+      "relationshipType": "GENERATED_FROM",
+      "relatedSpdxElement": "SPDXRef-Package-Source-kernel.googlesource.com-pub-scm-libs-libcap-libcap.git-v1.2.78-a1fef85d27d0ee12729a64d1c9b2183c6007e56a-0"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Image-sha256-37ad7b4a17096339d9c2f7ce8341747eb4f21b5b826b37cbdf27600c87092c50",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Package-apk-libcap-2.78-r3"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-apk-bubblewrap-0.13.0-r0",
+      "relationshipType": "DESCRIBED_BY",
+      "relatedSpdxElement": "SPDXRef-Package-Melange-packages-bubblewrap.yaml-7f7e6860d08d9a02d760169ae039f6aa95836441"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-apk-bubblewrap-0.13.0-r0",
+      "relationshipType": "GENERATED_FROM",
+      "relatedSpdxElement": "SPDXRef-Package-Source-github.com-containers-bubblewrap-v0.13.0-719a4fd474d44b26906bcf2b1b0fb6eddd8d56d0-0"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Image-sha256-37ad7b4a17096339d9c2f7ce8341747eb4f21b5b826b37cbdf27600c87092c50",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Package-apk-bubblewrap-0.13.0-r0"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-apk-melange-0.66.0-r1",
+      "relationshipType": "DESCRIBED_BY",
+      "relatedSpdxElement": "SPDXRef-Package-Melange-packages-melange.yaml-4b5d9a43c14e4b73cc6d1ee5cebfef94e8b8625c"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-apk-melange-0.66.0-r1",
+      "relationshipType": "GENERATED_FROM",
+      "relatedSpdxElement": "SPDXRef-Package-Source-github.com-chainguard-dev-melange-v0.66.0-8019783a15a242405ece98f7df100ca31f753e97-0"
+    },
+    {
+      "spdxElementId": "SPDXRef-Package-Image-sha256-37ad7b4a17096339d9c2f7ce8341747eb4f21b5b826b37cbdf27600c87092c50",
+      "relationshipType": "CONTAINS",
+      "relatedSpdxElement": "SPDXRef-Package-apk-melange-0.66.0-r1"
+    }
+  ]
+}

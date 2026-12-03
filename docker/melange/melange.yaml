@@ -1,0 +1,12 @@
+contents:
+  keyring:
+    - ../../keys/melange.rsa.pub
+
+  repositories:
+    - https://pub-3a8f2e6595544a6a883e17caa4383bdd.r2.dev
+
+  packages:
+    - melange
+
+archs:
+  - x86_64

@@ -1,0 +1,73 @@
+{
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "name": "sbom-sha256:13da88b82772dc6476fa783d6cb54c3dd61a18eb60f409ad6b44af43372b3a8c",
+  "spdxVersion": "SPDX-2.3",
+  "creationInfo": {
+    "created": "1970-01-01T00:00:00Z",
+    "creators": [
+      "Tool: apko (1.5.5)",
+      "Organization: Chainguard, Inc"
+    ],
+    "licenseListVersion": "3.27"
+  },
+  "dataLicense": "CC0-1.0",
+  "documentNamespace": "https://spdx.org/spdxdocs/apko/",
+  "documentDescribes": [
+    "SPDXRef-Package-sha256-13da88b82772dc6476fa783d6cb54c3dd61a18eb60f409ad6b44af43372b3a8c"
+  ],
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-Package-sha256-13da88b82772dc6476fa783d6cb54c3dd61a18eb60f409ad6b44af43372b3a8c",
+      "name": "sha256:13da88b82772dc6476fa783d6cb54c3dd61a18eb60f409ad6b44af43372b3a8c",
+      "versionInfo": "sha256:13da88b82772dc6476fa783d6cb54c3dd61a18eb60f409ad6b44af43372b3a8c",
+      "filesAnalyzed": false,
+      "description": "Multi-arch image index",
+      "downloadLocation": "NOASSERTION",
+      "supplier": "Organization: Chainguard, Inc.",
+      "sourceInfo": "Generated at image build time by apko",
+      "primaryPackagePurpose": "CONTAINER",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "13da88b82772dc6476fa783d6cb54c3dd61a18eb60f409ad6b44af43372b3a8c"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:oci/melange@sha256:13da88b82772dc6476fa783d6cb54c3dd61a18eb60f409ad6b44af43372b3a8c?mediaType=application%2Fvnd.oci.image.index.v1%2Bjson",
+          "referenceType": "purl"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-Package-sha256-37ad7b4a17096339d9c2f7ce8341747eb4f21b5b826b37cbdf27600c87092c50",
+      "name": "sha256:37ad7b4a17096339d9c2f7ce8341747eb4f21b5b826b37cbdf27600c87092c50",
+      "versionInfo": "sha256:37ad7b4a17096339d9c2f7ce8341747eb4f21b5b826b37cbdf27600c87092c50",
+      "filesAnalyzed": false,
+      "downloadLocation": "NOASSERTION",
+      "supplier": "Organization: Chainguard, Inc.",
+      "primaryPackagePurpose": "CONTAINER",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "37ad7b4a17096339d9c2f7ce8341747eb4f21b5b826b37cbdf27600c87092c50"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceLocator": "pkg:oci/melange@sha256:37ad7b4a17096339d9c2f7ce8341747eb4f21b5b826b37cbdf27600c87092c50?arch=amd64\u0026mediaType=application%2Fvnd.oci.image.manifest.v1%2Bjson\u0026os=linux",
+          "referenceType": "purl"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "spdxElementId": "SPDXRef-Package-sha256-13da88b82772dc6476fa783d6cb54c3dd61a18eb60f409ad6b44af43372b3a8c",
+      "relationshipType": "VARIANT_OF",
+      "relatedSpdxElement": "SPDXRef-Package-sha256-37ad7b4a17096339d9c2f7ce8341747eb4f21b5b826b37cbdf27600c87092c50"
+    }
+  ]
+}

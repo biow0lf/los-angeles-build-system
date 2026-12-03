@@ -12,6 +12,7 @@ packages:
   - dos2unix
   - physfs
   - plymouth
+  - dracut
 
   # - glad
   # - sdl2_image

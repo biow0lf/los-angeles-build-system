@@ -16,6 +16,7 @@ packages:
   - mangowm
   - python
   - libtorrent
+  - rtorrent
 
   # - glad
   # - sdl2_image

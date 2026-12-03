@@ -1,0 +1,47 @@
+# SPDX-FileCopyrightText: 2026 Igor Zubkov <igor.zubkov@gmail.com>
+# SPDX-License-Identifier: 0BSD
+
+package:
+  name: rtorrent
+  version: 0.16.25
+  epoch: 0
+  description: Ncurses BitTorrent client based on libTorrent
+  url: https://rtorrent.net
+  copyright:
+    - license: GPL-2.0-or-later
+  dependencies:
+    runtime:
+      - libtorrent=${{package.version}}
+
+environment:
+  contents:
+    packages:
+      - build-base
+      - busybox
+      - libtorrent-dev=${{package.version}}
+      - ncurses-dev
+      - zlib-dev
+      - systemd-dev
+
+pipeline:
+  - uses: fetch
+    with:
+      uri: https://github.com/rakshasa/rtorrent-archive/raw/master/rtorrent-${{package.version}}.tar.gz
+      expected-sha256: d9c17e0fae59f0cb7533966f3ed778e9df701ad84d5dd50e9bae2aefe0f00a2a
+
+  # --with-xmlrpc-c=PATH    enable XMLRPC-C support
+  # --with-lua              enable LUA support
+  # --with-xmlrpc-tinyxml2  enable XMLRPC support via tinyxml2
+  - uses: autoconf/configure
+    with:
+      opts: |
+        --disable-silent-rules \
+        --disable-debug \
+        --with-ncurses \
+        --with-systemd
+
+  - uses: autoconf/make
+
+  - uses: autoconf/make-install
+
+  - uses: strip

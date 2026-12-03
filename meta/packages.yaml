@@ -10,9 +10,9 @@ packages:
   - bison
   - gawk
   - dos2unix
+  - physfs
 
   # - glad
-  # - physfs
   # - sdl2_image
   # - supertux
   # - glm

@@ -9,6 +9,7 @@ packages:
   - gzip
   - bison
   - gawk
+  - dos2unix
 
   # - glad
   # - physfs

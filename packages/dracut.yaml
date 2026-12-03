@@ -3,12 +3,13 @@
 
 package:
   name: dracut
-  version: 112
-  epoch: 1 # add runtime dependency findmnt
+  version: 113
+  epoch: 0
   description: "Initramfs generator using udev"
   url: https://github.com/dracut-ng/dracut
   copyright:
     - license: "GPL-2.0-or-later AND LGPL-2.1-or-later AND GPL-2.0-only"
+  # TODO: fix runtime deps
   dependencies:
     runtime:
       - findmnt
@@ -27,8 +28,8 @@ environment:
 pipeline:
   - uses: fetch
     with:
-      uri: https://github.com/dracut-ng/dracut/archive/refs/tags/112.tar.gz
-      expected-sha256: 839d21eb4bd27bb0ee40d74c9da46df088c2e1425fcd8c3ea62b7e3a3dd28a91
+      uri: https://github.com/dracut-ng/dracut/archive/refs/tags/${{package.version}}.tar.gz
+      expected-sha256: a476ed20c8675ab6fd760a8210b2393afca0321d411747f3976f54fbb4b436b3
 
   - uses: autoconf/configure
     with:
@@ -36,6 +37,11 @@ pipeline:
         --enable-dracut-cpio
 
   - uses: autoconf/make
+
+# TODO: enable
+#  - name: "make check"
+#    runs: |
+#      make check
 
   - uses: autoconf/make-install
 

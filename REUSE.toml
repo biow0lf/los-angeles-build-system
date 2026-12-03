@@ -4,3 +4,8 @@ version = 1
 SPDX-FileCopyrightText = "2026 Igor Zubkov <igor.zubkov@gmail.com>"
 SPDX-License-Identifier = "0BSD"
 path = "packages/**"
+
+[[annotations]]
+SPDX-FileCopyrightText = "2026 Igor Zubkov <igor.zubkov@gmail.com>"
+SPDX-License-Identifier = "0BSD"
+path = "pipelines/friendly/**"

@@ -11,6 +11,7 @@ packages:
   - gawk
   - dos2unix
   - physfs
+  - plymouth
 
   # - glad
   # - sdl2_image

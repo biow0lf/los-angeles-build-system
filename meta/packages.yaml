@@ -13,6 +13,7 @@ packages:
   - physfs
   - plymouth
   - dracut
+  - mangowm
 
   # - glad
   # - sdl2_image

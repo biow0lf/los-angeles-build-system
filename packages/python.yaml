@@ -1,0 +1,149 @@
+# SPDX-FileCopyrightText: 2026 Igor Zubkov <igor.zubkov@gmail.com>
+# SPDX-License-Identifier: 0BSD
+
+package:
+  name: python
+  version: 3.15.2
+  epoch: 0
+  description: The Python programming language
+  url: https://www.python.org/
+  copyright:
+    - license: PSF-2.0
+
+environment:
+  contents:
+    packages:
+      - build-base
+      - busybox
+
+pipeline:
+  - uses: fetch
+    with:
+      uri: https://www.python.org/ftp/python/3.15.2/Python-3.15.2.tgz
+      expected-sha256: f74e1db0eabd651cd01e4e2a00201bd41866abe74869ab716f9bf33cbbaa0943
+
+  # 2026/12/03 11:22:45 INFO checking for --with-static-libpython... yes
+  # 2026/12/03 11:23:57 INFO checking for uuid.h... no
+  # 2026/12/03 11:23:57 INFO checking for uuid >= 2.20... no
+  # 2026/12/03 11:23:58 INFO checking for uuid/uuid.h... no
+  # 2026/12/03 11:23:58 INFO checking for uuid/uuid.h... (cached) no
+  # 2026/12/03 11:23:58 INFO checking for library containing sem_init... none required
+  # 2026/12/03 11:23:59 INFO checking for textdomain in -lintl... no
+  # 2026/12/03 11:23:59 INFO checking for --with-tzpath... "/usr/share/zoneinfo:/usr/lib/zoneinfo:/usr/share/lib/zoneinfo:/etc/zoneinfo"
+  # 2026/12/03 11:24:00 INFO checking for t_open in -lnsl... no
+  # 2026/12/03 11:24:00 INFO checking for socket in -lsocket... no
+  # 2026/12/03 11:24:00 INFO checking for --with-libs... no
+  # 2026/12/03 11:24:00 INFO checking for --with-system-expat... no
+  # 2026/12/03 11:24:00 INFO checking for libffi... no
+  # 2026/12/03 11:24:01 INFO checking for ffi.h... no
+  # 2026/12/03 11:24:01 INFO checking libffi has complex type support... no
+  # 2026/12/03 11:24:01 INFO checking for --with-system-libmpdec... yes
+  # 2026/12/03 11:24:01 INFO checking for libmpdec >= 2.5.0... no
+  # 2026/12/03 11:24:01 INFO checking for --with-decimal-contextvar... yes
+  # 2026/12/03 11:24:01 INFO checking for sqlite3 >= 3.15.2... no
+  # 2026/12/03 11:24:02 INFO checking for sqlite3.h... no
+  # 2026/12/03 11:24:02 INFO checking for --enable-loadable-sqlite-extensions... no
+  # 2026/12/03 11:24:03 INFO checking for gdbm.h... no
+  # 2026/12/03 11:24:03 INFO checking for ndbm.h... no
+  # 2026/12/03 11:24:03 INFO checking for ndbm presence and linker args...  ()
+  # 2026/12/03 11:24:03 INFO checking for gdbm/ndbm.h... no
+  # 2026/12/03 11:24:04 INFO checking for gdbm-ndbm.h... no
+  # 2026/12/03 11:24:04 INFO checking for db.h... no
+  # 2026/12/03 11:24:04 INFO checking for --with-dbmliborder... gdbm:ndbm:bdb
+  # 2026/12/03 11:24:09 INFO checking for --with-mimalloc... yes
+  # 2026/12/03 11:24:09 INFO checking for --with-pymalloc... yes
+  # 2026/12/03 11:24:09 INFO checking for --with-pymalloc-hugepages... no
+  # 2026/12/03 11:26:11 INFO checking for zlib >= 1.2.2.1... no
+  # 2026/12/03 11:26:11 INFO checking for zlib.h... no
+  # 2026/12/03 11:26:11 INFO checking for bzip2... no
+  # 2026/12/03 11:26:12 INFO checking for bzlib.h... no
+  # 2026/12/03 11:26:12 INFO checking for liblzma... no
+  # 2026/12/03 11:26:12 INFO checking for lzma.h... no
+  # 2026/12/03 11:26:12 INFO checking for libzstd >= 1.4.5... no
+  # 2026/12/03 11:26:13 INFO checking for library containing ZDICT_finalizeDictionary... no
+  # 2026/12/03 11:27:09 INFO checking for ncursesw... no
+  # 2026/12/03 11:27:09 INFO checking for ncurses... no
+  # 2026/12/03 11:27:10 INFO checking for ncursesw/curses.h... no
+  # 2026/12/03 11:27:10 INFO checking for ncursesw/ncurses.h... no
+  # 2026/12/03 11:27:11 INFO checking for ncursesw/panel.h... no
+  # 2026/12/03 11:27:11 INFO checking for ncurses/curses.h... no
+  # 2026/12/03 11:27:11 INFO checking for ncurses/ncurses.h... no
+  # 2026/12/03 11:27:12 INFO checking for ncurses/panel.h... no
+  # 2026/12/03 11:27:12 INFO checking for curses.h... no
+  # 2026/12/03 11:27:13 INFO checking for ncurses.h... no
+  # 2026/12/03 11:27:13 INFO checking for panel.h... no
+  # 2026/12/03 11:27:15 INFO checking for library containing initscr... no
+  # 2026/12/03 11:27:16 INFO checking for library containing update_panels... no
+  # 2026/12/03 11:27:17 INFO checking for term.h... no
+  # 2026/12/03 11:27:31 INFO checking for include/openssl/ssl.h in /usr/local/ssl... no
+  # 2026/12/03 11:27:31 INFO checking for include/openssl/ssl.h in /usr/lib/ssl... no
+  # 2026/12/03 11:27:31 INFO checking for include/openssl/ssl.h in /usr/ssl... no
+  # 2026/12/03 11:27:31 INFO checking for include/openssl/ssl.h in /usr/pkg... no
+  # 2026/12/03 11:27:31 INFO checking for include/openssl/ssl.h in /usr/local... no
+  # 2026/12/03 11:27:31 INFO checking for include/openssl/ssl.h in /usr... no
+  # 2026/12/03 11:27:32 INFO checking whether compiling and linking against OpenSSL works... no
+  # 2026/12/03 11:27:32 INFO checking for --with-openssl-rpath...
+  # 2026/12/03 11:27:32 INFO checking whether OpenSSL provides required ssl module APIs... no
+  # 2026/12/03 11:27:32 INFO checking whether OpenSSL provides required hashlib module APIs... no
+  # 2026/12/03 11:27:34 WARN configure: WARNING: no system libmpdec found; falling back to pure-Python version for the decimal module
+  # 2026/12/03 11:27:34 INFO checking for stdlib extension module _md5... yes
+  # 2026/12/03 11:27:34 INFO checking for stdlib extension module _sha1... yes
+  # 2026/12/03 11:27:34 INFO checking for stdlib extension module _sha2... yes
+  # 2026/12/03 11:27:34 INFO checking for stdlib extension module _sha3... yes
+  # 2026/12/03 11:27:34 INFO checking for stdlib extension module _blake2... yes
+  # 2026/12/03 11:27:34 INFO checking for stdlib extension module _hmac... yes
+  # 2026/12/03 11:27:34 INFO checking for stdlib extension module _ctypes... missing
+  # 2026/12/03 11:27:34 INFO checking for stdlib extension module _curses... missing
+  # 2026/12/03 11:27:34 INFO checking for stdlib extension module _curses_panel... missing
+  # 2026/12/03 11:27:34 INFO checking for stdlib extension module _decimal... missing
+  # 2026/12/03 11:27:34 WARN configure: WARNING: no system libmpdec found; falling back to pure-Python version for the decimal module
+  # 2026/12/03 11:27:34 INFO checking for stdlib extension module _dbm... missing
+  # 2026/12/03 11:27:34 INFO checking for stdlib extension module _gdbm... missing
+  # 2026/12/03 11:27:34 INFO checking for stdlib extension module readline... missing
+  # 2026/12/03 11:27:34 INFO checking for stdlib extension module _sqlite3... disabled
+  # 2026/12/03 11:27:34 INFO checking for stdlib extension module _tkinter... missing
+  # 2026/12/03 11:27:34 INFO checking for stdlib extension module _uuid... missing
+  # 2026/12/03 11:27:34 INFO checking for stdlib extension module zlib... missing
+  # 2026/12/03 11:27:34 INFO checking for stdlib extension module _bz2... missing
+  # 2026/12/03 11:27:34 INFO checking for stdlib extension module _lzma... missing
+  # 2026/12/03 11:27:34 INFO checking for stdlib extension module _zstd... missing
+  # 2026/12/03 11:27:34 INFO checking for stdlib extension module _ssl... missing
+  # 2026/12/03 11:27:34 INFO checking for stdlib extension module _hashlib... missing
+  # 2026/12/03 11:27:34 INFO checking for stdlib extension module _testcapi... yes
+  # 2026/12/03 11:27:34 INFO checking for stdlib extension module _testclinic... yes
+  # 2026/12/03 11:27:34 INFO checking for stdlib extension module _testclinic_limited... yes
+  # 2026/12/03 11:27:34 INFO checking for stdlib extension module _testlimitedcapi... yes
+  # 2026/12/03 11:27:34 INFO checking for stdlib extension module _testinternalcapi... yes
+  # 2026/12/03 11:27:34 INFO checking for stdlib extension module _testbuffer... yes
+  # 2026/12/03 11:27:34 INFO checking for stdlib extension module _testimportmultiple... yes
+  # 2026/12/03 11:27:34 INFO checking for stdlib extension module _testmultiphase... yes
+  # 2026/12/03 11:27:34 INFO checking for stdlib extension module _testsinglephase... yes
+  # 2026/12/03 11:27:34 INFO checking for stdlib extension module xxsubtype... yes
+  # 2026/12/03 11:27:34 INFO checking for stdlib extension module _xxtestfuzz... yes
+  # 2026/12/03 11:27:34 INFO checking for stdlib extension module _ctypes_test... missing
+  # 2026/12/03 11:27:34 INFO checking for stdlib extension module xxlimited... yes
+  # 2026/12/03 11:27:34 INFO checking for stdlib extension module xxlimited_35... yes
+  # 2026/12/03 11:27:34 INFO checking for stdlib extension module xxlimited_3_13... yes
+  - uses: autoconf/configure
+    with:
+      opts: |
+        --enable-shared \
+        --enable-ipv6 \
+        --enable-experimental-jit=no \
+        --with-system-expat \
+        --with-system-libmpdec
+
+  - uses: autoconf/make
+
+  - uses: autoconf/make-install
+
+  - uses: strip
+
+subpackages:
+  - name: python-dev
+    pipeline:
+      - uses: split/dev
+    dependencies:
+      runtime:
+        - python=${{package.full-version}}
+    description: python dev

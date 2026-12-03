@@ -4,14 +4,11 @@
 package:
   name: rtorrent
   version: 0.16.25
-  epoch: 0
+  epoch: 1
   description: Ncurses BitTorrent client based on libTorrent
   url: https://rtorrent.net
   copyright:
     - license: GPL-2.0-or-later
-  dependencies:
-    runtime:
-      - libtorrent=${{package.version}}
 
 environment:
   contents:

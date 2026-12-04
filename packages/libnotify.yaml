@@ -1,7 +1,7 @@
 package:
   name: libnotify
   version: "0.8.9"
-  epoch: 2
+  epoch: 3
   description: "GNOME/libnotify mirror"
   copyright:
     - license: LGPL-2.1-or-later
@@ -16,7 +16,6 @@ environment:
       - busybox
       - cairo-dev
       - dbus-dev
-      - dbus-libs
       - fribidi-dev
       - gdk-pixbuf-dev
       - glib-dev

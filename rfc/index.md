@@ -61,3 +61,9 @@ For ruby apps development, install ruby via rbenv.
 ## 0BSD
 
 ## Wolfi
+
+## linux-pam
+
+## selinux
+
+## AppArmor

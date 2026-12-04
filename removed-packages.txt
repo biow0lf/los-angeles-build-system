@@ -25,6 +25,9 @@ py3.13-meson
 py3.13-meson-bin
 cpio-doc
 cpio-lang
+dbus-doc
+dbus-libs
+dbus-x11
 #py3-meson-python
 #py3-supported-meson-python
 #py3.10-meson-python

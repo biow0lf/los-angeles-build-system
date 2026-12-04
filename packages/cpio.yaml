@@ -1,0 +1,45 @@
+# SPDX-FileCopyrightText: 2026 Igor Zubkov <igor.zubkov@gmail.com>
+# SPDX-License-Identifier: 0BSD
+
+package:
+  name: cpio
+  version: 2.15
+  epoch: 1
+  description: A tool to copy files into or out of a cpio or tar archive
+  url: https://www.gnu.org/software/cpio
+  copyright:
+    - license: GPL-3.0-or-later
+
+environment:
+  contents:
+    packages:
+      - build-base
+      - busybox
+      - gettext-dev
+
+pipeline:
+  - uses: fetch
+    with:
+      uri: https://ftp.gnu.org/gnu/cpio/cpio-2.15.tar.gz
+      expected-sha256: efa50ef983137eefc0a02fdb51509d624b5e3295c980aa127ceee4183455499e
+
+  - name: "apply LFS workarounds..."
+    runs: |
+      sed -e "/^extern int (\*xstat)/s/()/(const char * restrict,  struct stat * restrict)/" -i src/extern.h
+      sed -e "/^int (\*xstat)/s/()/(const char * restrict,  struct stat * restrict)/" -i src/global.c
+
+  - uses: autoconf/configure
+    with:
+      opts: |
+        --disable-silent-rules \
+        --with-rmt=/dev/null
+
+  - uses: autoconf/make
+
+  # - name: "make check"
+  #   runs: |
+  #     make check
+
+  - uses: autoconf/make-install
+
+  - uses: strip

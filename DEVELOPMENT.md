@@ -92,4 +92,8 @@ Status: planned
 * htop
 * btop
 
+Goal: useful TUI apps list
+
+Status: partially done
+
 ## Stage 9: polishing and updating everything

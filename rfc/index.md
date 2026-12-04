@@ -12,6 +12,24 @@
 
 [Read more](./0002-static-libraries.md).
 
+## Static binaries
+
+## Bundled libraries
+
+## Python
+
+Not for hosting. Use official docker image for python.
+
+For development, install from ???
+
+## Ruby
+
+Not for hosting. Use official docker image for ruby.
+
+For ruby apps development, install ruby via rbenv.
+
+## ca-certificates
+
 ## systemd
 
 [Read more](./0003-systemd.md).
@@ -33,3 +51,7 @@
 ## pipewire
 
 ## IPv6
+
+## 0BSD
+
+## Wolfi

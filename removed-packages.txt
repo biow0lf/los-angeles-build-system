@@ -13,3 +13,5 @@ make-doc
 gawk-doc
 gawk-lang
 ninja-build
+meson-doc
+#samurai

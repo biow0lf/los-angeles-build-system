@@ -1,0 +1,39 @@
+# SPDX-FileCopyrightText: 2026 Igor Zubkov <igor.zubkov@gmail.com>
+# SPDX-License-Identifier: 0BSD
+
+package:
+  name: meson
+  version: 1.12.1
+  epoch: 1
+  description: High productivity build system
+  url: https://mesonbuild.com
+  copyright:
+    - license: Apache-2.0
+  dependencies:
+    runtime:
+      - ninja
+
+environment:
+  contents:
+    packages:
+      - build-base
+      - busybox
+      - python
+      - python-setuptools
+
+pipeline:
+  - uses: fetch
+    with:
+      uri: https://github.com/mesonbuild/meson/releases/download/${{package.version}}/meson-${{package.version}}.tar.gz
+      expected-sha256: ab0a6ca09f8ef70c564c8241fb5a23957886a0b53fb58412b5e07eaf07dba743
+
+  - name: "Build wheel"
+    runs: |
+      pip3 wheel -w dist --no-build-isolation --no-deps --no-cache-dir .
+
+  - name: "Install wheel"
+    runs: |
+      pip3 install --no-index --find-links dist --root ${{targets.destdir}} meson
+
+      install -vDm644 data/shell-completions/bash/meson /usr/share/bash-completion/completions/meson
+      install -vDm644 data/shell-completions/zsh/_meson /usr/share/zsh/site-functions/_meson

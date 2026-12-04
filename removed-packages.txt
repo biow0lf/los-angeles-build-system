@@ -12,3 +12,4 @@ m4-doc
 make-doc
 gawk-doc
 gawk-lang
+ninja-build

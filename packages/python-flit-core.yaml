@@ -4,9 +4,9 @@
 package:
   name: python-flit-core
   version: 4.2.0
-  epoch: 0
+  epoch: 1
   description: A PEP 517 build backend for packages using Flit
-  url: https://github.com/pypa/flit/
+  url: https://pypi.org/project/flit-core/
   copyright:
     - license: BSD-3-Clause
 

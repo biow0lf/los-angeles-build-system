@@ -4,7 +4,7 @@
 package:
   name: openal
   version: 1.25.2
-  epoch: 0
+  epoch: 1
   description: "Cross-platform 3D audio library, software implementation"
   url: https://github.com/kcat/openal-soft
   copyright:
@@ -23,7 +23,6 @@ environment:
       - zlib-dev
       - jack-dev
       - cmake
-      - ninja-build
 
 pipeline:
   - uses: fetch
@@ -31,19 +30,12 @@ pipeline:
       uri: https://github.com/kcat/openal-soft/archive/refs/tags/1.25.2.tar.gz
       expected-sha256: fb27e5839aa11f0e5b9d33756965291fad5d6909ab928ea1f796f4a1a6877894
 
-  - runs: |
-      cmake -B output -G Ninja \
-        -DCMAKE_MAKE_PROGRAM="/usr/lib/ninja-build/bin/ninja" \
-        -DCMAKE_INSTALL_PREFIX=/usr \
-        -DCMAKE_INSTALL_LIBDIR=lib \
-        -DCMAKE_BUILD_TYPE=Release \
-        -DCMAKE_VERBOSE_MAKEFILE=ON
+  # 2026/12/04 04:24:56 INFO -- Could NOT find SndFile (missing: SNDFILE_LIBRARY SNDFILE_INCLUDE_DIR)
+  - uses: cmake/configure
 
-  - runs: |
-      VERBOSE=1 cmake --build output
+  - uses: cmake/build
 
-  - runs: |
-      DESTDIR="${{targets.contextdir}}" cmake --install output
+  - uses: cmake/install
 
   - uses: strip
 

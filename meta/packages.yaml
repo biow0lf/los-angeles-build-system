@@ -24,6 +24,8 @@ packages:
   - libtorrent
   - rtorrent
   - cpio
+  - openal
+  - libao
 
   # - glad
   # - sdl2_image

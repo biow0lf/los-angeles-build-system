@@ -44,6 +44,12 @@ For ruby apps development, install ruby via rbenv.
 
 ## oss
 
+## other sound systems
+
+2026/12/04 04:40:34 INFO     ARTS live output: ............ no
+2026/12/04 04:40:34 INFO     ESD live output: ............. no
+2026/12/04 04:40:34 INFO     NAS live output: ............. no
+
 ## tests
 
 ## pulseaudio

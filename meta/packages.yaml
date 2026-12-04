@@ -27,6 +27,7 @@ packages:
   - openal
   - libao
   - which
+  - mpg123
 
   # - glad
   # - sdl2_image
@@ -126,7 +127,6 @@ packages:
   # - mobile-broadband-provider-info
   # - modemmanager
   # - moor
-  # - mpg123
   # - mpv
   # - muparser
   # - neohtop

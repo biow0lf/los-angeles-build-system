@@ -3,8 +3,8 @@
 
 package:
   name: mpg123
-  version: 1.34.0
-  epoch: 1
+  version: 1.34.1
+  epoch: 0
   description: "Fast console MPEG Audio Player and decoder library"
   url: https://mpg123.org
   copyright:
@@ -24,7 +24,7 @@ pipeline:
   - uses: fetch
     with:
       uri: https://mpg123.org/download/${{package.name}}-${{package.version}}.tar.bz2
-      expected-sha256: 1973178986722c26d960ff706607fa409f657c06fba33b085cdf86e76a495e57
+      expected-sha256: e96ff1978a60511fa2e23c06bcd056d81f57e2a11de7d3dcbbaca71975fcb0ad
 
   - uses: autoconf/configure
     with:

@@ -1,0 +1,31 @@
+# SPDX-FileCopyrightText: 2026 Igor Zubkov <igor.zubkov@gmail.com>
+# SPDX-License-Identifier: 0BSD
+
+name: Configure project with meson
+
+needs:
+  packages:
+    - meson
+
+inputs:
+  output-dir:
+    description: Output directory for meson build
+    default: build
+  opts:
+    description: Extra options for meson configure
+
+pipeline:
+  # Default options:
+  #   --prefix=/usr          -- for default prefix
+  #   --wrap-mode=nodownload -- Don't download any subprojects
+  #   --buildtype=custom     -- custom build type (for support -O2 -g)
+  #   --Ddebug=true          -- Enable debug symbols and other information (-g)
+  #   --Doptimization=2      -- Optimization level (-O2)
+  - runs: |
+      meson setup . ${{inputs.output-dir}} \
+        --prefix=/usr \
+        --wrap-mode=nodownload \
+        --buildtype=custom \
+        --Ddebug=true \
+        --Doptimization=2 \
+        ${{inputs.opts}}

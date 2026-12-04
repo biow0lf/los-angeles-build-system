@@ -26,6 +26,7 @@ packages:
   - cpio
   - openal
   - libao
+  - which
 
   # - glad
   # - sdl2_image
@@ -95,7 +96,6 @@ packages:
   # - kanshi
   # - labwc
   # - lib32-zlib
-  # - libao
   # - libcanberra
   # - libdisplay-info
   # - libdrm

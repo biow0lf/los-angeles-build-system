@@ -4,7 +4,7 @@
 package:
   name: mpg123
   version: 1.34.0
-  epoch: 0
+  epoch: 1
   description: "Fast console MPEG Audio Player and decoder library"
   url: https://mpg123.org
   copyright:
@@ -33,7 +33,7 @@ pipeline:
         --enable-modules=yes \
         --disable-static \
         --with-default-audio=alsa \
-        --with-audio=alsa,jack,pulse,dummy
+        --with-audio=alsa,jack,pulse,oss,dummy
 
   - uses: autoconf/make
 
@@ -73,3 +73,14 @@ subpackages:
           mkdir -p ${{targets.subpkgdir}}/usr/lib/mpg123/
 
           mv ${{targets.destdir}}/usr/lib/mpg123/output_pulse.so ${{targets.subpkgdir}}/usr/lib/mpg123/
+
+  - name: mpg123-oss
+    description: mpg123 output plugin for OSS
+    dependencies:
+      runtime:
+        - mpg123=${{package.full-version}}
+    pipeline:
+      - runs: |
+          mkdir -p ${{targets.subpkgdir}}/usr/lib/mpg123/
+
+          mv ${{targets.destdir}}/usr/lib/mpg123/output_oss.so ${{targets.subpkgdir}}/usr/lib/mpg123/

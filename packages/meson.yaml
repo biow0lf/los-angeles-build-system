@@ -4,7 +4,7 @@
 package:
   name: meson
   version: 1.12.1
-  epoch: 1
+  epoch: 2
   description: High productivity build system
   url: https://mesonbuild.com
   copyright:
@@ -35,5 +35,8 @@ pipeline:
     runs: |
       pip3 install --no-index --find-links dist --root ${{targets.destdir}} meson
 
-      install -vDm644 data/shell-completions/bash/meson /usr/share/bash-completion/completions/meson
-      install -vDm644 data/shell-completions/zsh/_meson /usr/share/zsh/site-functions/_meson
+      mkdir -p ${{targets.destdir}}/usr/share/bash-completion/completions/
+      mkdir -p ${{targets.destdir}}/usr/share/zsh/site-functions/
+
+      install -m644 data/shell-completions/bash/meson ${{targets.destdir}}/usr/share/bash-completion/completions/meson
+      install -m644 data/shell-completions/zsh/_meson ${{targets.destdir}}/usr/share/zsh/site-functions/_meson

@@ -23,6 +23,7 @@ packages:
   - ninja
   - libtorrent
   - rtorrent
+  - cpio
 
   # - glad
   # - sdl2_image

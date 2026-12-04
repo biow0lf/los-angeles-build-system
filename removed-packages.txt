@@ -23,6 +23,8 @@ py3.12-meson
 py3.12-meson-bin
 py3.13-meson
 py3.13-meson-bin
+cpio-doc
+cpio-lang
 #py3-meson-python
 #py3-supported-meson-python
 #py3.10-meson-python

@@ -6,13 +6,14 @@ Goal: system that can build itself and build more packages.
 
 Status: DONE.
 
-## Stage 2: add kernel, linux-firmware, grub
+## Stage 2: add kernel, linux-firmware, grub, etc
 
 At this stage we are adding packages:
 
 * kernel
 * linux-firmware
 * grub
+* dracut
 
 Goal: bootable linux system.
 
@@ -41,7 +42,7 @@ Packages:
 
 Goal: bootable linux system with UI
 
-Status: planned
+Status: partially done
 
 ## Stage 5: Noctalia Shell
 
@@ -57,7 +58,7 @@ Packages:
 
 Goal: working Noctalia Shell
 
-Status: planned
+Status: partially done
 
 ## Stage 6: multimedia
 
@@ -74,7 +75,7 @@ Packages:
 
 Goal: watch videos and play audio.
 
-Status: planned
+Status: partially done
 
 ## Stage 7: Docker client and docker server
 

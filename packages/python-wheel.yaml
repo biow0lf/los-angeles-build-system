@@ -1,0 +1,34 @@
+# SPDX-FileCopyrightText: 2026 Igor Zubkov <igor.zubkov@gmail.com>
+# SPDX-License-Identifier: 0BSD
+
+package:
+  name: python-wheel
+  version: 0.48.0
+  epoch: 0
+  description: A built-package format for Python
+  url: https://pypi.org/project/wheel/
+  copyright:
+    - license: MIT
+
+environment:
+  contents:
+    packages:
+      - build-base
+      - busybox
+      - python
+      - python-flit-core
+      - python-packaging
+
+pipeline:
+  - uses: fetch
+    with:
+      uri: https://files.pythonhosted.org/packages/d0/20/50ed6bdf27dec98b568a8ae25dc599f35baa3d9709f9e83fd1edb56b9a90/wheel-0.48.0.tar.gz
+      expected-sha256: 94800765601e9171bf5d58d066e640662842bcedcbab982b2c90787a2c987322
+
+  - name: "Build wheel"
+    runs: |
+      pip3 wheel -w dist --no-build-isolation --no-deps --no-cache-dir .
+
+  - name: "Install wheel"
+    runs: |
+      pip3 install --no-index --find-links dist --root ${{targets.destdir}} wheel

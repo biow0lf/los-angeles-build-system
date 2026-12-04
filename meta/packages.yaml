@@ -17,6 +17,7 @@ packages:
   - python
   - python-flit-core
   - python-packaging
+  - python-wheel
   - libtorrent
   - rtorrent
 

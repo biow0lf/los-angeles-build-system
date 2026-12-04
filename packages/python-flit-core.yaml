@@ -1,0 +1,32 @@
+# SPDX-FileCopyrightText: 2026 Igor Zubkov <igor.zubkov@gmail.com>
+# SPDX-License-Identifier: 0BSD
+
+package:
+  name: python-flit-core
+  version: 4.2.0
+  epoch: 0
+  description: A PEP 517 build backend for packages using Flit
+  url: https://github.com/pypa/flit/
+  copyright:
+    - license: BSD-3-Clause
+
+environment:
+  contents:
+    packages:
+      - build-base
+      - busybox
+      - python
+
+pipeline:
+  - uses: fetch
+    with:
+      uri: https://files.pythonhosted.org/packages/d3/8b/0370578a456986d6995344967a479dd5c9d4e064681550c2a9594bb58b4a/flit_core-4.2.0.tar.gz
+      expected-sha256: 84e4e4d8fdd45ba2613800a3ebc6834de26d47ec9746efc3719f94181137b460
+
+  - name: "Build wheel"
+    runs: |
+      pip3 wheel -w dist --no-build-isolation --no-deps --no-cache-dir .
+
+  - name: "Install wheel"
+    runs: |
+      pip3 install --no-index --find-links dist --root ${{targets.destdir}} flit_core

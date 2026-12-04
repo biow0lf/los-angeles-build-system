@@ -30,6 +30,7 @@ packages:
   - libao
   - which
   - mpg123
+  - dbus
 
   # - glad
   # - sdl2_image

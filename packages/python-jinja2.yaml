@@ -1,0 +1,34 @@
+# SPDX-FileCopyrightText: 2026 Igor Zubkov <igor.zubkov@gmail.com>
+# SPDX-License-Identifier: 0BSD
+
+package:
+  name: python-jinja2
+  version: 3.1.6
+  epoch: 0
+  description: A simple pythonic template language written in Python
+  url: https://pypi.org/project/Jinja/
+  copyright:
+    - license: BSD-3-Clause
+
+environment:
+  contents:
+    packages:
+      - build-base
+      - busybox
+      - python
+      - python-flit-core
+      - python-markupsafe
+
+pipeline:
+  - uses: fetch
+    with:
+      uri: https://files.pythonhosted.org/packages/df/bf/f7da0350254c0ed7c72f3e33cef02e048281fec7ecec5f032d4aac52226b/jinja2-3.1.6.tar.gz
+      expected-sha256: 0137fb05990d35f1275a587e9aee6d56da821fc83491a0fb838183be43f66d6d
+
+  - name: "Build wheel"
+    runs: |
+      pip3 wheel -w dist --no-build-isolation --no-deps --no-cache-dir .
+
+  - name: "Install wheel"
+    runs: |
+      pip3 install --no-index --find-links dist --root ${{targets.destdir}} jinja2

@@ -6,6 +6,7 @@ name: Configure project with meson
 needs:
   packages:
     - meson
+    - ninja
 
 inputs:
   output-dir:
@@ -19,13 +20,13 @@ pipeline:
   #   --prefix=/usr          -- for default prefix
   #   --wrap-mode=nodownload -- Don't download any subprojects
   #   --buildtype=custom     -- custom build type (for support -O2 -g)
-  #   --Ddebug=true          -- Enable debug symbols and other information (-g)
-  #   --Doptimization=2      -- Optimization level (-O2)
+  #   -Ddebug=true           -- Enable debug symbols and other information (-g)
+  #   -Doptimization=2       -- Optimization level (-O2)
   - runs: |
       meson setup . ${{inputs.output-dir}} \
         --prefix=/usr \
         --wrap-mode=nodownload \
         --buildtype=custom \
-        --Ddebug=true \
-        --Doptimization=2 \
+        -Ddebug=true \
+        -Doptimization=2 \
         ${{inputs.opts}}

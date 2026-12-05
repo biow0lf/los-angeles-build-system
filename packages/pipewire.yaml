@@ -1,0 +1,67 @@
+package:
+  name: pipewire
+  version: 1.6.12
+  epoch: 0
+  description: Low-latency audio/video router and processor
+  url: https://pipewire.org
+  copyright:
+    - license: MIT
+
+environment:
+  contents:
+    packages:
+      - build-base
+      - busybox
+      - bash
+      - doxygen
+      - dbus-dev
+      - libselinux-dev
+      - systemd-dev
+      - glib-dev
+      - libdrm-dev
+      - gettext-dev
+      - ncurses-dev
+      - pulseaudio-dev
+      - wireplumber-dev
+      - alsa-lib-dev
+      - jack-dev
+      - readline-dev
+      - libsndfile-dev
+      - libusb-dev
+      - opus-dev
+      - avahi-dev
+      - fftw-dev
+      - libcanberra-dev
+      - libxfixes-dev
+
+pipeline:
+  - uses: fetch
+    with:
+      uri: https://gitlab.freedesktop.org/pipewire/pipewire/-/archive/1.6.12/pipewire-1.6.12.tar.bz2
+      expected-sha256: 21f8e48f8cd0eaf9ade514c5088c267317d2e99c947277841a8480e721147e23
+
+  # TODO: review configure and build process
+  # TODO: bluez
+  # TODO: gstreamer
+  # TODO: openssl
+  - uses: meson/configure
+    with:
+      opts: |
+        -D session-managers="[]" \
+        -D man=enabled
+
+  - uses: meson/compile
+
+  - uses: meson/install
+
+  - uses: strip
+
+subpackages:
+  - name: pipewire-dev
+    pipeline:
+      - uses: split/dev
+    dependencies:
+      runtime:
+        - pipewire=${{package.full-version}}
+    description: pipewire dev
+

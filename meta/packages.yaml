@@ -31,6 +31,7 @@ packages:
   - which
   - mpg123
   - dbus
+  - pipewire
 
   # - glad
   # - sdl2_image

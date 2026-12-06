@@ -4,7 +4,7 @@
 package:
   name: noctalia
   version: 5.6.0
-  epoch: 1
+  epoch: 2
   description: "A sleek, customizable desktop shell crafted for Wayland"
   url: https://noctalia.dev/
   copyright:
@@ -13,6 +13,9 @@ package:
     runtime:
       - sound-theme-freedesktop
       - upower
+      - xdg-desktop-portal-umbriel
+      - luciole
+      - umbriel
 
 environment:
   contents:

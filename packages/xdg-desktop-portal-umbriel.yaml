@@ -4,7 +4,7 @@
 package:
   name: xdg-desktop-portal-umbriel
   version: 0.1.0
-  epoch: 0
+  epoch: 1 # new snapshot
   description: "XDG Desktop Portal for Umbriel"
   url: https://github.com/noctalia-dev/xdg-desktop-portal-umbriel
   copyright:
@@ -33,7 +33,7 @@ pipeline:
     with:
       repository: https://github.com/noctalia-dev/xdg-desktop-portal-umbriel
       depth: -1
-      expected-commit: 79f087598d596ae8a81dff1036d0ab3b5c446584
+      expected-commit: 62bb04560bd8a073049259c130533ac8d3126607
 
   - uses: meson/configure
 

@@ -4,7 +4,7 @@
 package:
   name: pulseaudio
   version: 17.0
-  epoch: 15
+  epoch: 16
   description: A featureful, general-purpose sound server
   url: https://wiki.freedesktop.org/Software/PulseAudio/
   copyright:
@@ -61,7 +61,8 @@ pipeline:
       opts: |
         -D doxygen=false \
         -D man=true \
-        -D udevrulesdir=/usr/lib/udev/rules.d
+        -D udevrulesdir=/usr/lib/udev/rules.d \
+        -D hal-compat=false
 
   - uses: meson/compile
 

@@ -43,6 +43,7 @@ packages:
   - xdg-desktop-portal-umbriel
   - luciole
   - sdl2_mixer
+  - sdl2_net
 
   # - glad
   # - sdl2_image

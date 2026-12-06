@@ -1,0 +1,47 @@
+# SPDX-FileCopyrightText: 2026 Igor Zubkov <igor.zubkov@gmail.com>
+# SPDX-License-Identifier: 0BSD
+
+package:
+  name: sdl2_net
+  version: 2.4.0
+  epoch: 0
+  description: A simple, cross-platform wrapper over TCP/IP sockets
+  url: https://github.com/libsdl-org/SDL_net
+  copyright:
+    - license: Zlib
+
+environment:
+  contents:
+    packages:
+      - build-base
+      - busybox
+      - file
+      - libsdl2-dev
+
+pipeline:
+  - uses: fetch
+    with:
+      uri: https://github.com/libsdl-org/SDL_net/releases/download/release-2.4.0/SDL2_net-2.4.0.tar.gz
+      expected-sha256: 9cbca2527feb3f1a622d48ba65cc7dee9b1e3f2c55ceafb7d7720bb058aafb30
+
+  - uses: autoconf/configure
+    with:
+      opts: |
+        --disable-silent-rules \
+        --enable-shared \
+        --disable-static
+
+  - uses: autoconf/make
+
+  - uses: autoconf/make-install
+
+  - uses: strip
+
+subpackages:
+  - name: sdl2_net-dev
+    pipeline:
+      - uses: split/dev
+    dependencies:
+      runtime:
+        - sdl2_net=${{package.full-version}}
+    description: sdl2_net dev

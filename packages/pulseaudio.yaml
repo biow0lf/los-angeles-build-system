@@ -37,6 +37,7 @@ pipeline:
       uri: https://freedesktop.org/software/pulseaudio/releases/pulseaudio-${{package.version}}.tar.gz
       expected-sha256: 0167649c734fc38f72034036d87dd8b27430a0f40d47fca36b1136714ff0e1cc
 
+  # TODO: review build process
   - uses: meson/configure
     with:
       opts: |

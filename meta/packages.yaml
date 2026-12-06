@@ -36,6 +36,9 @@ packages:
   - pipewire
   - wireplumber
   - linux-zen
+  - noctalia
+  - umbriel
+  - xdg-desktop-portal-umbriel
 
   # - glad
   # - sdl2_image
@@ -128,7 +131,6 @@ packages:
   # - los-angeles-linux-base
   # - los-angeles-linux-release
   # - lowdown
-  # - mangowm
   # - mcfly
   # - md4c
   # - mesa
@@ -140,7 +142,6 @@ packages:
   # - neohtop
   # - nettle-3
   # - networkmanager
-  # - noctalia
   # - noctalia-greeter
   # - onefetch
   # - paprefs
@@ -160,7 +161,6 @@ packages:
   # - the_silver_searcher
   # - tomlplusplus
   # - ttf-jetbrains-mono
-  # - umbriel
   # - unfriendly-devtools
   # - unfriendly-keys
   # - venus-protocol
@@ -176,7 +176,6 @@ packages:
   # - wpa_supplicant
   # - xcb-util-errors
   # - xdg-desktop-portal-hyprland
-  # - xdg-desktop-portal-umbriel
   # - xfce-base-meta
   # - xfce4-terminal
   # - xfconf

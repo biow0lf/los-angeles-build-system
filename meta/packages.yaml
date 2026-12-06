@@ -32,6 +32,7 @@ packages:
   - mpg123
   - dbus
   - pipewire
+  - wireplumber
   - linux-zen
 
   # - glad

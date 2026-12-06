@@ -39,6 +39,7 @@ packages:
   - noctalia
   - umbriel
   - xdg-desktop-portal-umbriel
+  - luciole
 
   # - glad
   # - sdl2_image

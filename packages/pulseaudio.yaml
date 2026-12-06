@@ -22,6 +22,14 @@ environment:
       - libasyncns-dev
       - gtk-3-dev
       - fftw-dev
+      - libtool
+      - tdb-dev
+      - check-dev
+      - alsa-lib-dev
+      - perl
+      - perl-xml-parser
+      - m4
+      - speex-dev
 
 pipeline:
   - uses: fetch
@@ -30,6 +38,11 @@ pipeline:
       expected-sha256: 0167649c734fc38f72034036d87dd8b27430a0f40d47fca36b1136714ff0e1cc
 
   - uses: meson/configure
+    with:
+      opts: |
+        -D doxygen=false \
+        -D man=true \
+        -D udevrulesdir=/usr/lib/udev/rules.d
 
   - uses: meson/compile
 

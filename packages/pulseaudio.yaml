@@ -4,7 +4,7 @@
 package:
   name: pulseaudio
   version: 17.0
-  epoch: 14
+  epoch: 15
   description: A featureful, general-purpose sound server
   url: https://wiki.freedesktop.org/Software/PulseAudio/
   copyright:
@@ -15,6 +15,7 @@ environment:
     packages:
       - build-base
       - busybox
+      - gettext-dev
       - glib-dev
       - dbus-dev
       - bash-completion
@@ -30,6 +31,14 @@ environment:
       - perl-xml-parser
       - m4
       - speex-dev
+      - speexdsp-dev
+      - soxr-dev
+      - avahi-dev
+      - libsamplerate-dev
+      - jack-dev
+      - bluez-dev
+      - sbc-dev
+      - libcap-dev
 
 pipeline:
   - uses: fetch
@@ -37,7 +46,16 @@ pipeline:
       uri: https://freedesktop.org/software/pulseaudio/releases/pulseaudio-${{package.version}}.tar.gz
       expected-sha256: 0167649c734fc38f72034036d87dd8b27430a0f40d47fca36b1136714ff0e1cc
 
-  # TODO: review build process
+  # 2026/12/06 17:52:09 INFO Run-time dependency orc-0.4 found: NO  (tried pkg-config and cmake)
+  # 2026/12/06 17:52:09 INFO Program orcc found: NO
+  # 2026/12/06 17:52:09 INFO Run-time dependency webrtc-audio-processing-1 found: NO  (tried pkg-config and cmake)
+  # 2026/12/06 17:52:09 INFO Run-time dependency lirc found: NO  (tried pkg-config and cmake)
+  # 2026/12/06 17:52:09 INFO Run-time dependency openssl found: NO  (tried pkg-config, system and cmake)
+  # 2026/12/06 17:52:09 INFO Run-time dependency gstreamer-1.0 found: NO  (tried pkg-config and cmake)
+  # 2026/12/06 17:52:09 INFO Run-time dependency gstreamer-app-1.0 found: NO  (tried pkg-config and cmake)
+  # 2026/12/06 17:52:09 INFO Run-time dependency gstreamer-rtp-1.0 found: NO  (tried pkg-config and cmake)
+  # 2026/12/06 17:52:09 INFO Run-time dependency gstreamer-1.0 found: NO  (tried pkg-config and cmake)
+  # 2026/12/06 17:52:09 INFO Run-time dependency gstreamer-app-1.0 found: NO  (tried pkg-config and cmake)
   - uses: meson/configure
     with:
       opts: |

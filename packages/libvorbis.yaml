@@ -1,0 +1,52 @@
+# SPDX-FileCopyrightText: 2026 Igor Zubkov <igor.zubkov@gmail.com>
+# SPDX-License-Identifier: 0BSD
+
+package:
+  name: libvorbis
+  version: 1.3.7
+  epoch: 15
+  description: Reference implementation of the Ogg Vorbis audio format
+  url: https://www.xiph.org/vorbis/
+  copyright:
+    - license: BSD-3-Clause
+
+environment:
+  contents:
+    packages:
+      - build-base
+      - busybox
+      - file
+      - libogg-dev
+
+pipeline:
+  - uses: fetch
+    with:
+      uri: https://downloads.xiph.org/releases/vorbis/libvorbis-1.3.7.tar.gz
+      expected-sha256: 0e982409a9c3fc82ee06e08205b1355e5c6aa4c36bca58146ef399621b0ce5ab
+
+  - uses: autoconf/configure
+    with:
+      opts: |
+        --disable-silent-rules \
+        --enable-shared \
+        --disable-static \
+        --docdir=/usr/share/doc/${{package.name}}-${{package.version}}/
+
+  - uses: autoconf/make
+
+  - uses: autoconf/make-install
+
+  - name: "remove dev docs"
+    runs: |
+      rm -rf ${{targets.destdir}}/usr/share/doc/${{package.name}}-${{package.version}}/
+
+  - uses: strip
+
+subpackages:
+  - name: libvorbis-dev
+    pipeline:
+      - uses: split/dev
+    dependencies:
+      runtime:
+        - libvorbis=${{package.full-version}}
+    description: libvorbis dev

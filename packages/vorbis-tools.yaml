@@ -4,11 +4,11 @@
 package:
   name: vorbis-tools
   version: 1.4.3
-  epoch: 3
-  description: "Vorbis tools"
+  epoch: 4
+  description: Extra tools for Ogg-Vorbis
   url: https://xiph.org/vorbis/
   copyright:
-    - license: "GPL-2.0"
+    - license: GPL-2.0
 
 environment:
   contents:
@@ -22,6 +22,7 @@ environment:
       - curl-dev
       - speex-dev
       - libao-dev
+      - opusfile-dev
 
 pipeline:
   - uses: fetch
@@ -29,7 +30,6 @@ pipeline:
       uri: https://ftp.osuosl.org/pub/xiph/releases/vorbis/vorbis-tools-1.4.3.tar.gz
       expected-sha256: a1fe3ddc6777bdcebf6b797e7edfe0437954b24756ffcc8c6b816b63e0460dde
 
-  # TODO: opusfile
   - uses: autoconf/configure
     with:
       opts: |

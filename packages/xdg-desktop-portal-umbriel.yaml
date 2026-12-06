@@ -27,6 +27,7 @@ environment:
       - nlohmann-json-dev
       - libei-dev
       - gtk-4-dev
+      - stb_image_resize
 
 pipeline:
   - uses: git-checkout

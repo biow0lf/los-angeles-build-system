@@ -42,6 +42,7 @@ packages:
   - umbriel
   - xdg-desktop-portal-umbriel
   - luciole
+  - sdl2_mixer
 
   # - glad
   # - sdl2_image

@@ -44,6 +44,7 @@ packages:
   - luciole
   - sdl2_mixer
   - sdl2_net
+  - rocksndiamonds
 
   # - glad
   # - sdl2_image

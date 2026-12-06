@@ -32,6 +32,7 @@ packages:
   - mpg123
   - dbus
   - pipewire
+  - linux-zen
 
   # - glad
   # - sdl2_image

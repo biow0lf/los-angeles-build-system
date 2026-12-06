@@ -4,7 +4,7 @@
 package:
   name: umbriel
   version: 0.1.0
-  epoch: 8 # new snapshot
+  epoch: 9 # new snapshot
   description: "A Wayland compositor built on wlroots"
   url: https://noctalia.dev/
   copyright:
@@ -15,7 +15,6 @@ environment:
     packages:
       - build-base
       - busybox
-      - meson
       - jemalloc-dev
       - wayland-dev
       - wayland-protocols-dev

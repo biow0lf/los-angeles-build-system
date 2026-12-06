@@ -4,7 +4,7 @@
 package:
   name: umbriel
   version: 0.1.0
-  epoch: 7 # new snapshot
+  epoch: 8 # new snapshot
   description: "A Wayland compositor built on wlroots"
   url: https://noctalia.dev/
   copyright:
@@ -32,7 +32,7 @@ pipeline:
     with:
       repository: https://github.com/noctalia-dev/umbriel
       depth: -1
-      expected-commit: c19750adf239d4cdf97c9a4b5ecc77d914ca4296
+      expected-commit: 22f1a026a7482a1aa040223d7264c63811e50ed0
 
   - uses: meson/configure
 

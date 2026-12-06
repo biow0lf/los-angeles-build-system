@@ -1,0 +1,50 @@
+# SPDX-FileCopyrightText: 2026 Igor Zubkov <igor.zubkov@gmail.com>
+# SPDX-License-Identifier: 0BSD
+
+package:
+  name: libogg
+  version: 1.3.6
+  epoch: 11
+  description: Ogg bitstream and framing library
+  url: https://www.xiph.org/ogg/
+  copyright:
+    - license: BSD-3-Clause
+
+environment:
+  contents:
+    packages:
+      - build-base
+      - busybox
+
+pipeline:
+  - uses: fetch
+    with:
+      uri: https://downloads.xiph.org/releases/ogg/libogg-1.3.6.tar.gz
+      expected-sha256: 83e6704730683d004d20e21b8f7f55dcb3383cdf84c0daedf30bde175f774638
+
+  - uses: autoconf/configure
+    with:
+      opts: |
+        --disable-silent-rules \
+        --enable-shared \
+        --disable-static \
+        --docdir=/usr/share/doc/${{package.name}}-${{package.version}}/
+
+  - uses: autoconf/make
+
+  - uses: autoconf/make-install
+
+  - name: "remove dev docs"
+    runs: |
+      rm -rf ${{targets.destdir}}/usr/share/doc/${{package.name}}-${{package.version}}/
+
+  - uses: strip
+
+subpackages:
+  - name: libogg-dev
+    pipeline:
+      - uses: split/dev
+    dependencies:
+      runtime:
+        - libogg=${{package.full-version}}
+    description: libogg dev

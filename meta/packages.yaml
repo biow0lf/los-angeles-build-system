@@ -30,6 +30,7 @@ packages:
   - libao
   - libogg
   - libvorbis
+  - vorbis-tools
   - which
   - mpg123
   - dbus
@@ -167,7 +168,6 @@ packages:
   # - venus-protocol
   # - vibez
   # - vlc
-  # - vorbis-tools
   # - vte
   # - which
   # - wireplumber

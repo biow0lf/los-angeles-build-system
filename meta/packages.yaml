@@ -30,6 +30,7 @@ packages:
   - libao
   - libogg
   - libvorbis
+  - opusfile
   - vorbis-tools
   - which
   - mpg123

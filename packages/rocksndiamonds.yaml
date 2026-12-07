@@ -4,7 +4,7 @@
 package:
   name: rocksndiamonds
   version: 4.4.2.4
-  epoch: 0
+  epoch: 1
   description: Game similiar to Boulderdash with lots of levels
   url: https://www.artsoft.org/rocksndiamonds/
   copyright:
@@ -40,3 +40,16 @@ pipeline:
       mkdir -p ${{targets.destdir}}/usr/bin/
 
       install -m755 rocksndiamonds ${{targets.destdir}}/usr/bin/
+
+      mkdir -p ${{targets.destdir}}/usr/share/rocksndiamonds
+
+      cp -R conf ${{targets.destdir}}/usr/share/rocksndiamonds
+      cp -R docs ${{targets.destdir}}/usr/share/rocksndiamonds
+      cp -R graphics ${{targets.destdir}}/usr/share/rocksndiamonds
+      cp -R levels ${{targets.destdir}}/usr/share/rocksndiamonds
+      cp -R music ${{targets.destdir}}/usr/share/rocksndiamonds
+      cp -R sounds ${{targets.destdir}}/usr/share/rocksndiamonds
+
+      chown -R root:root ${{targets.destdir}}/usr/share/rocksndiamonds
+      find ${{targets.destdir}}/usr/share/rocksndiamonds -type d -exec chmod 0755 {} \;
+      find ${{targets.destdir}}/usr/share/rocksndiamonds -type f -exec chmod 0644 {} \;

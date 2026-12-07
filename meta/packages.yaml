@@ -46,6 +46,7 @@ packages:
   - sdl2_net
   - rocksndiamonds
   - rocksndiamonds-data
+  - libmodplug
 
   # - glad
   # - sdl2_image

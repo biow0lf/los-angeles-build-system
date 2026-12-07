@@ -4,7 +4,7 @@
 package:
   name: audacious-plugins
   version: 4.6.2
-  epoch: 1
+  epoch: 2
   description: Lightweight, advanced audio player focused on audio quality
   url: https://audacious-media-player.org/
   copyright:
@@ -31,6 +31,7 @@ environment:
       - pipewire-dev
       - pulseaudio-dev
       - json-glib-dev
+      - libmodplug-dev
 
 pipeline:
   - uses: fetch
@@ -56,108 +57,107 @@ pipeline:
   # 2026/12/07 15:05:49 INFO Run-time dependency libavcodec found: NO  (tried pkg-config and cmake)
   # 2026/12/07 15:05:49 INFO Run-time dependency libavformat found: NO  (tried pkg-config and cmake)
   # 2026/12/07 15:05:49 INFO Run-time dependency libavutil found: NO  (tried pkg-config and cmake)
-  # 2026/12/07 15:05:49 INFO Run-time dependency libmodplug found: NO  (tried pkg-config and cmake)
   # 2026/12/07 15:05:49 INFO Run-time dependency libopenmpt found: NO  (tried pkg-config and cmake)
   # 2026/12/07 15:05:49 INFO Run-time dependency libsidplayfp found: NO  (tried pkg-config and cmake)
   # 2026/12/07 15:05:49 INFO Run-time dependency lame found: NO  (tried pkg-config and cmake)
 
-  # 2026/12/07 15:05:49 INFO   Audio Formats
-  # 2026/12/07 15:05:49 INFO     Audio CD                             : false
-  # 2026/12/07 15:05:49 INFO     Free Lossless Audio Codec            : true
-  # 2026/12/07 15:05:49 INFO     Ogg Vorbis                           : true
-  # 2026/12/07 15:05:49 INFO     Opus                                 : true
-  # 2026/12/07 15:05:49 INFO     MIDI (via FluidSynth)                : false
-  # 2026/12/07 15:05:49 INFO     MPEG-1 Layer I/II/III (via mpg123)   : true
-  # 2026/12/07 15:05:49 INFO     MPEG-2/4 AAC                         : false
-  # 2026/12/07 15:05:49 INFO     WavPack                              : false
-  # 2026/12/07 15:05:49 INFO
-  # 2026/12/07 15:05:49 INFO   External Decoders
-  # 2026/12/07 15:05:49 INFO     FFmpeg                               : false
-  # 2026/12/07 15:05:49 INFO     Libsndfile                           : true
-  # 2026/12/07 15:05:49 INFO
-  # 2026/12/07 15:05:49 INFO   Chiptunes
-  # 2026/12/07 15:05:49 INFO     AdLib synthesizer (adplug)           : false
-  # 2026/12/07 15:05:49 INFO     Commodore 64 audio (sid)             : false
-  # 2026/12/07 15:05:49 INFO     Game Music Emu (spc, nsf, gbs, etc.) : true
-  # 2026/12/07 15:05:49 INFO     ModPlug                              : false
-  # 2026/12/07 15:05:49 INFO     OpenMPT                              : false
-  # 2026/12/07 15:05:49 INFO     Nintendo DS audio (xsf)              : true
-  # 2026/12/07 15:05:49 INFO     PlayStation audio (psf/psf2)         : true
-  # 2026/12/07 15:05:49 INFO     Vortex Tracker (vtx)                 : true
-  # 2026/12/07 15:05:49 INFO
-  # 2026/12/07 15:05:49 INFO   Other Inputs
-  # 2026/12/07 15:05:49 INFO     Metronome                            : true
-  # 2026/12/07 15:05:49 INFO     Tone Generator                       : true
-  # 2026/12/07 15:05:49 INFO
-  # 2026/12/07 15:05:49 INFO   Effects
-  # 2026/12/07 15:05:49 INFO     Background Music                     : true
-  # 2026/12/07 15:05:49 INFO     Bauer stereophonic-to-binaural (bs2b): false
-  # 2026/12/07 15:05:49 INFO     Bitcrusher                           : true
-  # 2026/12/07 15:05:49 INFO     Channel Mixer                        : true
-  # 2026/12/07 15:05:49 INFO     Crystalizer                          : true
-  # 2026/12/07 15:05:49 INFO     Dynamic Range Compressor             : true
-  # 2026/12/07 15:05:49 INFO     Echo                                 : true
-  # 2026/12/07 15:05:49 INFO     Extra Stereo                         : true
-  # 2026/12/07 15:05:49 INFO     LADSPA Host (requires GTK)           : true
-  # 2026/12/07 15:05:49 INFO     Sample Rate Converter                : false
-  # 2026/12/07 15:05:49 INFO     Silence Removal                      : true
-  # 2026/12/07 15:05:49 INFO     SoX Resampler                        : false
-  # 2026/12/07 15:05:49 INFO     Speed and Pitch                      : false
-  # 2026/12/07 15:05:49 INFO     Voice Removal                        : true
-  # 2026/12/07 15:05:49 INFO
-  # 2026/12/07 15:05:49 INFO   Outputs
-  # 2026/12/07 15:05:49 INFO     Advanced Linux Sound Architecture    : true
-  # 2026/12/07 15:05:49 INFO     Jack Audio Connection Kit            : true
-  # 2026/12/07 15:05:49 INFO     Open Sound System                    : true
-  # 2026/12/07 15:05:49 INFO     PipeWire                             : true
-  # 2026/12/07 15:05:49 INFO     PulseAudio                           : true
-  # 2026/12/07 15:05:49 INFO     Qt Multimedia Output                 : false
-  # 2026/12/07 15:05:49 INFO     Simple DirectMedia Layer             : false
-  # 2026/12/07 15:05:49 INFO     Sndio                                : false
-  # 2026/12/07 15:05:49 INFO     Win32 waveOut                        : false
-  # 2026/12/07 15:05:49 INFO     FileWriter                           : true
-  # 2026/12/07 15:05:49 INFO       -> MP3 encoding                    : false
-  # 2026/12/07 15:05:49 INFO       -> Vorbis encoding                 : true
-  # 2026/12/07 15:05:49 INFO       -> FLAC encoding                   : true
-  # 2026/12/07 15:05:49 INFO
-  # 2026/12/07 15:05:49 INFO   Playlists
-  # 2026/12/07 15:05:49 INFO     Cue sheets                           : false
-  # 2026/12/07 15:05:49 INFO     M3U playlists                        : true
-  # 2026/12/07 15:05:49 INFO     Microsoft ASX (legacy)               : true
-  # 2026/12/07 15:05:49 INFO     Microsoft ASX 3.0                    : true
-  # 2026/12/07 15:05:49 INFO     PLS playlists                        : true
-  # 2026/12/07 15:05:49 INFO     XML Sharable Playlist Format (XSPF)  : true
-  # 2026/12/07 15:05:49 INFO
-  # 2026/12/07 15:05:49 INFO   Transports
-  # 2026/12/07 15:05:49 INFO     FTP, SFTP, SMB, MTP (via GIO)        : true
-  # 2026/12/07 15:05:49 INFO     HTTP/HTTPS (via neon)                : false
-  # 2026/12/07 15:05:49 INFO     MMS (via libmms)                     : false
-  # 2026/12/07 15:05:49 INFO
-  # 2026/12/07 15:05:49 INFO   General
-  # 2026/12/07 15:05:49 INFO     Ampache browser (requires Qt)        : false
-  # 2026/12/07 15:05:49 INFO     Delete Files                         : true
-  # 2026/12/07 15:05:49 INFO     Libnotify OSD                        : false
-  # 2026/12/07 15:05:49 INFO     Linux Infrared Remote Control (LIRC) : false
-  # 2026/12/07 15:05:49 INFO     MPRIS 2 Server                       : true
-  # 2026/12/07 15:05:49 INFO     Scrobbler 2.0                        : false
-  # 2026/12/07 15:05:49 INFO     Song Change                          : true
-  # 2026/12/07 15:05:49 INFO
-  # 2026/12/07 15:05:49 INFO   GTK Support
-  # 2026/12/07 15:05:49 INFO     GTK Interface                        : true
-  # 2026/12/07 15:05:49 INFO     Winamp Classic Interface             : true
-  # 2026/12/07 15:05:49 INFO     Album Art                            : true
-  # 2026/12/07 15:05:49 INFO     Blur Scope                           : true
-  # 2026/12/07 15:05:49 INFO     File Browser                         : true
-  # 2026/12/07 15:05:49 INFO     Lyrics Viewer                        : true
-  # 2026/12/07 15:05:49 INFO     OpenGL Spectrum Analyzer             : true
-  # 2026/12/07 15:05:49 INFO     Playback History                     : true
-  # 2026/12/07 15:05:49 INFO     Playlist Manager                     : true
-  # 2026/12/07 15:05:49 INFO     Search Tool                          : true
-  # 2026/12/07 15:05:49 INFO     Spectrum Analyzer (2D)               : true
-  # 2026/12/07 15:05:49 INFO     Status Icon                          : true
-  # 2026/12/07 15:05:49 INFO     VU Meter                             : true
-  # 2026/12/07 15:05:49 INFO     X11 Global Hotkeys                   : true
-  # 2026/12/07 15:05:49 INFO     X11 On-Screen Display (aosd)         : true
+  # 2026/12/07 16:17:03 INFO   Audio Formats
+  # 2026/12/07 16:17:03 INFO     Audio CD                             : false
+  # 2026/12/07 16:17:03 INFO     Free Lossless Audio Codec            : true
+  # 2026/12/07 16:17:03 INFO     Ogg Vorbis                           : true
+  # 2026/12/07 16:17:03 INFO     Opus                                 : true
+  # 2026/12/07 16:17:03 INFO     MIDI (via FluidSynth)                : false
+  # 2026/12/07 16:17:03 INFO     MPEG-1 Layer I/II/III (via mpg123)   : true
+  # 2026/12/07 16:17:03 INFO     MPEG-2/4 AAC                         : false
+  # 2026/12/07 16:17:03 INFO     WavPack                              : false
+  # 2026/12/07 16:17:03 INFO
+  # 2026/12/07 16:17:03 INFO   External Decoders
+  # 2026/12/07 16:17:03 INFO     FFmpeg                               : false
+  # 2026/12/07 16:17:03 INFO     Libsndfile                           : true
+  # 2026/12/07 16:17:03 INFO
+  # 2026/12/07 16:17:03 INFO   Chiptunes
+  # 2026/12/07 16:17:03 INFO     AdLib synthesizer (adplug)           : false
+  # 2026/12/07 16:17:03 INFO     Commodore 64 audio (sid)             : false
+  # 2026/12/07 16:17:03 INFO     Game Music Emu (spc, nsf, gbs, etc.) : true
+  # 2026/12/07 16:17:03 INFO     ModPlug                              : true
+  # 2026/12/07 16:17:03 INFO     OpenMPT                              : false
+  # 2026/12/07 16:17:03 INFO     Nintendo DS audio (xsf)              : true
+  # 2026/12/07 16:17:03 INFO     PlayStation audio (psf/psf2)         : true
+  # 2026/12/07 16:17:03 INFO     Vortex Tracker (vtx)                 : true
+  # 2026/12/07 16:17:03 INFO
+  # 2026/12/07 16:17:03 INFO   Other Inputs
+  # 2026/12/07 16:17:03 INFO     Metronome                            : true
+  # 2026/12/07 16:17:03 INFO     Tone Generator                       : true
+  # 2026/12/07 16:17:03 INFO
+  # 2026/12/07 16:17:03 INFO   Effects
+  # 2026/12/07 16:17:03 INFO     Background Music                     : true
+  # 2026/12/07 16:17:03 INFO     Bauer stereophonic-to-binaural (bs2b): false
+  # 2026/12/07 16:17:03 INFO     Bitcrusher                           : true
+  # 2026/12/07 16:17:03 INFO     Channel Mixer                        : true
+  # 2026/12/07 16:17:03 INFO     Crystalizer                          : true
+  # 2026/12/07 16:17:03 INFO     Dynamic Range Compressor             : true
+  # 2026/12/07 16:17:03 INFO     Echo                                 : true
+  # 2026/12/07 16:17:03 INFO     Extra Stereo                         : true
+  # 2026/12/07 16:17:03 INFO     LADSPA Host (requires GTK)           : true
+  # 2026/12/07 16:17:03 INFO     Sample Rate Converter                : false
+  # 2026/12/07 16:17:03 INFO     Silence Removal                      : true
+  # 2026/12/07 16:17:03 INFO     SoX Resampler                        : false
+  # 2026/12/07 16:17:03 INFO     Speed and Pitch                      : false
+  # 2026/12/07 16:17:03 INFO     Voice Removal                        : true
+  # 2026/12/07 16:17:03 INFO
+  # 2026/12/07 16:17:03 INFO   Outputs
+  # 2026/12/07 16:17:03 INFO     Advanced Linux Sound Architecture    : true
+  # 2026/12/07 16:17:03 INFO     Jack Audio Connection Kit            : true
+  # 2026/12/07 16:17:03 INFO     Open Sound System                    : true
+  # 2026/12/07 16:17:03 INFO     PipeWire                             : true
+  # 2026/12/07 16:17:03 INFO     PulseAudio                           : true
+  # 2026/12/07 16:17:03 INFO     Qt Multimedia Output                 : false
+  # 2026/12/07 16:17:03 INFO     Simple DirectMedia Layer             : false
+  # 2026/12/07 16:17:03 INFO     Sndio                                : false
+  # 2026/12/07 16:17:03 INFO     Win32 waveOut                        : false
+  # 2026/12/07 16:17:03 INFO     FileWriter                           : true
+  # 2026/12/07 16:17:03 INFO       -> MP3 encoding                    : false
+  # 2026/12/07 16:17:03 INFO       -> Vorbis encoding                 : true
+  # 2026/12/07 16:17:03 INFO       -> FLAC encoding                   : true
+  # 2026/12/07 16:17:03 INFO
+  # 2026/12/07 16:17:03 INFO   Playlists
+  # 2026/12/07 16:17:03 INFO     Cue sheets                           : false
+  # 2026/12/07 16:17:03 INFO     M3U playlists                        : true
+  # 2026/12/07 16:17:03 INFO     Microsoft ASX (legacy)               : true
+  # 2026/12/07 16:17:03 INFO     Microsoft ASX 3.0                    : true
+  # 2026/12/07 16:17:03 INFO     PLS playlists                        : true
+  # 2026/12/07 16:17:03 INFO     XML Sharable Playlist Format (XSPF)  : true
+  # 2026/12/07 16:17:03 INFO
+  # 2026/12/07 16:17:03 INFO   Transports
+  # 2026/12/07 16:17:03 INFO     FTP, SFTP, SMB, MTP (via GIO)        : true
+  # 2026/12/07 16:17:03 INFO     HTTP/HTTPS (via neon)                : false
+  # 2026/12/07 16:17:03 INFO     MMS (via libmms)                     : false
+  # 2026/12/07 16:17:03 INFO
+  # 2026/12/07 16:17:03 INFO   General
+  # 2026/12/07 16:17:03 INFO     Ampache browser (requires Qt)        : false
+  # 2026/12/07 16:17:03 INFO     Delete Files                         : true
+  # 2026/12/07 16:17:03 INFO     Libnotify OSD                        : false
+  # 2026/12/07 16:17:03 INFO     Linux Infrared Remote Control (LIRC) : false
+  # 2026/12/07 16:17:03 INFO     MPRIS 2 Server                       : true
+  # 2026/12/07 16:17:03 INFO     Scrobbler 2.0                        : false
+  # 2026/12/07 16:17:03 INFO     Song Change                          : true
+  # 2026/12/07 16:17:03 INFO
+  # 2026/12/07 16:17:03 INFO   GTK Support
+  # 2026/12/07 16:17:03 INFO     GTK Interface                        : true
+  # 2026/12/07 16:17:03 INFO     Winamp Classic Interface             : true
+  # 2026/12/07 16:17:03 INFO     Album Art                            : true
+  # 2026/12/07 16:17:03 INFO     Blur Scope                           : true
+  # 2026/12/07 16:17:03 INFO     File Browser                         : true
+  # 2026/12/07 16:17:03 INFO     Lyrics Viewer                        : true
+  # 2026/12/07 16:17:03 INFO     OpenGL Spectrum Analyzer             : true
+  # 2026/12/07 16:17:03 INFO     Playback History                     : true
+  # 2026/12/07 16:17:03 INFO     Playlist Manager                     : true
+  # 2026/12/07 16:17:03 INFO     Search Tool                          : true
+  # 2026/12/07 16:17:03 INFO     Spectrum Analyzer (2D)               : true
+  # 2026/12/07 16:17:03 INFO     Status Icon                          : true
+  # 2026/12/07 16:17:03 INFO     VU Meter                             : true
+  # 2026/12/07 16:17:03 INFO     X11 Global Hotkeys                   : true
+  # 2026/12/07 16:17:03 INFO     X11 On-Screen Display (aosd)         : true
   - uses: meson/configure
     with:
       opts: |

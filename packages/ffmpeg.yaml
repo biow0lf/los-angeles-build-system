@@ -1,0 +1,55 @@
+# SPDX-FileCopyrightText: 2026 Igor Zubkov <igor.zubkov@gmail.com>
+# SPDX-License-Identifier: 0BSD
+
+package:
+  name: ffmpeg
+  version: 9.1
+  epoch: 0
+  description: Complete solution to record, convert and stream audio and video
+  url: https://ffmpeg.org/
+  copyright:
+    - license: GPL-3.0-only
+
+environment:
+  contents:
+    packages:
+      - build-base
+      - busybox
+      - nasm
+
+pipeline:
+  - uses: fetch
+    with:
+      uri: https://ffmpeg.org/releases/ffmpeg-9.1.tar.xz
+      expected-sha256: 1a4d394ae63d190a526cd052eb4415c156b5c5e2df37efab41a7de0b8fde2433
+
+  - name: "configure..."
+    runs: |
+      ./configure \
+        --prefix=/usr \
+        --enable-gpl \
+        --enable-version3 \
+        --disable-static \
+        --enable-shared \
+        --disable-debug
+
+  - name: "make..."
+    runs: |
+      make
+
+      make doc/ffmpeg.1 doc/ffplay.1
+
+  - name: "make install"
+    runs: |
+      make DESTDIR=${{targets.destdir}}/ install install-man
+
+  - uses: strip
+
+subpackages:
+  - name: ffmpeg-dev
+    pipeline:
+      - uses: split/dev
+    dependencies:
+      runtime:
+        - ffmpeg=${{package.full-version}}
+    description: ffmpeg dev

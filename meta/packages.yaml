@@ -49,6 +49,7 @@ packages:
   - json-glib
   - audacious
   - audacious-plugins
+  - ffmpeg
 
   # - glad
   # - sdl2_image

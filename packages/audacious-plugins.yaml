@@ -1,0 +1,216 @@
+# SPDX-FileCopyrightText: 2026 Igor Zubkov <igor.zubkov@gmail.com>
+# SPDX-License-Identifier: 0BSD
+
+package:
+  name: audacious-plugins
+  version: 4.6.2
+  epoch: 0
+  description: Lightweight, advanced audio player focused on audio quality
+  url: https://audacious-media-player.org/
+  copyright:
+    - license: BSD-2-Clause
+
+environment:
+  contents:
+    packages:
+      - build-base
+      - busybox
+      - gettext-dev
+      - audacious-dev
+      - gtk-3-dev
+      - glib-dev
+      - flac-dev
+      - mpg123-dev
+      - opus-dev
+      - opusfile-dev
+      - libsndfile-dev
+      - libogg-dev
+      - libvorbis-dev
+      - alsa-lib-dev
+      - jack-dev
+      - pipewire-dev
+      - pulseaudio-dev
+      - json-glib-dev
+
+pipeline:
+  - uses: fetch
+    with:
+      uri: https://distfiles.audacious-media-player.org/audacious-plugins-4.6.2.tar.bz2
+      expected-sha256: c295c65bdaae71775b4fa9eb206799c627b383c4f45444d637c714196daf8077
+
+  # TODO: -D asx=true
+  # TODO: -D asx3=true
+  # TODO: -D cue=true
+  # TODO: -D m3u=true
+  # TODO: -D pls=true
+  # TODO: -D xspf=true
+  # TODO: -D mms=true
+  # TODO: -D neon=true
+  # TODO: -D aac=true
+  # TODO: -D adplug=true
+  # TODO: -D amidiplug=true
+  # TODO: -D cdaudio=true
+  # TODO: -D cdaudio-cddb=true
+  # TODO: -D console=true
+  # TODO: -D ffaudio=true
+  # TODO: -D metronome=true
+  # TODO: -D modplug=true
+  # TODO: -D openmpt=true
+  # TODO: -D psf=true
+  # TODO: -D sid=true
+  # TODO: -D tonegen=true
+  # TODO: -D vtx=true
+  # TODO: -D wavpack=true
+  # TODO: -D xsf=true
+  # TODO: -D qtaudio=true?
+  # TODO: -D sndio=true?
+  # TODO: -D albumart=true?
+  # TODO: -D ampache=true?
+  # TODO: -D aosd=true?
+  # TODO: -D delete-files=true?
+  # TODO: -D filebrowser=true?
+  # TODO: -D hotkey=true?
+  # TODO: -D lirc=true?
+  # TODO: -D lyrics=true?
+  # TODO: -D mac-now-playing=true?
+  # TODO: -D notify=true?
+  # TODO: -D playback-history=true?
+  # TODO: -D playlist-manager=true?
+  # TODO: -D scrobbler2=true?
+  # TODO: -D searchtool=true?
+  # TODO: -D songchange=true?
+  # TODO: -D songinfo=true?
+  # TODO: -D statusicon=true?
+  # TODO: -D streamtuner=true?
+  - uses: meson/configure
+    with:
+      opts: |
+        -D gtk=true \
+        -D gtk2=false \
+        -D qt=false \
+        -D qt5=false \
+        -D gtkui=true \
+        -D qtui=false \
+        -D skins=true \
+        -D neon=false \
+        -D wavpack=false
+
+    # with:
+    #   opts: |
+    #     -D gtk=true \
+    #     -D gtk2=false \
+    #     -D qt=false \
+    #     -D qt5=false \
+    #     -D gtkui=true \
+    #     -D qtui=false \
+    #     -D skins=true \
+    #     -D asx=false \
+    #     -D asx3=false \
+    #     -D cue=false \
+    #     -D m3u=false \
+    #     -D pls=false \
+    #     -D xspf=false \
+    #     -D gio=true \
+    #     -D mms=false \
+    #     -D neon=false \
+    #     -D aac=false \
+    #     -D adplug=false \
+    #     -D amidiplug=false \
+    #     -D cdaudio=false \
+    #     -D cdaudio-cddb=false \
+    #     -D console=false \
+    #     -D ffaudio=false \
+    #     -D flac=true \
+    #     -D metronome=false \
+    #     -D modplug=false \
+    #     -D mpg123=true \
+    #     -D openmpt=false \
+    #     -D opus=true \
+    #     -D psf=false \
+    #     -D sid=false \
+    #     -D sndfile=true \
+    #     -D tonegen=false \
+    #     -D vorbis=true
+    #     -D vtx=false \
+    #     -D wavpack=false \
+    #     -D xsf=false \
+    #     -D alsa=true \
+    #     -D coreaudio=false \
+    #     -D filewriter=true \
+    #     -D filewriter-flac=true \
+    #     -D filewriter-mp3=true \
+    #     -D filewriter-ogg=true \
+    #     -D jack=true \
+    #     -D oss=true \
+    #     -D pipewire=true \
+    #     -D pulse=true \
+    #     -D qtaudio=false \
+    #     -D sdlout=false \
+    #     -D sndio=false \
+    #     -D albumart=false \
+    #     -D ampache=false \
+    #     -D aosd=false \
+    #     -D delete-files=false \
+    #     -D filebrowser=false \
+    #     -D hotkey=false \
+    #     -D lirc=false \
+    #     -D lyrics=false \
+    #     -D mac-now-playing=false \
+    #     -D mpris2=true \
+    #     -D notify=false \
+    #     -D playback-history=false \
+    #     -D playlist-manager=false \
+    #     -D scrobbler2=false \
+    #     -D searchtool=false \
+    #     -D songchange=false \
+    #     -D songinfo=false \
+    #     -D statusicon=false \
+    #     -D streamtuner=false
+
+#         # effect plugins
+#         option('background-music', type: 'boolean', value: true,
+#                description: 'Whether the Background Music effect plugin is enabled')
+#         option('bitcrusher', type: 'boolean', value: true,
+#                description: 'Whether the Bitcrusher effect plugin is enabled')
+#         option('bs2b', type: 'boolean', value: true,
+#                description: 'Whether the BS2B effect plugin is enabled')
+#         option('compressor', type: 'boolean', value: true,
+#                description: 'Whether the Dynamic Range Compressor effect plugin is enabled')
+#         option('crossfade', type: 'boolean', value: true,
+#                description: 'Whether the Crossfade effect plugin is enabled')
+#         option('crystalizer', type: 'boolean', value: true,
+#                description: 'Whether the Crystalizer effect plugin is enabled')
+#         option('echo', type: 'boolean', value: true,
+#                description: 'Whether the Echo effect plugin is enabled')
+#         option('ladspa', type: 'boolean', value: true,
+#                description: 'Whether the LADSPA Host effect plugin is enabled')
+#         option('mixer', type: 'boolean', value: true,
+#                description: 'Whether the Channel Mixer effect plugin is enabled')
+#         option('resample', type: 'boolean', value: true,
+#                description: 'Whether the Sample Rate Converter effect plugin is enabled')
+#         option('silence-removal', type: 'boolean', value: true,
+#                description: 'Whether the Silence Removal effect plugin is enabled')
+#         option('soxr', type: 'boolean', value: true,
+#                description: 'Whether the SoX Resampler effect plugin is enabled')
+#         option('speedpitch', type: 'boolean', value: true,
+#                description: 'Whether the Speed and Pitch effect plugin is enabled')
+#         option('stereo', type: 'boolean', value: true,
+#                description: 'Whether the Extra Stereo effect plugin is enabled')
+#         option('voice-removal', type: 'boolean', value: true,
+#                description: 'Whether the Voice Removal effect plugin is enabled')
+#
+#         # visualization plugins
+#         option('blurscope', type: 'boolean', value: true,
+#                description: 'Whether the Blur Scope visualization plugin is enabled')
+#         option('gl-spectrum', type: 'boolean', value: true,
+#                description: 'Whether the OpenGL Spectrum Analyzer plugin is enabled')
+#         option('spectrum-analyzer', type: 'boolean', value: true,
+#                description: 'Whether the Spectrum Analyzer (2D) plugin is enabled')
+#         option('vumeter', type: 'boolean', value: true,
+#                description: 'Whether the VU Meter visualization plugin is enabled')
+
+  - uses: meson/compile
+
+  - uses: meson/install
+
+  - uses: strip

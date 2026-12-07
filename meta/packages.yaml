@@ -49,6 +49,7 @@ packages:
   - libmodplug
   - json-glib
   - audacious
+  - audacious-plugins
 
   # - glad
   # - sdl2_image

@@ -4,7 +4,7 @@
 package:
   name: rocksndiamonds-data
   version: 4.4.2.4
-  epoch: 0
+  epoch: 1
   description: rockndiamonds game data and levels
   url: https://www.artsoft.org/rocksndiamonds/
   copyright:
@@ -26,10 +26,12 @@ pipeline:
     runs: |
       mkdir -p ${{targets.destdir}}/usr/share/rocksndiamonds
 
+      cp -R conf ${{targets.destdir}}/usr/share/rocksndiamonds
+      cp -R docs ${{targets.destdir}}/usr/share/rocksndiamonds
       cp -R graphics ${{targets.destdir}}/usr/share/rocksndiamonds
       cp -R levels ${{targets.destdir}}/usr/share/rocksndiamonds
-      cp -R sounds ${{targets.destdir}}/usr/share/rocksndiamonds
       cp -R music ${{targets.destdir}}/usr/share/rocksndiamonds
+      cp -R sounds ${{targets.destdir}}/usr/share/rocksndiamonds
 
       chown -R root:root ${{targets.destdir}}/usr/share/rocksndiamonds
       find ${{targets.destdir}}/usr/share/rocksndiamonds -type d -exec chmod 0755 {} \;

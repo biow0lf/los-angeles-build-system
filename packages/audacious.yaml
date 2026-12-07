@@ -1,0 +1,53 @@
+# SPDX-FileCopyrightText: 2026 Igor Zubkov <igor.zubkov@gmail.com>
+# SPDX-License-Identifier: 0BSD
+
+package:
+  name: audacious
+  version: 4.6.2
+  epoch: 0
+  description: Lightweight, advanced audio player focused on audio quality
+  url: https://audacious-media-player.org/
+  copyright:
+    - license: BSD-2-Clause
+
+environment:
+  contents:
+    packages:
+      - build-base
+      - busybox
+      - gettext-dev
+      - glib-dev
+      - dbus-dev
+      - libarchive-dev
+      - gtk-3-dev
+
+pipeline:
+  - uses: fetch
+    with:
+      uri: https://distfiles.audacious-media-player.org/audacious-4.6.2.tar.bz2
+      expected-sha256: af4c68b7dd09304d382df18616aecd843c8efa4e4eef31bfc76abce465271c83
+
+  - uses: meson/configure
+    with:
+      opts: |
+        -D dbus=true \
+        -D qt=false \
+        -D qt5=false \
+        -D gtk=true \
+        -D gtk2=false \
+        -D libarchive=true
+
+  - uses: meson/compile
+
+  - uses: meson/install
+
+  - uses: strip
+
+subpackages:
+  - name: audacious-dev
+    pipeline:
+      - uses: split/dev
+    dependencies:
+      runtime:
+        - audacious=${{package.full-version}}
+    description: audacious dev

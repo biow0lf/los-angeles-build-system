@@ -47,6 +47,7 @@ packages:
   - rocksndiamonds
   - rocksndiamonds-data
   - libmodplug
+  - audacious
 
   # - glad
   # - sdl2_image

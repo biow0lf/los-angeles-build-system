@@ -4,11 +4,18 @@
 package:
   name: sdl2_mixer
   version: 2.8.2
-  epoch: 1
+  epoch: 2
   description: An audio mixer that supports various file formats for Simple Directmedia Layer
   url: https://github.com/libsdl-org/SDL_mixer
   copyright:
     - license: Zlib
+  dependencies:
+    runtime:
+      - libmodplug
+      - libvorbis
+      - libflac
+      - mpg123
+      - opusfile
 
 environment:
   contents:
@@ -30,10 +37,6 @@ pipeline:
       uri: https://github.com/libsdl-org/SDL_mixer/releases/download/release-2.8.2/SDL2_mixer-2.8.2.tar.gz
       expected-sha256: 938dff531d00ace2296557a6599abe6f34599e2f34f0a4a08a397e2ccac8b8f7
 
-  # 2026/12/06 23:27:06 INFO checking for libmodplug >= 0.8.8... no
-  # 2026/12/06 23:27:06 INFO checking for libmodplug/modplug.h... no
-  # 2026/12/06 23:27:07 INFO checking for ModPlug_Load in -lmodplug... no
-  # 2026/12/06 23:27:07 WARN configure: WARNING: *** Unable to find ModPlug library (http://modplug-xmms.sourceforge.net/)
   # 2026/12/06 23:27:07 INFO checking for libxmp >= 4.2... no
   # 2026/12/06 23:27:08 INFO checking for xmp.h... no
   # 2026/12/06 23:27:09 INFO checking for xmp_load_module_from_memory in -lxmp... no
@@ -58,7 +61,6 @@ pipeline:
   - uses: autoconf/configure
     with:
       opts: |
-        --disable-silent-rules \
         --enable-shared \
         --disable-static \
         --enable-music-mod-modplug \
@@ -66,8 +68,7 @@ pipeline:
         --enable-music-flac-libflac \
         --enable-music-mp3-mpg123 \
         --disable-music-ogg-stb \
-        --disable-music-flac-drflac \
-        --disable-music-mp3-drmp3
+        --disable-music-flac-drflac
 
   - uses: autoconf/make
 

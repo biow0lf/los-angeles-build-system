@@ -45,6 +45,7 @@ packages:
   - sdl2_mixer
   - sdl2_net
   - rocksndiamonds
+  - rocksndiamonds-data
 
   # - glad
   # - sdl2_image

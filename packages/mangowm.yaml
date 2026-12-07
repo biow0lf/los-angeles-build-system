@@ -3,7 +3,7 @@
 
 package:
   name: mangowm
-  version: 0.19.11
+  version: 0.19.12
   epoch: 0
   description: "A fast, feature-rich Wayland compositor built on dwl"
   url: https://mangowm.github.io/
@@ -34,7 +34,7 @@ pipeline:
     with:
       repository: https://github.com/mangowm/mango/
       tag: ${{package.version}}
-      expected-commit: b6b19241a0821e63fad47ba2d20cb24fa6da942b
+      expected-commit: e99186501cbace95433b0a451f228c5d63d1c008
 
   - uses: meson/configure
 

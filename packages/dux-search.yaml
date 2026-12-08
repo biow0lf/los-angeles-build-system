@@ -4,7 +4,7 @@
 package:
   name: dux-search
   version: 2.1.1
-  epoch: 0
+  epoch: 1
   description: Blazingly fast and efficient file system search tool
   url: https://duxlabs.dev/docs/dsearch/
   copyright:
@@ -45,3 +45,15 @@ pipeline:
       mkdir -p ${{targets.destdir}}/usr/share/doc/${{package.name}}/
 
       install -m 644 config.example.toml README.md LICENSE ${{targets.destdir}}/usr/share/doc/${{package.name}}/
+
+      mkdir -p ${{targets.destdir}}/usr/share/bash-completion/completions/
+
+      bin/dsearch completion bash > ${{targets.destdir}}/usr/share/bash-completion/completions/dsearch
+
+      mkdir -p ${{targets.destdir}}/usr/share/fish/vendor_completions.d/
+
+      bin/dsearch completion fish > ${{targets.destdir}}/usr/share/fish/vendor_completions.d/dsearch.fish
+
+      mkdir -p ${{targets.destdir}}/usr/share/zsh/site-functions/
+
+      bin/dsearch completion zsh > ${{targets.destdir}}/usr/share/zsh/site-functions/_dsearch

@@ -4,7 +4,7 @@
 package:
   name: ffmpeg
   version: 9.1
-  epoch: 0
+  epoch: 1
   description: Complete solution to record, convert and stream audio and video
   url: https://ffmpeg.org/
   copyright:
@@ -17,6 +17,18 @@ environment:
       - busybox
       - nasm
       - perl
+      # start extra deps
+      # sound
+      - alsa-lib-dev
+      - jack-dev
+      - pulseaudio-dev
+      # formats
+      - libogg-dev
+      - libvorbis-dev
+      # compression
+      - zlib-dev
+      # output
+      - libsdl2-dev
 
 pipeline:
   - uses: fetch

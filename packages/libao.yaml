@@ -4,9 +4,9 @@
 package:
   name: libao
   version: 1.2.0
-  epoch: 1
-  description: "Cross Platform Audio Output Library"
-  url: "https://xiph.org/ao/"
+  epoch: 2
+  description: Cross Platform Audio Output Library
+  url: https://xiph.org/ao/
   copyright:
     - license: GPL-2.0-or-later
 
@@ -33,7 +33,6 @@ pipeline:
           d5221655dfd1a2156aa6be83b5aadea7c1e0f5bd.diff
           libao-nanosleep.patch
 
-  # TODO: check and remove usr/lib/ao/plugins-4/liboss.so
   - uses: autoconf/configure
     with:
       opts: |
@@ -61,7 +60,7 @@ subpackages:
     description: libao dev
 
   - name: libao-oss
-    description: libao plugin for oss
+    description: libao plugin for OSS
     dependencies:
       runtime:
         - libao=${{package.full-version}}
@@ -72,7 +71,7 @@ subpackages:
           mv ${{targets.destdir}}/usr/lib/ao/plugins-4/liboss.so ${{targets.subpkgdir}}/usr/lib/ao/plugins-4/
 
   - name: libao-pulse
-    description: libao plugin for pulseaudio
+    description: libao plugin for PulseAudio
     dependencies:
       runtime:
         - libao=${{package.full-version}}

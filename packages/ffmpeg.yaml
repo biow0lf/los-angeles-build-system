@@ -4,7 +4,7 @@
 package:
   name: ffmpeg
   version: 9.1
-  epoch: 1
+  epoch: 2
   description: Complete solution to record, convert and stream audio and video
   url: https://ffmpeg.org/
   copyright:
@@ -44,7 +44,10 @@ pipeline:
         --enable-version3 \
         --disable-static \
         --enable-shared \
-        --disable-debug
+        --disable-debug \
+        --enable-libjack \
+        --enable-libpulse \
+        --enable-libvorbis
 
   - name: "make..."
     runs: |

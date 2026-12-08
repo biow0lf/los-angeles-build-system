@@ -52,6 +52,7 @@ packages:
   - ffmpeg
   - geany
   - flex
+  - dux-search
 
   # - glad
   # - sdl2_image

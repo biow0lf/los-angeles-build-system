@@ -1,10 +1,10 @@
 # SPDX-FileCopyrightText: 2026 Igor Zubkov <igor.zubkov@gmail.com>
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: 0BSD
 
 package:
   name: libplacebo
   version: 7.387.0
-  epoch: 1
+  epoch: 2
   description: "Reusable library for GPU-accelerated video/image rendering primitives"
   url: https://github.com/haasn/libplacebo
   copyright:
@@ -21,9 +21,10 @@ environment:
       - glslang-dev
       - libsdl2-dev
       - sdl2_image-dev
-      - python-3.13
-      - py3.13-jinja2
-      - ffmpeg-9.0-dev
+      - python
+      - python-jinja2
+      - python-markupsafe
+      - ffmpeg-dev
       - lcms2-dev
       - xxhash-dev
       - libglvnd-dev

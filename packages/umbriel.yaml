@@ -1,10 +1,10 @@
 # SPDX-FileCopyrightText: 2026 Igor Zubkov <igor.zubkov@gmail.com>
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: 0BSD
 
 package:
   name: umbriel
-  version: 0.1.0
-  epoch: 9 # new snapshot
+  version: 1.0.0
+  epoch: 0
   description: "A Wayland compositor built on wlroots"
   url: https://noctalia.dev/
   copyright:
@@ -30,8 +30,8 @@ pipeline:
   - uses: git-checkout
     with:
       repository: https://github.com/noctalia-dev/umbriel
-      depth: -1
-      expected-commit: 22f1a026a7482a1aa040223d7264c63811e50ed0
+      tag: v${{package.version}}
+      expected-commit: 7bf60c5823f2bde80ea5878352dd399c1addbd62
 
   - uses: meson/configure
 

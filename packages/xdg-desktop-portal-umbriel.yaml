@@ -1,10 +1,10 @@
 # SPDX-FileCopyrightText: 2026 Igor Zubkov <igor.zubkov@gmail.com>
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: 0BSD
 
 package:
   name: xdg-desktop-portal-umbriel
-  version: 0.1.0
-  epoch: 1 # new snapshot
+  version: 1.0.0
+  epoch: 0
   description: "XDG Desktop Portal for Umbriel"
   url: https://github.com/noctalia-dev/xdg-desktop-portal-umbriel
   copyright:
@@ -33,8 +33,8 @@ pipeline:
   - uses: git-checkout
     with:
       repository: https://github.com/noctalia-dev/xdg-desktop-portal-umbriel
-      depth: -1
-      expected-commit: 62bb04560bd8a073049259c130533ac8d3126607
+      tag: v${{package.version}}
+      expected-commit: 605ae52badf5895c9c7d9fc577fb152f2aed5896
 
   - uses: meson/configure
 

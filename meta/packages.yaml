@@ -50,6 +50,7 @@ packages:
   - audacious
   - audacious-plugins
   - ffmpeg
+  - geany
 
   # - glad
   # - sdl2_image

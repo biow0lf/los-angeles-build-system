@@ -1,10 +1,10 @@
 # SPDX-FileCopyrightText: 2026 Igor Zubkov <igor.zubkov@gmail.com>
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: 0BSD
 
 package:
   name: grub
   version: 2.14
-  epoch: 0
+  epoch: 1
   description: "The GRUB package contains the GRand Unified Bootloader."
   url: https://www.gnu.org/software/grub/
   copyright:
@@ -17,7 +17,7 @@ environment:
       - busybox
       - bison
       - flex
-      - python-3.13
+      - python
       - gettext-dev
       - gawk
       - help2man
@@ -28,6 +28,32 @@ pipeline:
       uri: https://ftpmirror.gnu.org/grub/grub-2.14.tar.xz
       expected-sha256: bc8d3c73535b8838d8c8e2654d73edc4e6ae8c8acdb45d5df5dc9a1547446d43
 
+  # 2026/12/08 19:33:17 INFO checking for freetype2... no
+  # 2026/12/08 19:33:17 INFO checking for fuse3... no
+  # 2026/12/08 19:33:17 INFO checking for fuse... no
+  # 2026/12/08 19:33:18 INFO checking for libdevmapper.h... no
+  # 2026/12/08 19:33:18 INFO checking for lzma_code in -llzma... no
+  # 2026/12/08 19:33:19 INFO checking for libzfs.h... no
+  # 2026/12/08 19:33:19 INFO checking for libnvpair.h... no
+  # 2026/12/08 19:33:20 INFO checking for libzfs_init in -lzfs... no
+  # 2026/12/08 19:33:20 INFO checking for asn1_write_value in -ltasn1... no
+  #
+  # 2026/12/08 19:35:20 INFO GRUB2 will be compiled with following components:
+  # 2026/12/08 19:35:20 INFO Platform: x86_64-efi
+  # 2026/12/08 19:35:20 INFO With devmapper support: No (need libdevmapper header)
+  # 2026/12/08 19:35:20 INFO With memory debugging: No
+  # 2026/12/08 19:35:20 INFO With disk cache statistics: No
+  # 2026/12/08 19:35:20 INFO With boot time statistics: No
+  # 2026/12/08 19:35:20 INFO efiemu runtime: No (not available on efi)
+  # 2026/12/08 19:35:20 INFO grub-mkfont: No (need freetype2 library)
+  # 2026/12/08 19:35:20 INFO grub-mount: No (need fuse or fuse3 libraries)
+  # 2026/12/08 19:35:20 INFO grub-protect: No (need libtasn1 library)
+  # 2026/12/08 19:35:20 INFO starfield theme: No (No build-time grub-mkfont)
+  # 2026/12/08 19:35:20 INFO With libzfs support: No (need zfs library)
+  # 2026/12/08 19:35:20 INFO Build-time grub-mkfont: No (need freetype2 library)
+  # 2026/12/08 19:35:20 INFO Without unifont (no build-time grub-mkfont)
+  # 2026/12/08 19:35:20 INFO Without liblzma (no support for XZ-compressed mips images) (need lzma library)
+  # 2026/12/08 19:35:20 INFO With stack smashing protector: No
   - uses: autoconf/configure
     with:
       opts: |

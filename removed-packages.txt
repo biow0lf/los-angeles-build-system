@@ -50,3 +50,5 @@ libpulse
 #py3.12-meson-python
 #py3.13-meson-python
 #samurai
+libfl2
+flex-doc

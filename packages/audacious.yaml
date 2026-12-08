@@ -4,7 +4,7 @@
 package:
   name: audacious
   version: 4.6.2
-  epoch: 0
+  epoch: 1
   description: Lightweight, advanced audio player focused on audio quality
   url: https://audacious-media-player.org/
   copyright:
@@ -35,7 +35,8 @@ pipeline:
         -D qt5=false \
         -D gtk=true \
         -D gtk2=false \
-        -D libarchive=true
+        -D libarchive=true  \
+        -D buildstamp="Unfriendly OS"
 
   - uses: meson/compile
 

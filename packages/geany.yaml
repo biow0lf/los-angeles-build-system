@@ -4,7 +4,7 @@
 package:
   name: geany
   version: 2.1
-  epoch: 0
+  epoch: 1
   description: Fast and lightweight IDE
   url: https://www.geany.org/
   copyright:
@@ -35,3 +35,12 @@ pipeline:
   - uses: autoconf/make-install
 
   - uses: strip
+
+subpackages:
+  - name: geany-dev
+    pipeline:
+      - uses: split/dev
+    dependencies:
+      runtime:
+        - geany=${{package.full-version}}
+    description: geany dev

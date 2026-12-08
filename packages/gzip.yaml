@@ -1,10 +1,10 @@
 # SPDX-FileCopyrightText: 2026 Igor Zubkov <igor.zubkov@gmail.com>
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: 0BSD
 
 package:
   name: gzip
   version: 1.15
-  epoch: 3
+  epoch: 4
   description: GNU compression utility
   url: https://www.gnu.org/software/gzip/
   copyright:

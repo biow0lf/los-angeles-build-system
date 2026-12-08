@@ -1,0 +1,33 @@
+# SPDX-FileCopyrightText: 2026 Igor Zubkov <igor.zubkov@gmail.com>
+# SPDX-License-Identifier: 0BSD
+
+package:
+  name: python-installer
+  version: 1.1.0
+  epoch: 0
+  description: Low-level library for installing a Python package from a wheel distribution
+  url: https://pypi.org/project/installer/
+  copyright:
+    - license: MIT
+
+environment:
+  contents:
+    packages:
+      - build-base
+      - busybox
+      - python
+      - python-flit-core
+
+pipeline:
+  - uses: fetch
+    with:
+      uri: https://files.pythonhosted.org/packages/56/d3/2fab33d15004d41ae8e7b5d3e310510f7f34a7e1dd032a3e60d8b38d8fba/installer-1.1.0.tar.gz
+      expected-sha256: 5adc0c01ce62d809989e246987cd68944fe5df8af562d0358f65b2ab15cb5de7
+
+  - name: "Build wheel"
+    runs: |
+      pip3 wheel -w dist --no-build-isolation --no-deps --no-cache-dir .
+
+  - name: "Install wheel"
+    runs: |
+      pip3 install --no-index --find-links dist --root ${{targets.destdir}} installer

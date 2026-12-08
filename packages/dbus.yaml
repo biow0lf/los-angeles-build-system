@@ -3,7 +3,7 @@
 
 package:
   name: dbus
-  version: 1.16.4
+  version: 1.16.6
   epoch: 0
   description: Freedesktop.org message bus system
   url: https://www.freedesktop.org/wiki/Software/dbus/
@@ -28,7 +28,7 @@ pipeline:
   - uses: fetch
     with:
       uri: https://dbus.freedesktop.org/releases/dbus/dbus-${{package.version}}.tar.xz
-      expected-sha256: d08b05526c2cb7966a5fb79210d6112b1aca3d135f315c1b302e14b4b0297dac
+      expected-sha256: b22886548ec21a2a8347b47f32f0b97ec911c4cac86c421dc1e9ac52ed4d354a
 
   - uses: meson/configure
     with:

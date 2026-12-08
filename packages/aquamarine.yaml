@@ -1,14 +1,14 @@
 # SPDX-FileCopyrightText: 2026 Igor Zubkov <igor.zubkov@gmail.com>
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: 0BSD
 
 package:
   name: aquamarine
   version: 0.16.0
-  epoch: 0
-  description: "Aquamarine is a very light linux rendering backend library"
+  epoch: 1
+  description: Aquamarine is a very light linux rendering backend library
   url: https://github.com/hyprwm/aquamarine
   copyright:
-    - license: "BSD-3"
+    - license: BSD-3
 
 # Build without epoll-shim. This is FreeBSD code.
 environment:

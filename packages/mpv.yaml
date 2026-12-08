@@ -1,10 +1,10 @@
 # SPDX-FileCopyrightText: 2026 Igor Zubkov <igor.zubkov@gmail.com>
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: 0BSD
 
 package:
   name: mpv
   version: 0.42.0
-  epoch: 2
+  epoch: 3
   description: "Media player"
   url: https://github.com/mpv-player/mpv
   copyright:
@@ -15,8 +15,7 @@ environment:
     packages:
       - build-base
       - busybox
-      - ffmpeg-9.0-dev
-      - libplacebo-dev
+      - ffmpeg-dev
       - libass-dev
       - libplacebo-dev
       - alsa-lib-dev
@@ -29,7 +28,7 @@ environment:
       - wayland-dev
       - wayland-protocols-dev
       - libva-dev
-      - python-3.13
+      - python
       - libxfixes-dev
       - curl-dev
       - git
@@ -39,6 +38,7 @@ environment:
       - jack-dev
       - libjpeg-turbo-dev
       - libxkbcommon-dev
+      - zlib-dev
 
 pipeline:
   - uses: fetch
@@ -46,6 +46,70 @@ pipeline:
       uri: https://github.com/mpv-player/mpv/archive/refs/tags/v${{package.version}}.tar.gz
       expected-sha256: bcfebbfa2b65a6d88dc97ea18117831072373e38b5785a2afb874ed4df5070dd
 
+  # 2026/12/08 19:45:02 INFO Run-time dependency libcdio found: NO  (tried pkg-config and cmake)
+  # 2026/12/08 19:45:02 INFO Run-time dependency libcdio_paranoia found: NO  (tried pkg-config and cmake)
+  # 2026/12/08 19:45:02 INFO Run-time dependency dvdread found: NO  (tried pkg-config and cmake)
+  # 2026/12/08 19:45:02 INFO Run-time dependency dvdnav found: NO  (tried pkg-config and cmake)
+  # 2026/12/08 19:45:02 INFO Run-time dependency mujs found: NO  (tried pkg-config and cmake)
+  # 2026/12/08 19:45:02 INFO Run-time dependency libbluray found: NO  (tried pkg-config and cmake)
+  # 2026/12/08 19:45:02 INFO Run-time dependency luajit found: NO  (tried pkg-config and cmake)
+  # 2026/12/08 19:45:02 INFO Run-time dependency lua found: NO  (tried pkg-config and cmake)
+  # 2026/12/08 19:45:02 INFO Run-time dependency lua52 found: NO  (tried pkg-config and cmake)
+  # 2026/12/08 19:45:02 INFO Run-time dependency lua5.2 found: NO  (tried pkg-config and cmake)
+  # 2026/12/08 19:45:02 INFO Run-time dependency lua-5.2 found: NO  (tried pkg-config and cmake)
+  # 2026/12/08 19:45:02 INFO Run-time dependency lua51 found: NO  (tried pkg-config and cmake)
+  # 2026/12/08 19:45:02 INFO Run-time dependency lua5.1 found: NO  (tried pkg-config and cmake)
+  # 2026/12/08 19:45:02 INFO Run-time dependency lua-5.1 found: NO  (tried pkg-config and cmake)
+  # 2026/12/08 19:45:02 INFO Run-time dependency rubberband found: NO  (tried pkg-config and cmake)
+  # 2026/12/08 19:45:02 INFO Run-time dependency sdl2 found: YES 2.32.10
+  # 2026/12/08 19:45:02 INFO Run-time dependency uchardet found: NO  (tried pkg-config and cmake)
+  # 2026/12/08 19:45:02 INFO Run-time dependency vapoursynth-script found: NO  (tried pkg-config and cmake)
+  # 2026/12/08 19:45:02 INFO Run-time dependency vapoursynth found: NO  (tried pkg-config and cmake)
+  # 2026/12/08 19:45:02 INFO Run-time dependency zimg found: NO  (tried pkg-config and cmake)
+  # 2026/12/08 19:45:02 INFO Header "aaudio/AAudio.h" has symbol "AAudioStream" skipped: feature aaudio disabled
+  # 2026/12/08 19:45:02 INFO Library OpenSLES found: NO
+  # 2026/12/08 19:45:02 INFO Header "sys/soundcard.h" has symbol "SNDCTL_DSP_HALT" : NO
+  # 2026/12/08 19:45:02 INFO Run-time dependency caca found: NO  (tried pkg-config and cmake)
+  # 2026/12/08 19:45:02 INFO Dependency shaderc for host machine skipped: feature shaderc disabled
+  # 2026/12/08 19:45:02 INFO Run-time dependency libsixel found: NO  (tried pkg-config and cmake)
+  # 2026/12/08 19:45:02 INFO Checking for function "shm_open" : YES
+  # 2026/12/08 19:45:02 INFO Dependency spirv-cross-c-shared for host machine skipped: feature spirv-cross disabled
+  # 2026/12/08 19:45:02 INFO Run-time dependency xscrnsaver found: NO  (tried pkg-config and cmake)
+  # 2026/12/08 19:45:02 INFO Run-time dependency xext found: YES 1.3.7
+  # 2026/12/08 19:45:02 INFO Run-time dependency xpresent found: NO  (tried pkg-config and cmake)
+  # 2026/12/08 19:45:02 INFO Run-time dependency xrandr found: NO  (tried pkg-config and cmake)
+  # 2026/12/08 19:45:02 INFO Dependency xv for host machine skipped: feature xv disabled
+  # 2026/12/08 19:45:02 INFO Library EGL skipped: feature egl-angle-lib disabled
+  # 2026/12/08 19:45:02 INFO Run-time dependency egl found: YES 1.5
+  # 2026/12/08 19:45:02 INFO Library EGL skipped: feature egl-android disabled
+  # 2026/12/08 19:45:02 INFO Run-time dependency wayland-egl found: YES 18.1.0
+  # 2026/12/08 19:45:02 INFO Run-time dependency vulkan found: NO  (tried pkg-config and system)
+  # 2026/12/08 19:45:02 INFO Checking for function "vkCreateDisplayPlaneSurfaceKHR" with dependency vulkan: NO
+  # 2026/12/08 19:45:02 INFO Run-time dependency ffnvcodec found: NO  (tried pkg-config and cmake)
+  # 2026/12/08 19:45:02 INFO Run-time dependency libva found: YES 1.24.0
+  # 2026/12/08 19:45:02 INFO Run-time dependency libva-drm found: YES 1.24.0
+  # 2026/12/08 19:45:02 INFO Run-time dependency libva-wayland found: YES 1.24.0
+  # 2026/12/08 19:45:02 INFO Dependency libva-x11 for host machine skipped: feature vaapi-x11 disabled
+  # 2026/12/08 19:45:02 INFO Dependency libva-win32 for host machine skipped: feature vaapi-win32 disabled
+  # 2026/12/08 19:45:02 INFO Dependency vdpau for host machine skipped: feature vdpau disabled
+  # 2026/12/08 19:45:02 INFO Program rst2man rst2man.py found: NO
+  # 2026/12/08 19:45:02 INFO Program rst2html rst2html.py skipped: feature html-build disabled
+  # 2026/12/08 19:45:02 INFO Program rst2pdf skipped: feature pdf-build disabled
+  # 2026/12/08 19:45:02 INFO Message: List of enabled features: alsa build-date clone cplugins dmabuf-interop-gl dmabuf-wayland drm dvbin egl egl-drm egl-wayland ffmpeg gbm gl glibc-thread-name glob glob-posix gpl iconv jack jpeg lcms2 libarchive libass libavdevice libcurl libdl libplacebo linux-fstatfs memfd-create memrchr pipe2 pipewire posix posix-shm ppoll pthread-condattr-setclock pulse vaapi vaapi-drm vaapi-wayland vector vt.h wayland wayland-protocols-1-39 wayland-protocols-1-41 wayland-protocols-1-44 wayland-protocols-1-47 wayland-protocols-1-48 x11-clipboard zlib
+  # 2026/12/08 19:45:02 INFO
+  # 2026/12/08 19:45:02 INFO mpv 0.42.0
+  # 2026/12/08 19:45:02 INFO
+  # 2026/12/08 19:45:02 INFO     cocoa     : NO
+  # 2026/12/08 19:45:02 INFO     curl      : YES
+  # 2026/12/08 19:45:02 INFO     d3d11     : NO
+  # 2026/12/08 19:45:02 INFO     drm       : YES
+  # 2026/12/08 19:45:02 INFO     javascript: NO
+  # 2026/12/08 19:45:02 INFO     libmpv    : YES
+  # 2026/12/08 19:45:02 INFO     lua       : NO
+  # 2026/12/08 19:45:02 INFO     opengl    : YES
+  # 2026/12/08 19:45:02 INFO     vulkan    : NO
+  # 2026/12/08 19:45:02 INFO     wayland   : YES
+  # 2026/12/08 19:45:02 INFO     x11       : NO
   - uses: meson/configure
 
   - uses: meson/compile

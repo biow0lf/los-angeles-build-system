@@ -1,9 +1,9 @@
 # SPDX-FileCopyrightText: 2026 Igor Zubkov <igor.zubkov@gmail.com>
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: 0BSD
 
 package:
   name: luciole
-  version: 1.0.0
+  version: 1.1.0
   epoch: 0
   description: Luciole, a native Wayland file manager using Noctalia rendering and controls
   url: https://github.com/noctalia-dev/luciole
@@ -38,7 +38,7 @@ pipeline:
     with:
       repository: https://github.com/noctalia-dev/luciole
       tag: v${{package.version}}
-      expected-commit: 785dcadc9e39d3f1b8aaad7866c1285a4be66460
+      expected-commit: cee9d89f85be28be2a7439f300edaccf13da9454
 
   - uses: meson/configure
     with:

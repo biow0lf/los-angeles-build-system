@@ -21,6 +21,9 @@ packages:
   - python-setuptools
   - python-markupsafe
   - python-jinja2
+  - python-pyproject-hooks
+  - python-build
+  - python-installer
   - meson
   - ninja
   - libtorrent

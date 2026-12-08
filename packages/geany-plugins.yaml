@@ -1,0 +1,172 @@
+# SPDX-FileCopyrightText: 2026 Igor Zubkov <igor.zubkov@gmail.com>
+# SPDX-License-Identifier: 0BSD
+
+package:
+  name: geany-plugins
+  version: 2.1
+  epoch: 0
+  description: Plugins for Geany
+  url: https://www.geany.org/
+  copyright:
+    - license: GPL-2.0-or-later
+
+environment:
+  contents:
+    packages:
+      - build-base
+      - busybox
+      - gettext-dev
+      - glib-dev
+      - gtk-3-dev
+      - geany-dev
+
+pipeline:
+  - uses: fetch
+    with:
+      uri: https://plugins.geany.org/geany-plugins/geany-plugins-2.1.tar.gz
+      expected-sha256: 77ec3da07be809357ba9c986e9b72d2eca343008ccc0793673c9dcac2ad8dae1
+
+
+  # 2026/12/08 23:52:02 INFO checking whether the C compiler understands -Wold-style-declaration... yes
+  # 2026/12/08 23:52:02 INFO checking whether the C compiler understands -Wpointer-arith... yes
+  # 2026/12/08 23:52:03 INFO checking whether the C compiler understands -Wshadow... yes
+  # 2026/12/08 23:52:03 INFO checking whether the C compiler understands -Wundef... yes
+  # 2026/12/08 23:52:04 INFO checking whether the C compiler understands -Wwrite-strings... yes
+  # 2026/12/08 23:52:04 INFO checking whether the linker understands -Wl,-z,defs... yes
+  # 2026/12/08 23:52:04 INFO checking for gtk+-3.0 >= 2.8... yes
+  # 2026/12/08 23:52:05 INFO checking for gtk+-3.0 >= 2.8... yes
+  # 2026/12/08 23:52:05 INFO checking for gtk+-3.0 >= 2.16
+  # 2026/12/08 23:52:05 INFO                           glib-2.0 >= 2.4... yes
+  # 2026/12/08 23:52:05 INFO checking for vte-2.91... no
+  # 2026/12/08 23:52:05 INFO checking for util.h... no
+  # 2026/12/08 23:52:06 INFO checking for pty.h... yes
+  # 2026/12/08 23:52:06 INFO checking for libutil.h... no
+  # 2026/12/08 23:52:06 INFO checking for gtk+-3.0 >= 2.8... yes
+  # 2026/12/08 23:52:06 INFO checking for gtk+-3.0 >= 2.12
+  # 2026/12/08 23:52:06 INFO                           glib-2.0 >= 2.14
+  # 2026/12/08 23:52:06 INFO                           gio-2.0 >= 2.18
+  # 2026/12/08 23:52:06 INFO                           ctpl >= 0.3... no
+  # 2026/12/08 23:52:07 INFO checking for rst2html... no
+  # 2026/12/08 23:52:07 INFO checking for lua5.1 >= 5.1
+  # 2026/12/08 23:52:07 INFO                           lua5.1 < 5.2... no
+  # 2026/12/08 23:52:07 INFO checking for gtkspell3-3.0... no
+  # 2026/12/08 23:52:07 INFO checking for gpgrt-config... no
+  # 2026/12/08 23:52:07 WARN ./configure: line 21552: --version: not found
+  # 2026/12/08 23:52:07 INFO checking for gpgme-config... no
+  # 2026/12/08 23:52:07 INFO checking for GPGME - version >= 0.4.2... no
+  # 2026/12/08 23:52:08 INFO checking for  option for large files... none needed
+  # 2026/12/08 23:52:08 INFO checking whether the GTK version in use is compatible with plugin GeniusPaste... yes
+  # 2026/12/08 23:52:08 INFO checking for gtk+-3.0 >= 3.16
+  # 2026/12/08 23:52:08 INFO                           libsoup-3.0... no
+  # 2026/12/08 23:52:09 INFO checking for gtk+-3.0 >= 2.18
+  # 2026/12/08 23:52:09 INFO                           glib-2.0
+  # 2026/12/08 23:52:09 INFO                           libgit2 >= 0.21... no
+  # 2026/12/08 23:52:09 INFO checking for json-glib-1.0 >= 1.10
+  # 2026/12/08 23:52:09 INFO          jsonrpc-glib-1.0 >= 3.44... no
+  # 2026/12/08 23:52:09 INFO Required system versions of json-glib and jsonrpc-glib not found - using builtin versions.
+  # 2026/12/08 23:52:11 INFO checking for library containing mkd_compile... no
+  # 2026/12/08 23:52:11 INFO checking for gtk+-3.0 >= 3.0
+  # 2026/12/08 23:52:11 INFO                           webkit2gtk-4.1 >= 2.30
+  # 2026/12/08 23:52:11 INFO                           gthread-2.0... no
+  # 2026/12/08 23:52:11 INFO checking for glib-2.0 >= 2.22... yes
+  # 2026/12/08 23:52:11 INFO checking for libxml-2.0 >= 2.6.27... yes
+  # 2026/12/08 23:52:11 INFO checking for vte-2.91... no
+  # 2026/12/08 23:52:11 INFO checking for util.h... (cached) no
+  # 2026/12/08 23:52:11 INFO checking for pty.h... (cached) yes
+  # 2026/12/08 23:52:11 INFO checking for libutil.h... (cached) no
+  # 2026/12/08 23:52:11 INFO checking for enchant-2 >= 2.2... no
+  # 2026/12/08 23:52:12 INFO checking for enchant >= 1.5... no
+  # 2026/12/08 23:52:12 INFO checking for enchant >= 2.0... no
+  # 2026/12/08 23:52:12 INFO checking for enchant >= 1.3... no
+  # 2026/12/08 23:52:13 INFO checking for creat... yes
+  # 2026/12/08 23:52:13 INFO checking for libsoup-3.0... no
+  # 2026/12/08 23:52:13 INFO checking for glib-mkenums... /usr/bin/glib-mkenums
+  # 2026/12/08 23:52:13 INFO checking whether the GTK version in use is compatible with plugin webhelper... yes
+  # 2026/12/08 23:52:13 INFO checking for gtk+-3.0 >= 3.0
+  # 2026/12/08 23:52:13 INFO                           glib-2.0 >= 2.38
+  # 2026/12/08 23:52:13 INFO                           gio-2.0 >= 2.30
+  # 2026/12/08 23:52:13 INFO                           gdk-pixbuf-2.0 >= 2.0
+  # 2026/12/08 23:52:13 INFO                           webkit2gtk-4.1 >= 2.18
+  # 2026/12/08 23:52:13 INFO                           gthread-2.0... no
+  # 2026/12/08 23:52:13 INFO checking for libgit2 >= 0.21... no
+  # 2026/12/08 23:52:14 INFO checking that generated files are newer than configure... done
+
+
+  # 2026/12/08 23:53:08 INFO geany-plugins-2.1
+  # 2026/12/08 23:53:08 INFO
+  # 2026/12/08 23:53:08 INFO   Build Environment:
+  # 2026/12/08 23:53:08 INFO     Geany version:                2.1 (GTK3)
+  # 2026/12/08 23:53:08 INFO     Install prefix:               /usr
+  # 2026/12/08 23:53:08 INFO     Datadir:                      /usr/share/geany-plugins
+  # 2026/12/08 23:53:08 INFO     Libdir:                       /usr/lib/geany-plugins
+  # 2026/12/08 23:53:08 INFO     Docdir:                       /usr/share/doc/geany-plugins
+  # 2026/12/08 23:53:08 INFO     Plugins path:                 /usr/lib/geany
+  # 2026/12/08 23:53:08 INFO
+  # 2026/12/08 23:53:08 INFO   Build Features:
+  # 2026/12/08 23:53:08 INFO     Unit tests:                   no
+  # 2026/12/08 23:53:08 INFO     Static code checking:         no
+  # 2026/12/08 23:53:08 INFO     Extra C compiler warnings:    yes
+  # 2026/12/08 23:53:08 INFO     Extra linker options:         yes
+  # 2026/12/08 23:53:08 INFO
+  # 2026/12/08 23:53:08 INFO   Plugins:
+  # 2026/12/08 23:53:08 INFO     Addons:                       yes
+  # 2026/12/08 23:53:08 INFO     Autoclose:                    yes
+  # 2026/12/08 23:53:08 INFO     Automark:                     yes
+  # 2026/12/08 23:53:08 INFO     CodeNav:                      yes
+  # 2026/12/08 23:53:08 INFO     Commander:                    yes
+  # 2026/12/08 23:53:08 INFO     Debugger:                     no
+  # 2026/12/08 23:53:08 INFO     Defineformat:                 yes
+  # 2026/12/08 23:53:08 INFO     GeanyCtags:                   yes
+  # 2026/12/08 23:53:08 INFO     GeanyDoc:                     yes
+  # 2026/12/08 23:53:08 INFO     GeanyExtraSel:                yes
+  # 2026/12/08 23:53:08 INFO     GeanyGenDoc:                  no
+  # 2026/12/08 23:53:08 INFO     GeanyInsertNum:               yes
+  # 2026/12/08 23:53:08 INFO     LaTeX:                        yes
+  # 2026/12/08 23:53:08 INFO     GeanyLua:                     no
+  # 2026/12/08 23:53:08 INFO     GeanyMacro:                   yes
+  # 2026/12/08 23:53:08 INFO     GeanyMiniScript:              yes
+  # 2026/12/08 23:53:08 INFO     GeanyNumberedBookmarks:       yes
+  # 2026/12/08 23:53:08 INFO     GeanyPrj:                     yes
+  # 2026/12/08 23:53:08 INFO     GeanyVC:                      yes
+  # 2026/12/08 23:53:08 INFO     GeanyPG:                      no
+  # 2026/12/08 23:53:08 INFO     GeniusPaste:                  no
+  # 2026/12/08 23:53:08 INFO     GitChangeBar:                 no
+  # 2026/12/08 23:53:08 INFO     Keyrecord:                    yes
+  # 2026/12/08 23:53:08 INFO     LineOperations:               yes
+  # 2026/12/08 23:53:08 INFO     Lipsum:                       yes
+  # 2026/12/08 23:53:08 INFO     LSP:                          yes
+  # 2026/12/08 23:53:08 INFO     Markdown:                     no
+  # 2026/12/08 23:53:08 INFO     Overview:                     yes
+  # 2026/12/08 23:53:08 INFO     PairTagHighlighter:           yes
+  # 2026/12/08 23:53:08 INFO     PoHelper:                     yes
+  # 2026/12/08 23:53:08 INFO     Pretty Printer:               yes
+  # 2026/12/08 23:53:08 INFO     ProjectOrganizer:             yes
+  # 2026/12/08 23:53:08 INFO     Scope:                        no
+  # 2026/12/08 23:53:08 INFO     Sendmail:                     yes
+  # 2026/12/08 23:53:08 INFO     ShiftColumn:                  yes
+  # 2026/12/08 23:53:08 INFO     Spellcheck:                   no
+  # 2026/12/08 23:53:08 INFO     TreeBrowser:                  yes
+  # 2026/12/08 23:53:08 INFO     Tableconvert:                 yes
+  # 2026/12/08 23:53:08 INFO     Updatechecker:                no
+  # 2026/12/08 23:53:08 INFO     Vimode:                       yes
+  # 2026/12/08 23:53:08 INFO     WebHelper:                    no
+  # 2026/12/08 23:53:08 INFO     Workbench:                    no
+  # 2026/12/08 23:53:08 INFO     XMLSnippets:                  yes
+  # 2026/12/08 23:53:08 INFO
+  # 2026/12/08 23:53:08 INFO   Features:
+  # 2026/12/08 23:53:08 INFO     GeanyVC GtkSpell support:     no
+  # 2026/12/08 23:53:08 INFO     Markdown library:             peg-markdown
+  # 2026/12/08 23:53:08 INFO     Utility library:              yes
+  # 2026/12/08 23:53:08 INFO     Utility library VTE support:  no
+  # 2026/12/08 23:53:08 INFO
+  # 2026/12/08 23:53:08 INFO running step "autoconf/make"
+  - uses: autoconf/configure
+    with:
+      opts: |
+        --disable-silent-rules
+
+  - uses: autoconf/make
+
+  - uses: autoconf/make-install
+
+  - uses: strip

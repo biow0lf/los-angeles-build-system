@@ -52,3 +52,15 @@ libpulse
 #samurai
 libfl2
 flex-doc
+ffmpeg-9.0
+ffmpeg-9.0-dev
+ffmpeg-9.0-doc
+ffmpeg-9.0-libavcodec63
+ffmpeg-9.0-libavdevice63
+ffmpeg-9.0-libavfilter12
+ffmpeg-9.0-libavformat63
+ffmpeg-9.0-libavutil61
+ffmpeg-9.0-libswresample7
+ffmpeg-9.0-libswscale10
+ffmpeg-9.0-qt-faststart
+ffmpeg-9.0-static

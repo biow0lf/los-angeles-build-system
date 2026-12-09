@@ -58,6 +58,7 @@ packages:
   - flex
   - dux-search
   - fallout1-ce
+  - fallout2-ce
 
   # - glad
   # - sdl2_image

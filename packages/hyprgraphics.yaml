@@ -27,6 +27,7 @@ environment:
       - librsvg-dev
       - libjxl-dev
       - libheif-dev
+      - giflib-dev
 
 pipeline:
   - uses: git-checkout

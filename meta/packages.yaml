@@ -54,8 +54,10 @@ packages:
   - audacious-plugins
   - ffmpeg
   - geany
+  - geany-plugins
   - flex
   - dux-search
+  - fallout1-ce
 
   # - glad
   # - sdl2_image

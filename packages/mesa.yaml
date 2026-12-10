@@ -66,12 +66,12 @@ environment:
       - libdisplay-info-dev
       - wayland-protocols-dev
       - meson
+      - python
       - py${{vars.python-version}}-mako
       - py${{vars.python-version}}-markupsafe
       - py${{vars.python-version}}-pygments
       - py${{vars.python-version}}-pyyaml
       - py${{vars.python-version}}-setuptools
-      - python-${{vars.python-version}}
       - systemd-dev
       - vulkan-loader
       - wayland-dev

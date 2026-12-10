@@ -1,0 +1,127 @@
+# SPDX-FileCopyrightText: 2026 Igor Zubkov <igor.zubkov@gmail.com>
+# SPDX-License-Identifier: 0BSD
+
+package:
+  name: gst-plugins-base
+  version: 1.28.9
+  epoch: 0
+  description: Multimedia graph framework
+  url: https://gstreamer.freedesktop.org/
+  copyright:
+    - license: LGPL-2.1-or-later
+
+environment:
+  contents:
+    packages:
+      - build-base
+      - busybox
+      - gettext-dev
+      - glib-dev
+      - libx11-dev
+      - libdrm-dev
+      - gstreamer-dev
+      - gdk-pixbuf-dev
+      - gtk-3-dev
+      - gobject-introspection-dev
+      - glib-gir
+      - libpng-dev
+      - alsa-lib-dev
+      - iso-codes-dev
+      - wayland-dev
+      - wayland-protocols-dev
+      - libogg-dev
+      - libvorbis-dev
+      - pango-dev
+      - cairo-dev
+      - libxv-dev
+      - opus-dev
+      - libtheora-dev
+      - libsdl2-dev
+
+pipeline:
+  - uses: fetch
+    with:
+      uri: https://gstreamer.freedesktop.org/src/gst-plugins-base/gst-plugins-base-1.28.9.tar.xz
+      expected-sha256: c1fda668b520e6aef763c0eb962c032c9fe52bce322e8b00c69b4e9e847bddc1
+
+  # 2026/12/10 18:16:49 INFO Run-time dependency orc-0.4 found: NO  (tried pkg-config and cmake)
+  # 2026/12/10 18:16:49 INFO Program orcc found: NO
+  # 2026/12/10 18:16:49 INFO meson.build:411: WARNING: Orc not found or disabled, will use backup C code
+  # 2026/12/10 18:16:49 INFO Looking for a fallback subproject for the dependency (anonymous)
+  # 2026/12/10 18:16:49 INFO Automatic wrap-based subproject downloading is disabled
+  # 2026/12/10 18:16:49 INFO Subproject gl-headers is buildable: NO (disabling)
+  # 2026/12/10 18:16:49 INFO Dependency (anonymous) for host machine from subproject gl-headers found: NO (subproject failed to configure)
+  # 2026/12/10 18:16:49 INFO Run-time dependency opengl found: YES 4.5
+  # 2026/12/10 18:16:49 INFO Run-time dependency glx found: YES 1.4
+  # 2026/12/10 18:16:49 INFO Run-time dependency bcm_host found: NO  (tried pkg-config and cmake)
+  # 2026/12/10 18:16:49 INFO Library bcm_host found: NO
+  # 2026/12/10 18:16:49 INFO Checking for function "glXMakeCurrent" with dependency glx: YES
+  # 2026/12/10 18:16:49 INFO Checking for type "EGL_DISPMANX_WINDOW_T" with dependencies glesv2, opengl, egl, -lbcm_host: NO
+  # 2026/12/10 18:16:49 INFO Run-time dependency gudev-1.0 found: NO  (tried pkg-config and cmake)
+  # 2026/12/10 18:16:49 INFO Dependency libdrm for host machine found: YES 2.4.134 (cached)
+  # 2026/12/10 18:16:49 INFO Run-time dependency gbm found: YES 26.3.2
+  # 2026/12/10 18:16:49 INFO Checking for function "glTexDirectVIV" with dependency glesv2: NO
+  # 2026/12/10 18:16:49 INFO Checking for function "fbGetDisplay" with dependency egl: NO
+  # 2026/12/10 18:16:49 INFO Library nvbuf_utils found: NO
+  # 2026/12/10 18:16:49 INFO Has header "nvbuf_utils.h" : NO
+  # 2026/12/10 18:16:49 INFO Checking for type "GLeglImageOES" with dependencies glesv2, opengl: YES
+  # 2026/12/10 18:16:49 INFO Checking for type "GLchar" with dependencies glesv2, opengl: YES
+  # 2026/12/10 18:16:49 INFO Checking for type "GLsizeiptr" with dependencies glesv2, opengl: YES
+  # 2026/12/10 18:16:49 INFO Checking for type "GLintptr" with dependencies glesv2, opengl: YES
+  # 2026/12/10 18:16:49 INFO Checking for type "GLsync" with dependencies glesv2, opengl: YES
+  # 2026/12/10 18:16:49 INFO Checking for type "GLuint64" with dependencies glesv2, opengl: YES
+  # 2026/12/10 18:16:49 INFO Checking for type "GLint64" with dependencies glesv2, opengl: YES
+  # 2026/12/10 18:16:49 INFO Checking for type "EGLAttrib" with dependencies glesv2, opengl, egl: YES
+  # 2026/12/10 18:16:49 INFO Checking for type "EGLuint64KHR" with dependencies glesv2, opengl, egl: YES
+  # 2026/12/10 18:16:49 INFO Run-time dependency cdparanoia-3 found: NO  (tried pkg-config and cmake)
+  # 2026/12/10 18:16:49 INFO Library cdda_paranoia found: NO
+  # 2026/12/10 18:16:49 INFO Library cdda_interface found: NO
+  # 2026/12/10 18:16:49 INFO Run-time dependency graphene-gobject-1.0 found: NO  (tried pkg-config and cmake)
+  # 2026/12/10 18:16:49 INFO Run-time dependency libvisual-0.4 found: NO  (tried pkg-config and cmake)
+  # 2026/12/10 18:16:49 INFO Build targets in project: 319
+  # 2026/12/10 18:16:49 INFO
+  # 2026/12/10 18:16:49 INFO gst-plugins-base 1.28.9
+  # 2026/12/10 18:16:49 INFO
+  # 2026/12/10 18:16:49 INFO     GL api       : gles2, gl
+  # 2026/12/10 18:16:49 INFO     GL platform  : egl, glx
+  # 2026/12/10 18:16:49 INFO     GL winsys    : egl, surfaceless, wayland, x11
+  # 2026/12/10 18:16:49 INFO     Plugins      : adder, app, audioconvert, audiomixer, audiorate,
+  # 2026/12/10 18:16:49 INFO                    audioresample, audiotestsrc, compositor, dsd, basedebug,
+  # 2026/12/10 18:16:49 INFO                    encoding, gio, overlaycomposition, pbtypes, playback,
+  # 2026/12/10 18:16:49 INFO                    rawparse, subparse, tcp, typefindfunctions,
+  # 2026/12/10 18:16:49 INFO                    videoconvertscale, videorate, videotestsrc, volume, alsa,
+  # 2026/12/10 18:16:49 INFO                    opengl, ogg, opus, pango, theora, vorbis, ximagesink,
+  # 2026/12/10 18:16:49 INFO                    xvimagesink
+  # 2026/12/10 18:16:49 INFO
+  # 2026/12/10 18:16:49 INFO   Subprojects (for host machine)
+  # 2026/12/10 18:16:49 INFO     gl-headers   : NO Automatic wrap-based subproject downloading is disabled
+  # 2026/12/10 18:16:49 INFO
+  # 2026/12/10 18:16:49 INFO   User defined options
+  # 2026/12/10 18:16:49 INFO     buildtype    : plain
+  # 2026/12/10 18:16:49 INFO     doc          : enabled
+  # 2026/12/10 18:16:49 INFO     introspection: enabled
+  # 2026/12/10 18:16:49 INFO     nls          : enabled
+  # 2026/12/10 18:16:49 INFO     prefix       : /usr
+  # 2026/12/10 18:16:49 INFO     wrap_mode    : nodownload
+  # 2026/12/10 18:16:49 INFO
+  - uses: meson/configure
+    with:
+      opts: |
+        -Dnls=enabled \
+        -Dintrospection=enabled \
+        -Ddoc=enabled
+
+  - uses: meson/compile
+
+  - uses: meson/install
+
+  - uses: strip
+
+subpackages:
+  - name: gst-plugins-base-dev
+    pipeline:
+      - uses: split/dev
+    dependencies:
+      runtime:
+        - gst-plugins-base=${{package.full-version}}
+    description: gst-plugins-base dev

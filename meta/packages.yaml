@@ -78,6 +78,7 @@ packages:
   - cutefish-core
   - fallout1-ce
   - fallout2-ce
+  - dbus-glib
 
   # - glad
   # - sdl2_image

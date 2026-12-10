@@ -64,3 +64,4 @@ ffmpeg-9.0-libswresample7
 ffmpeg-9.0-libswscale10
 ffmpeg-9.0-qt-faststart
 ffmpeg-9.0-static
+gstreamer-doc

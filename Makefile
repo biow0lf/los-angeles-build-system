@@ -91,11 +91,13 @@ build-package: build-builder-image
 	docker run --rm --privileged --platform $(PLATFORM) \
 		-v /var/run/docker.sock:/var/run/docker.sock \
 		-v /tmp:/tmp \
+		-v $(CURDIR)/distfiles:/var/cache/melange/ \
 		-v $(CURDIR)/$(MELANGE_CACHE_DIR):$(CURDIR)/$(MELANGE_CACHE_DIR) \
 		-v $(CURDIR):/work -w /work $(BUILDER_IMAGE) \
 		melange build packages/$(PKG).yaml \
 		--arch $(ARCH) \
 		--runner=docker \
+		--log-level=debug \
 		--repository-append=packages-out \
 		--repository-append=$(PUBLISHED_REPO) \
 		--keyring-append=keys/melange.rsa.pub \
@@ -104,6 +106,7 @@ build-package: build-builder-image
 		--pipeline-dir=pipelines \
 		--cache-dir=$(CURDIR)/$(MELANGE_CACHE_DIR)/sources \
 		--apk-cache-dir=$(MELANGE_CACHE_DIR)/apk \
+		--cache-source=/var/cache/melange/ \
 		$(SOURCE_DIR_FLAG)
 
 bubble-build:

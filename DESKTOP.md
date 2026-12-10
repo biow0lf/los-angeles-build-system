@@ -151,6 +151,7 @@
 ## Noctalia Shell
 
 * noctalia
+* luciole
 * noctalia-greeter TODO
 * umbriel
 * xdg-desktop-portal-umbriel
@@ -170,10 +171,11 @@
 * hyprpicker
 * hyprlauncher
 * hypridle
-* hyprlock
+* hyprlock BROKEN
 * xdg-desktop-portal-hyprland
 * hyprsysteminfo TODO
 * hyprsunset
+* 
 * hyprpolkitagent TODO
 * hyprland-qt-support TODO
 * hyprqt6engine TODO

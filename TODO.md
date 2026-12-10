@@ -28,3 +28,16 @@
 * /bin/sh -> dash
 * py3.13-pygments
 * https://lh.2xlibre.net/locales/
+
+
+
+2026/11/27 13:28:47 INFO Run-time dependency lua54 found: NO  (tried pkg-config and cmake)
+2026/11/27 13:28:47 INFO Run-time dependency lua5.4 found: NO  (tried pkg-config and cmake)
+2026/11/27 13:28:47 INFO Run-time dependency lua-5.4 found: NO  (tried pkg-config and cmake)
+2026/11/27 13:28:47 INFO Run-time dependency lua53 found: NO  (tried pkg-config and cmake)
+2026/11/27 13:28:47 INFO Run-time dependency lua5.3 found: NO  (tried pkg-config and cmake)
+2026/11/27 13:28:47 INFO Run-time dependency lua-5.3 found: NO  (tried pkg-config and cmake)
+2026/11/27 13:28:47 INFO Run-time dependency lua found: NO  (tried pkg-config and cmake)
+
+2026/11/27 13:28:59 INFO Run-time dependency xcb-keysyms found: NO  (tried pkg-config and cmake)
+2026/11/27 13:28:59 INFO Library sensors found: NO

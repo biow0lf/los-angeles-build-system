@@ -59,6 +59,27 @@ packages:
   - dux-search
   - fallout1-ce
   - fallout2-ce
+  - hyprwayland-scanner
+  - hyprutils
+  - hyprwire
+  - hyprlang
+  - aquamarine
+  - hyprgraphics
+  - hyprcursor
+  - hyprtoolkit
+  - hyprpaper
+  - hyprland-protocols
+  - hyprpicker
+  - hyprlauncher
+  - hypridle
+  - hyprlock
+  - hyprpwcenter
+  - xdg-desktop-portal-hyprland
+  - hyprsunset
+  - hyprshutdown
+  - cutefish-core
+  - fallout1-ce
+  - fallout2-ce
 
   # - glad
   # - sdl2_image

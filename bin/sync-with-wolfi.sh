@@ -388,6 +388,7 @@ packages=(
     libaio
     libarchive
     libass
+    libass
     libassuan
     libasyncns
     libavif

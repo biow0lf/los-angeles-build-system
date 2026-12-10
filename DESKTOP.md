@@ -135,6 +135,7 @@
 ## XFCE Applications
 
 * xfce4-terminal
+* parole
 
 ## Wayland
 

@@ -1,0 +1,52 @@
+# SPDX-FileCopyrightText: 2026 Igor Zubkov <igor.zubkov@gmail.com>
+# SPDX-License-Identifier: 0BSD
+
+package:
+  name: parole
+  version: 4.20.0
+  epoch: 0
+  description: Modern media player based on the GStreamer framework
+  url: https://docs.xfce.org/apps/parole/start
+  copyright:
+    - license: GPL-2.0-or-later
+
+environment:
+  contents:
+    packages:
+      - build-base
+      - busybox
+      - gettext-dev
+      - glib-dev
+      - gtk-3-dev
+      - dbus-dev
+      - dbus-glib-dev
+      - libxfce4ui-dev
+      - libxfce4util-dev
+      - xfconf-dev
+      - gstreamer-dev
+      - gst-plugins-base-dev
+      - libnotify-dev
+
+pipeline:
+  - uses: fetch
+    with:
+      uri: https://archive.xfce.org/src/apps/parole/4.20/parole-4.20.0.tar.xz
+      expected-sha256: 5cf753e670d6518701133eb860d8bceb3a08a496af6a2b7cc67b93320230c983
+
+  # 2026/12/10 21:58:34 INFO Run-time dependency taglib_c found: NO  (tried pkg-config and cmake)
+  - uses: meson/configure
+
+  - uses: meson/compile
+
+  - uses: meson/install
+
+  - uses: strip
+
+subpackages:
+  - name: parole-dev
+    pipeline:
+      - uses: split/dev
+    dependencies:
+      runtime:
+        - parole=${{package.full-version}}
+    description: parole dev

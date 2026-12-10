@@ -79,6 +79,7 @@ packages:
   - fallout1-ce
   - fallout2-ce
   - dbus-glib
+  - parole
 
   # - glad
   # - sdl2_image

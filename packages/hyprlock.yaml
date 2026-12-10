@@ -3,8 +3,8 @@
 
 package:
   name: hyprlock
-  version: 0.9.7
-  epoch: 1
+  version: 0.9.8
+  epoch: 0
   description: Hyprland's GPU-accelerated screen locking utility
   url: https://github.com/hyprwm/hyprlock
   copyright:
@@ -33,7 +33,7 @@ pipeline:
     with:
       repository: https://github.com/hyprwm/hyprlock
       tag: v${{package.version}}
-      expected-commit: 74efcdc96ee6d08480815064dab5112e0101eb1a
+      expected-commit: 67fcb792c0ba89ded31d3b0685e4a5723cb7046f
 
   - uses: cmake/configure
 

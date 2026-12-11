@@ -84,6 +84,7 @@ packages:
   - gst-plugins-base
   - gst-plugins-good
   - gst-libav
+  - mpv
 
   # - glad
   # - sdl2_image
@@ -179,7 +180,6 @@ packages:
   # - mobile-broadband-provider-info
   # - modemmanager
   # - moor
-  # - mpv
   # - muparser
   # - neohtop
   # - nettle-3

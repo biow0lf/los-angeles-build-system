@@ -65,3 +65,5 @@ ffmpeg-9.0-libswscale10
 ffmpeg-9.0-qt-faststart
 ffmpeg-9.0-static
 gstreamer-doc
+gst-plugins-base-doc
+gst-plugins-base-lang

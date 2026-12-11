@@ -213,3 +213,10 @@
 ## MCP servers
 
 * github-mcp-server
+
+## Games
+
+* supertux
+* rocksndiamonds
+* fallout1-ce
+* fallout2-ce

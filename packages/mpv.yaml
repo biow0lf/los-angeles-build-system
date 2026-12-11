@@ -4,7 +4,7 @@
 package:
   name: mpv
   version: 0.42.0
-  epoch: 3
+  epoch: 4
   description: "Media player"
   url: https://github.com/mpv-player/mpv
   copyright:
@@ -39,6 +39,7 @@ environment:
       - libjpeg-turbo-dev
       - libxkbcommon-dev
       - zlib-dev
+      - py3-docutils
 
 pipeline:
   - uses: fetch

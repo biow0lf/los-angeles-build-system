@@ -4,7 +4,7 @@
 package:
   name: gst-plugins-good
   version: 1.28.10
-  epoch: 1
+  epoch: 2
   description: Multimedia graph framework
   url: https://gstreamer.freedesktop.org/
   copyright:
@@ -15,10 +15,16 @@ environment:
     packages:
       - build-base
       - busybox
+      - gettext-dev
       - gstreamer-dev
       - gst-plugins-base-dev
       - zlib-dev
       - glib-dev
+      - pulseaudio-dev
+      - libpng-dev
+      - mpg123-dev
+      - gtk-3-dev
+      - flac-dev
 
 pipeline:
   - uses: fetch
@@ -26,226 +32,59 @@ pipeline:
       uri: https://gstreamer.freedesktop.org/src/gst-plugins-good/gst-plugins-good-${{package.version}}.tar.xz
       expected-sha256: 1d5b4eadb355abebc73007431040802697331f50800b301369dcdbe1435ecd80
 
-  # 2026/12/11 13:36:37 INFO running step "meson/configure"
-  # 2026/12/11 13:37:22 INFO The Meson build system
-  # 2026/12/11 13:37:22 INFO Version: 1.12.1
-  # 2026/12/11 13:37:22 INFO Source dir: /home/build
-  # 2026/12/11 13:37:22 INFO Build dir: /home/build/output
-  # 2026/12/11 13:37:22 INFO Build type: native build
-  # 2026/12/11 13:37:22 INFO Project name: gst-plugins-good
-  # 2026/12/11 13:37:22 INFO Project version: 1.28.10
-  # 2026/12/11 13:37:22 INFO C compiler for the host machine: cc (gcc 16.2.0 "cc (Unfriendly 16.2.0-r4) 16.2.0")
-  # 2026/12/11 13:37:22 INFO C linker for the host machine: cc ld.bfd 2.47.20260726
-  # 2026/12/11 13:37:22 INFO Host machine cpu family: x86_64
-  # 2026/12/11 13:37:22 INFO Host machine cpu: x86_64
-  # 2026/12/11 13:37:22 INFO C++ compiler for the host machine: c++ (gcc 16.2.0 "c++ (Unfriendly 16.2.0-r4) 16.2.0")
-  # 2026/12/11 13:37:22 INFO C++ linker for the host machine: c++ ld.bfd 2.47.20260726
-  # 2026/12/11 13:37:22 INFO Compiler for C supports link arguments -Wl,-Bsymbolic-functions: YES
-  # 2026/12/11 13:37:22 INFO Compiler for C++ supports link arguments -Wl,-Bsymbolic-functions: YES
-  # 2026/12/11 13:37:22 INFO Compiler for C supports link arguments -Wl,-z,nodelete: YES
-  # 2026/12/11 13:37:22 INFO Compiler for C++ supports link arguments -Wl,-z,nodelete: YES
-  # 2026/12/11 13:37:22 INFO Compiler for C supports arguments -fvisibility=hidden: YES
-  # 2026/12/11 13:37:22 INFO Compiler for C supports arguments -fno-strict-aliasing: YES
-  # 2026/12/11 13:37:22 INFO Message: Disabling GLib cast checks
-  # 2026/12/11 13:37:22 INFO Has header "dlfcn.h" : YES
-  # 2026/12/11 13:37:22 INFO Has header "fcntl.h" : YES
-  # 2026/12/11 13:37:22 INFO Has header "inttypes.h" : YES
-  # 2026/12/11 13:37:22 INFO Has header "memory.h" : YES
-  # 2026/12/11 13:37:22 INFO Has header "process.h" : NO
-  # 2026/12/11 13:37:22 INFO Has header "stdint.h" : YES
-  # 2026/12/11 13:37:22 INFO Has header "stdlib.h" : YES
-  # 2026/12/11 13:37:22 INFO Has header "strings.h" : YES
-  # 2026/12/11 13:37:22 INFO Has header "string.h" : YES
-  # 2026/12/11 13:37:22 INFO Has header "sys/ioctl.h" : YES
-  # 2026/12/11 13:37:22 INFO Has header "sys/param.h" : YES
-  # 2026/12/11 13:37:22 INFO Has header "sys/socket.h" : YES
-  # 2026/12/11 13:37:22 INFO Has header "sys/stat.h" : YES
-  # 2026/12/11 13:37:22 INFO Has header "sys/time.h" : YES
-  # 2026/12/11 13:37:22 INFO Has header "sys/types.h" : YES
-  # 2026/12/11 13:37:22 INFO Has header "unistd.h" : YES
-  # 2026/12/11 13:37:22 INFO Library m found: YES
-  # 2026/12/11 13:37:22 INFO Checking for function "asinh" with dependency -lm: YES
-  # 2026/12/11 13:37:22 INFO Checking for function "clock_gettime" with dependency -lm: YES
-  # 2026/12/11 13:37:22 INFO Checking for function "cosh" with dependency -lm: YES
-  # 2026/12/11 13:37:22 INFO Checking for function "dcgettext" with dependency -lm: YES
-  # 2026/12/11 13:37:22 INFO Checking for function "getpagesize" with dependency -lm: YES
-  # 2026/12/11 13:37:22 INFO Checking for function "isinf" with dependency -lm: YES
-  # 2026/12/11 13:37:22 INFO Checking for function "mmap" with dependency -lm: YES
-  # 2026/12/11 13:37:22 INFO Checking for function "mmap64" with dependency -lm: NO
-  # 2026/12/11 13:37:22 INFO Checking for function "sinh" with dependency -lm: YES
-  # 2026/12/11 13:37:22 INFO Checking for function "gmtime_r" with dependency -lm: YES
-  # 2026/12/11 13:37:22 INFO Checking for size of "char" : 1
-  # 2026/12/11 13:37:22 INFO Checking for size of "int" : 4
-  # 2026/12/11 13:37:22 INFO Checking for size of "long" : 8
-  # 2026/12/11 13:37:22 INFO Checking for size of "short" : 2
-  # 2026/12/11 13:37:22 INFO Checking for size of "void*" : 8
-  # 2026/12/11 13:37:22 INFO Checking for size of "off_t" : 8
-  # 2026/12/11 13:37:22 INFO Header "dlfcn.h" has symbol "RTLD_NOLOAD" : YES
-  # 2026/12/11 13:37:22 INFO Compiler for C supports arguments -Waddress: YES
-  # 2026/12/11 13:37:22 INFO Compiler for C++ supports arguments -Waddress: YES
-  # 2026/12/11 13:37:22 INFO Compiler for C supports arguments -Wformat: YES
-  # 2026/12/11 13:37:22 INFO Compiler for C++ supports arguments -Wformat: YES
-  # 2026/12/11 13:37:22 INFO Compiler for C supports arguments -Wformat-security: YES
-  # 2026/12/11 13:37:22 INFO Compiler for C++ supports arguments -Wformat-security: YES
-  # 2026/12/11 13:37:22 INFO Compiler for C supports arguments -Wimplicit-fallthrough=3: YES
-  # 2026/12/11 13:37:22 INFO Compiler for C++ supports arguments -Wimplicit-fallthrough=3: YES
-  # 2026/12/11 13:37:22 INFO Compiler for C supports arguments -Winit-self: YES
-  # 2026/12/11 13:37:22 INFO Compiler for C++ supports arguments -Winit-self: YES
-  # 2026/12/11 13:37:22 INFO Compiler for C supports arguments -Wmissing-declarations: YES
-  # 2026/12/11 13:37:22 INFO Compiler for C++ supports arguments -Wmissing-declarations: YES
-  # 2026/12/11 13:37:22 INFO Compiler for C supports arguments -Wmissing-include-dirs: YES
-  # 2026/12/11 13:37:22 INFO Compiler for C++ supports arguments -Wmissing-include-dirs: YES
-  # 2026/12/11 13:37:22 INFO Compiler for C supports arguments -Wmissing-parameter-type: YES
-  # 2026/12/11 13:37:22 INFO Compiler for C++ supports arguments -Wmissing-parameter-type: NO
-  # 2026/12/11 13:37:22 INFO Compiler for C supports arguments -Wno-multichar: YES
-  # 2026/12/11 13:37:22 INFO Compiler for C++ supports arguments -Wno-multichar: YES
-  # 2026/12/11 13:37:22 INFO Compiler for C supports arguments -Wpointer-arith: YES
-  # 2026/12/11 13:37:22 INFO Compiler for C++ supports arguments -Wpointer-arith: YES
-  # 2026/12/11 13:37:22 INFO Compiler for C supports arguments -Wredundant-decls: YES
-  # 2026/12/11 13:37:22 INFO Compiler for C++ supports arguments -Wredundant-decls: YES
-  # 2026/12/11 13:37:22 INFO Compiler for C supports arguments -Wshift-negative-value: YES
-  # 2026/12/11 13:37:22 INFO Compiler for C++ supports arguments -Wshift-negative-value: YES
-  # 2026/12/11 13:37:22 INFO Compiler for C supports arguments -Wtype-limits: YES
-  # 2026/12/11 13:37:22 INFO Compiler for C++ supports arguments -Wtype-limits: YES
-  # 2026/12/11 13:37:22 INFO Compiler for C supports arguments -Wundef: YES
-  # 2026/12/11 13:37:22 INFO Compiler for C++ supports arguments -Wundef: YES
-  # 2026/12/11 13:37:22 INFO Compiler for C supports arguments -Wvla: YES
-  # 2026/12/11 13:37:22 INFO Compiler for C++ supports arguments -Wvla: YES
-  # 2026/12/11 13:37:22 INFO Compiler for C supports arguments -Wwrite-strings: YES
-  # 2026/12/11 13:37:22 INFO Compiler for C++ supports arguments -Wwrite-strings: YES
-  # 2026/12/11 13:37:22 INFO Compiler for C supports arguments -Wmissing-prototypes: YES
-  # 2026/12/11 13:37:22 INFO Compiler for C supports arguments -Wold-style-definition: YES
-  # 2026/12/11 13:37:22 INFO Compiler for C supports arguments -Waggregate-return: YES
-  # 2026/12/11 13:37:22 INFO Found pkg-config: YES (/usr/bin/pkg-config) 3.0.10
-  # 2026/12/11 13:37:22 INFO Run-time dependency gstreamer-1.0 found: YES 1.28.10
-  # 2026/12/11 13:37:22 INFO Run-time dependency gstreamer-base-1.0 found: YES 1.28.10
-  # 2026/12/11 13:37:22 INFO Run-time dependency gstreamer-net-1.0 found: YES 1.28.10
-  # 2026/12/11 13:37:22 INFO Run-time dependency gstreamer-controller-1.0 found: YES 1.28.10
-  # 2026/12/11 13:37:22 INFO Run-time dependency gstreamer-check-1.0 found: YES 1.28.10
-  # 2026/12/11 13:37:22 INFO Run-time dependency gstreamer-pbutils-1.0 found: YES 1.28.10
-  # 2026/12/11 13:37:22 INFO Run-time dependency gstreamer-allocators-1.0 found: YES 1.28.10
-  # 2026/12/11 13:37:22 INFO Run-time dependency gstreamer-app-1.0 found: YES 1.28.10
-  # 2026/12/11 13:37:22 INFO Run-time dependency gstreamer-audio-1.0 found: YES 1.28.10
-  # 2026/12/11 13:37:22 INFO Run-time dependency gstreamer-fft-1.0 found: YES 1.28.10
-  # 2026/12/11 13:37:22 INFO Run-time dependency gstreamer-riff-1.0 found: YES 1.28.10
-  # 2026/12/11 13:37:22 INFO Run-time dependency gstreamer-rtp-1.0 found: YES 1.28.10
-  # 2026/12/11 13:37:22 INFO Run-time dependency gstreamer-rtsp-1.0 found: YES 1.28.10
-  # 2026/12/11 13:37:22 INFO Run-time dependency gstreamer-sdp-1.0 found: YES 1.28.10
-  # 2026/12/11 13:37:22 INFO Run-time dependency gstreamer-tag-1.0 found: YES 1.28.10
-  # 2026/12/11 13:37:22 INFO Run-time dependency gstreamer-video-1.0 found: YES 1.28.10
-  # 2026/12/11 13:37:22 INFO Run-time dependency gstreamer-gl-1.0 found: YES 1.28.10
-  # 2026/12/11 13:37:22 INFO Message: GStreamer OpenGL window systems: egl surfaceless wayland x11
-  # 2026/12/11 13:37:22 INFO Message: GStreamer OpenGL platforms: egl glx
-  # 2026/12/11 13:37:22 INFO Message: GStreamer OpenGL apis: gles2 gl
-  # 2026/12/11 13:37:22 INFO Run-time dependency gstreamer-gl-prototypes-1.0 found: YES 1.28.10
-  # 2026/12/11 13:37:22 INFO Run-time dependency gstreamer-gl-x11-1.0 found: YES 1.28.10
-  # 2026/12/11 13:37:22 INFO Run-time dependency gstreamer-gl-wayland-1.0 found: YES 1.28.10
-  # 2026/12/11 13:37:22 INFO Run-time dependency gstreamer-gl-egl-1.0 found: YES 1.28.10
-  # 2026/12/11 13:37:22 INFO Run-time dependency zlib found: YES 1.3.2.1-motley
-  # 2026/12/11 13:37:22 INFO Run-time dependency gio-2.0 found: YES 2.90.1
-  # 2026/12/11 13:37:22 INFO Run-time dependency gmodule-no-export-2.0 found: YES 2.90.1
-  # 2026/12/11 13:37:22 INFO Did not find CMake 'cmake'
-  # 2026/12/11 13:37:22 INFO Found CMake: NO
-  # 2026/12/11 13:37:22 INFO Run-time dependency orc-0.4 found: NO  (tried pkg-config and cmake)
-  # 2026/12/11 13:37:22 INFO Program orcc found: NO
-  # 2026/12/11 13:37:22 INFO meson.build:441: WARNING: Orc not found or disabled, will use backup C code
-  # 2026/12/11 13:37:22 INFO Fetching value of define "__ILP32__" : (undefined)
-  # 2026/12/11 13:37:22 INFO Program nasm found: NO
-  # 2026/12/11 13:37:22 INFO Header "gst/gstconfig.h" has symbol "GST_DISABLE_GST_DEBUG" with dependency gstreamer-1.0: YES
-  # 2026/12/11 13:37:22 INFO Message: GStreamer debug system is disabled
-  # 2026/12/11 13:37:22 INFO Compiler for C supports arguments -Wno-unused: YES
-  # 2026/12/11 13:37:22 INFO Compiler for C++ supports arguments -Wno-unused: YES
-  # 2026/12/11 13:37:22 INFO Program python3 found: YES (/usr/bin/python3.15)
-  # 2026/12/11 13:37:22 INFO Library bz2 found: YES
-  # 2026/12/11 13:37:22 INFO Has header "bzlib.h" : YES
-  # 2026/12/11 13:37:22 INFO Has header "sys/soundcard.h" : YES
-  # 2026/12/11 13:37:22 INFO Message: Checking headers needed for Open Sound System 4 plugin...
-  # 2026/12/11 13:37:22 INFO Has header "fcntl.h" : YES (cached)
-  # 2026/12/11 13:37:22 INFO Has header "sys/ioctl.h" : YES (cached)
-  # 2026/12/11 13:37:22 INFO Has header "sys/stat.h" : YES (cached)
-  # 2026/12/11 13:37:22 INFO Has header "sys/types.h" : YES (cached)
-  # 2026/12/11 13:37:22 INFO Message: Required headers found, building Open Sound System 4 plugin.
-  # 2026/12/11 13:37:22 INFO Has header "linux/videodev2.h" : YES
-  # 2026/12/11 13:37:22 INFO Message: building v4l2 plugin
-  # 2026/12/11 13:37:22 INFO Run-time dependency gudev-1.0 found: NO  (tried pkg-config and cmake)
-  # 2026/12/11 13:37:22 INFO Run-time dependency libv4l2 found: NO  (tried pkg-config and cmake)
-  # 2026/12/11 13:37:22 INFO Run-time dependency x11 found: YES 1.8.14
-  # 2026/12/11 13:37:22 INFO Run-time dependency xext found: NO  (tried pkg-config and cmake)
-  # 2026/12/11 13:37:22 INFO Run-time dependency xfixes found: NO  (tried pkg-config and cmake)
-  # 2026/12/11 13:37:22 INFO Run-time dependency xdamage found: NO  (tried pkg-config and cmake)
-  # 2026/12/11 13:37:22 INFO Run-time dependency xtst found: NO  (tried pkg-config and cmake)
-  # 2026/12/11 13:37:22 INFO Run-time dependency libsoup-2.4 found: NO  (tried pkg-config and cmake)
-  # 2026/12/11 13:37:22 INFO Run-time dependency libsoup-3.0 found: NO  (tried pkg-config and cmake)
-  # 2026/12/11 13:37:22 INFO Has header "aalib.h" : NO
-  # 2026/12/11 13:37:22 INFO Run-time dependency nettle found: NO  (tried pkg-config and cmake)
-  # 2026/12/11 13:37:22 INFO Library gcrypt found: NO
-  # 2026/12/11 13:37:22 INFO Run-time dependency openssl found: NO  (tried pkg-config, system and cmake)
-  # 2026/12/11 13:37:22 INFO Message: Could not find a supported crypto library for HLS support
-  # 2026/12/11 13:37:22 INFO Run-time dependency libxml-2.0 found: NO  (tried pkg-config and cmake)
-  # 2026/12/11 13:37:22 INFO Message: Not building adaptivedemux2 plugin: libxml2 is needed
-  # 2026/12/11 13:37:22 INFO Run-time dependency opencore-amrnb found: NO  (tried pkg-config and cmake)
-  # 2026/12/11 13:37:22 INFO Run-time dependency opencore-amrwb found: NO  (tried pkg-config and cmake)
-  # 2026/12/11 13:37:22 INFO Run-time dependency cairo-gobject found: NO  (tried pkg-config and cmake)
-  # 2026/12/11 13:37:22 INFO Run-time dependency flac found: NO  (tried pkg-config and cmake)
-  # 2026/12/11 13:37:22 INFO Run-time dependency gdk-pixbuf-2.0 found: NO  (tried pkg-config and cmake)
-  # 2026/12/11 13:37:22 INFO Run-time dependency gtk+-3.0 found: NO  (tried pkg-config and cmake)
-  # 2026/12/11 13:37:22 INFO Run-time dependency libjpeg found: NO  (tried pkg-config and cmake)
-  # 2026/12/11 13:37:22 INFO Library mp3lame found: NO
-  # 2026/12/11 13:37:22 INFO Header "lame/lame.h" has symbol "lame_init" : NO
-  # 2026/12/11 13:37:22 INFO Run-time dependency mp3lame found: NO  (tried pkg-config and cmake)
-  # 2026/12/11 13:37:22 INFO Run-time dependency caca found: NO  (tried pkg-config and cmake)
-  # 2026/12/11 13:37:22 INFO Run-time dependency libdv found: NO  (tried pkg-config and cmake)
-  # 2026/12/11 13:37:22 INFO Run-time dependency libpng found: NO  (tried pkg-config and cmake)
-  # 2026/12/11 13:37:22 INFO Run-time dependency libmpg123 found: NO  (tried pkg-config and cmake)
-  # 2026/12/11 13:37:22 INFO Run-time dependency libraw1394 found: NO  (tried pkg-config and cmake)
-  # 2026/12/11 13:37:22 INFO Run-time dependency libavc1394 found: NO  (tried pkg-config and cmake)
-  # 2026/12/11 13:37:22 INFO Run-time dependency libiec61883 found: NO  (tried pkg-config and cmake)
-  # 2026/12/11 13:37:22 INFO Detecting Qt5 tools
-  # 2026/12/11 13:37:22 INFO qmake5 found: NO need ['>= 5', '< 6']
-  # 2026/12/11 13:37:22 INFO Run-time dependency qt5 (modules: Core) found: NO  (tried pkg-config and config-tool)
-  # 2026/12/11 13:37:22 INFO Detecting Qt6 tools
-  # 2026/12/11 13:37:22 INFO qmake6 found: NO need ['>= 6', '< 7']
-  # 2026/12/11 13:37:22 INFO Run-time dependency qt6 (modules: Core) found: NO  (tried pkg-config and config-tool)
-  # 2026/12/11 13:37:22 INFO Run-time dependency libpulse found: NO  (tried pkg-config and cmake)
-  # 2026/12/11 13:37:22 INFO Run-time dependency shout found: NO  (tried pkg-config and cmake)
-  # 2026/12/11 13:37:22 INFO Library dl found: YES
-  # 2026/12/11 13:37:22 INFO Run-time dependency speex found: NO  (tried pkg-config and cmake)
-  # 2026/12/11 13:37:22 INFO Run-time dependency taglib found: NO  (tried pkg-config and cmake)
-  # 2026/12/11 13:37:22 INFO Run-time dependency twolame found: NO  (tried pkg-config and cmake)
-  # 2026/12/11 13:37:22 INFO Run-time dependency vpx found: NO  (tried pkg-config and cmake)
-  # 2026/12/11 13:37:22 INFO Run-time dependency wavpack found: NO  (tried pkg-config and cmake)
-  # 2026/12/11 13:37:22 INFO Run-time dependency valgrind found: NO  (tried pkg-config)
-  # 2026/12/11 13:37:22 INFO Run-time dependency gstreamer-plugins-base-1.0 found: YES 1.28.10
-  # 2026/12/11 13:37:22 INFO Program gst-plugins-doc-cache-generator found: YES (/usr/libexec/gstreamer-1.0/gst-plugins-doc-cache-generator)
-  # 2026/12/11 13:37:22 INFO Configuring gst_api_version.md using configuration
-  # 2026/12/11 13:37:22 INFO Configuring doc_sources.json using configuration
-  # 2026/12/11 13:37:22 INFO Configuring doc_plugin_libs.json using configuration
-  # 2026/12/11 13:37:22 INFO Program xgettext found: YES (/usr/bin/xgettext)
-  # 2026/12/11 13:37:22 INFO Program msgfmt found: YES (/usr/bin/msgfmt)
-  # 2026/12/11 13:37:22 INFO Program msginit found: YES (/usr/bin/msginit)
-  # 2026/12/11 13:37:22 INFO Program msgmerge found: YES (/usr/bin/msgmerge)
-  # 2026/12/11 13:37:22 INFO Program xgettext found: YES (/usr/bin/xgettext)
-  # 2026/12/11 13:37:22 INFO Program scripts/extract-release-date-from-doap-file.py found: YES (/home/build/scripts/extract-release-date-from-doap-file.py)
-  # 2026/12/11 13:37:22 INFO Message: Package release date: 2026-12-10
-  # 2026/12/11 13:37:22 INFO Configuring config.h using configuration
-  # 2026/12/11 13:37:22 INFO Build targets in project: 232
-  # 2026/12/11 13:37:22 INFO
-  # 2026/12/11 13:37:22 INFO gst-plugins-good 1.28.10
-  # 2026/12/11 13:37:22 INFO
-  # 2026/12/11 13:37:22 INFO     Plugins  : alpha, alphacolor, apetag, audiofx, audioparsers, auparse,
-  # 2026/12/11 13:37:22 INFO                autodetect, avi, cutter, navigationtest, debug, deinterlace,
-  # 2026/12/11 13:37:22 INFO                dtmf, effectv, equalizer, flv, flxdec, goom, goom2k1, icydemux,
-  # 2026/12/11 13:37:22 INFO                id3demux, imagefreeze, interleave, isomp4, alaw, mulaw, level,
-  # 2026/12/11 13:37:22 INFO                matroska, monoscope, multifile, multipart, replaygain, rtp,
-  # 2026/12/11 13:37:22 INFO                rtpmanager, rtsp, shapewipe, smpte, spectrum, udp, videobox,
-  # 2026/12/11 13:37:22 INFO                videocrop, videofilter, videomixer, wavenc, wavparse, xingmux,
-  # 2026/12/11 13:37:22 INFO                y4m, ossaudio, oss4, video4linux2, ximagesrc, jack, soup
-  # 2026/12/11 13:37:22 INFO
-  # 2026/12/11 13:37:22 INFO   User defined options
-  # 2026/12/11 13:37:22 INFO     buildtype: plain
-  # 2026/12/11 13:37:22 INFO     prefix   : /usr
-  # 2026/12/11 13:37:22 INFO     wrap_mode: nodownload
-  # 2026/12/11 13:37:22 INFO
+  # 2026/12/11 14:12:34 INFO Run-time dependency orc-0.4 found: NO  (tried pkg-config and cmake)
+  # 2026/12/11 14:12:34 INFO Program orcc found: NO
+  # 2026/12/11 14:12:34 INFO meson.build:441: WARNING: Orc not found or disabled, will use backup C code
+  # 2026/12/11 14:12:34 INFO Program nasm found: NO
+  # 2026/12/11 14:12:34 INFO Library bz2 found: YES
+  # 2026/12/11 14:12:34 INFO Has header "bzlib.h" : YES
+  # 2026/12/11 14:12:34 INFO Run-time dependency gudev-1.0 found: NO  (tried pkg-config and cmake)
+  # 2026/12/11 14:12:34 INFO Run-time dependency libv4l2 found: NO  (tried pkg-config and cmake)
+  # 2026/12/11 14:12:34 INFO Run-time dependency libsoup-2.4 found: NO  (tried pkg-config and cmake)
+  # 2026/12/11 14:12:34 INFO Run-time dependency libsoup-3.0 found: NO  (tried pkg-config and cmake)
+  # 2026/12/11 14:12:34 INFO Has header "aalib.h" : NO
+  # 2026/12/11 14:12:34 INFO Run-time dependency nettle found: NO  (tried pkg-config and cmake)
+  # 2026/12/11 14:12:34 INFO Library gcrypt found: NO
+  # 2026/12/11 14:12:34 INFO Run-time dependency openssl found: NO  (tried pkg-config, system and cmake)
+  # 2026/12/11 14:12:34 INFO Message: Could not find a supported crypto library for HLS support
+  # 2026/12/11 14:12:34 INFO Run-time dependency opencore-amrnb found: NO  (tried pkg-config and cmake)
+  # 2026/12/11 14:12:34 INFO Run-time dependency opencore-amrwb found: NO  (tried pkg-config and cmake)
+  # 2026/12/11 14:12:34 INFO Library mp3lame found: NO
+  # 2026/12/11 14:12:34 INFO Header "lame/lame.h" has symbol "lame_init" : NO
+  # 2026/12/11 14:12:34 INFO Run-time dependency mp3lame found: NO  (tried pkg-config and cmake)
+  # 2026/12/11 14:12:34 INFO Run-time dependency caca found: NO  (tried pkg-config and cmake)
+  # 2026/12/11 14:12:34 INFO Run-time dependency libdv found: NO  (tried pkg-config and cmake)
+  # 2026/12/11 14:12:34 INFO Run-time dependency libraw1394 found: NO  (tried pkg-config and cmake)
+  # 2026/12/11 14:12:34 INFO Run-time dependency libavc1394 found: NO  (tried pkg-config and cmake)
+  # 2026/12/11 14:12:34 INFO Run-time dependency libiec61883 found: NO  (tried pkg-config and cmake)
+  # 2026/12/11 14:12:34 INFO Run-time dependency shout found: NO  (tried pkg-config and cmake)
+  # 2026/12/11 14:12:34 INFO Run-time dependency speex found: NO  (tried pkg-config and cmake)
+  # 2026/12/11 14:12:34 INFO Run-time dependency taglib found: NO  (tried pkg-config and cmake)
+  # 2026/12/11 14:12:34 INFO Run-time dependency twolame found: NO  (tried pkg-config and cmake)
+  # 2026/12/11 14:12:34 INFO Run-time dependency vpx found: NO  (tried pkg-config and cmake)
+  # 2026/12/11 14:12:34 INFO Run-time dependency wavpack found: NO  (tried pkg-config and cmake)
+  # 2026/12/11 14:12:34 INFO Run-time dependency jack found: NO  (tried pkg-config and cmake)
+  # 2026/12/11 14:12:34 INFO
+  # 2026/12/11 14:12:34 INFO gst-plugins-good 1.28.10
+  # 2026/12/11 14:12:34 INFO
+  # 2026/12/11 14:12:34 INFO     Plugins  : alpha, alphacolor, apetag, audiofx, audioparsers, auparse,
+  # 2026/12/11 14:12:34 INFO                autodetect, avi, cutter, navigationtest, debug, deinterlace,
+  # 2026/12/11 14:12:34 INFO                dtmf, effectv, equalizer, flv, flxdec, goom, goom2k1, icydemux,
+  # 2026/12/11 14:12:34 INFO                id3demux, imagefreeze, interleave, isomp4, alaw, mulaw, level,
+  # 2026/12/11 14:12:34 INFO                matroska, monoscope, multifile, multipart, replaygain, rtp,
+  # 2026/12/11 14:12:34 INFO                rtpmanager, rtsp, shapewipe, smpte, spectrum, udp, videobox,
+  # 2026/12/11 14:12:34 INFO                videocrop, videofilter, videomixer, wavenc, wavparse, xingmux,
+  # 2026/12/11 14:12:34 INFO                y4m, ossaudio, oss4, video4linux2, ximagesrc, adaptivedemux2,
+  # 2026/12/11 14:12:34 INFO                cairo, flac, gdkpixbuf, gtk, jack, jpeg, png, mpg123,
+  # 2026/12/11 14:12:34 INFO                pulseaudio, soup
+  # 2026/12/11 14:12:34 INFO
+  # 2026/12/11 14:12:34 INFO   User defined options
+  # 2026/12/11 14:12:34 INFO     buildtype: plain
+  # 2026/12/11 14:12:34 INFO     prefix   : /usr
+  # 2026/12/11 14:12:34 INFO     wrap_mode: nodownload
+  # 2026/12/11 14:12:34 INFO
+  # 2026/12/11 14:12:34 INFO Found ninja-1.13.2 at /usr/bin/ninja
+  # 2026/12/11 14:12:34 INFO running step "meson/compile"
   - uses: meson/configure
 
   - uses: meson/compile

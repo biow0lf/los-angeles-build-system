@@ -3,11 +3,12 @@
 
 package:
   name: gstreamer
-  version: 1.28.9
-  epoch: 1
-  description: "Media framework"
+  version: 1.28.10
+  epoch: 0
+  description: Multimedia graph framework
+  url: https://gstreamer.freedesktop.org/
   copyright:
-    - license: LGPL-2.1
+    - license: LGPL-2.1-or-later
 
 environment:
   contents:
@@ -25,8 +26,8 @@ environment:
 pipeline:
   - uses: fetch
     with:
-      uri: https://gstreamer.freedesktop.org/src/gstreamer/gstreamer-1.28.9.tar.xz
-      expected-sha256: 6dbf744f583131a34845cc641e803843766a9ba80ce00378a9043fd6d8d5fb38
+      uri: https://gstreamer.freedesktop.org/src/gstreamer/gstreamer-${{package.version}}.tar.xz
+      expected-sha256: 041320e1889a998af84084546dbc4028d977727c4b9e247e67b6716dc0e597f8
 
   # 2026/12/08 18:58:57 INFO Library gmp found: NO
   # 2026/12/08 18:58:57 INFO Library gsl found: NO

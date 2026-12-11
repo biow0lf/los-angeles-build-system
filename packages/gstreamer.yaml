@@ -4,7 +4,7 @@
 package:
   name: gstreamer
   version: 1.28.10
-  epoch: 0
+  epoch: 1
   description: Multimedia graph framework
   url: https://gstreamer.freedesktop.org/
   copyright:
@@ -15,6 +15,7 @@ environment:
     packages:
       - build-base
       - busybox
+      - gettext-dev
       - bash-completion
       - python
       - flex
@@ -22,6 +23,7 @@ environment:
       - glib-dev
       - gobject-introspection-dev
       - glib-gir
+      - gtk-3-dev
 
 pipeline:
   - uses: fetch

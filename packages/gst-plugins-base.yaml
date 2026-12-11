@@ -3,7 +3,7 @@
 
 package:
   name: gst-plugins-base
-  version: 1.28.9
+  version: 1.28.10
   epoch: 0
   description: Multimedia graph framework
   url: https://gstreamer.freedesktop.org/
@@ -41,8 +41,8 @@ environment:
 pipeline:
   - uses: fetch
     with:
-      uri: https://gstreamer.freedesktop.org/src/gst-plugins-base/gst-plugins-base-1.28.9.tar.xz
-      expected-sha256: c1fda668b520e6aef763c0eb962c032c9fe52bce322e8b00c69b4e9e847bddc1
+      uri: https://gstreamer.freedesktop.org/src/gst-plugins-base/gst-plugins-base-${{package.version}}.tar.xz
+      expected-sha256: b8794b37bf24ab961444a32e4584d80718ef46f6172b5894a1cff472703520ab
 
   # 2026/12/10 18:16:49 INFO Run-time dependency orc-0.4 found: NO  (tried pkg-config and cmake)
   # 2026/12/10 18:16:49 INFO Program orcc found: NO

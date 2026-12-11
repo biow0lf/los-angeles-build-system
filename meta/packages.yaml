@@ -80,6 +80,9 @@ packages:
   - fallout2-ce
   - dbus-glib
   - parole
+  - gstreamer
+  - gst-plugins-base
+  - gst-plugins-good
 
   # - glad
   # - sdl2_image
@@ -121,9 +124,6 @@ packages:
   # - greetd
   # - grub
   # - gst-plugins-bad
-  # - gst-plugins-base
-  # - gst-plugins-good
-  # - gstreamer
   # - gtk-layer-shell
   # - hyprcursor
   # - hyprgraphics

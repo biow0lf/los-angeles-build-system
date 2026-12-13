@@ -85,6 +85,7 @@ packages:
   - gst-plugins-good
   - gst-libav
   - mpv
+  - linux-headers
 
   # - glad
   # - sdl2_image
@@ -167,7 +168,6 @@ packages:
   # - libxfce4ui
   # - libxfce4util
   # - linux-firmware
-  # - linux-headers
   # - linux-zen
   # - llvm-22-spirv
   # - llvm-23-spirv

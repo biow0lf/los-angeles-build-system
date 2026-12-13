@@ -1,0 +1,39 @@
+# SPDX-FileCopyrightText: 2026 Igor Zubkov <igor.zubkov@gmail.com>
+# SPDX-License-Identifier: 0BSD
+
+package:
+  name: hyprpolkitagent
+  version: 0.2.0
+  epoch: 0
+  description: A polkit authentication agent written in hyprtoolkit
+  url: https://github.com/hyprwm/hyprpolkitagent
+  copyright:
+    - license: BSD-3
+
+environment:
+  contents:
+    packages:
+      - build-base
+      - busybox
+      - hyprutils-dev
+      - hyprtoolkit-dev
+      - hyprgraphics-dev
+      - hyprlang-dev
+      - pixman-dev
+      - libdrm-dev
+      - sdbus-cpp-dev
+
+pipeline:
+  - uses: git-checkout
+    with:
+      repository: https://github.com/hyprwm/hyprpolkitagent
+      tag: v${{package.version}}
+      expected-commit: 0e4492994e211b9af9365f16a9fda35d32e106bb
+
+  - uses: cmake/configure
+
+  - uses: cmake/build
+
+  - uses: cmake/install
+
+  - uses: strip

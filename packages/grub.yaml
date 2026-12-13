@@ -4,11 +4,14 @@
 package:
   name: grub
   version: 2.14
-  epoch: 2
+  epoch: 3
   description: "The GRUB package contains the GRand Unified Bootloader."
   url: https://www.gnu.org/software/grub/
   copyright:
     - license: GPL-3.0-or-later
+  dependencies:
+    runtime:
+      - ttf-dejavu
 
 environment:
   contents:
@@ -22,6 +25,7 @@ environment:
       - gawk
       - help2man
       - freetype-dev
+      - ttf-dejavu
 
 pipeline:
   - uses: fetch
@@ -39,22 +43,23 @@ pipeline:
   # 2026/12/08 19:33:20 INFO checking for asn1_write_value in -ltasn1... no
   #
   # 2026/12/13 21:58:24 INFO *******************************************************
-  # 2026/12/13 21:58:24 INFO GRUB2 will be compiled with following components:
-  # 2026/12/13 21:58:24 INFO Platform: x86_64-efi
-  # 2026/12/13 21:58:24 INFO With devmapper support: No (need libdevmapper header)
-  # 2026/12/13 21:58:24 INFO With memory debugging: No
-  # 2026/12/13 21:58:24 INFO With disk cache statistics: No
-  # 2026/12/13 21:58:24 INFO With boot time statistics: No
-  # 2026/12/13 21:58:24 INFO efiemu runtime: No (not available on efi)
-  # 2026/12/13 21:58:24 INFO grub-mkfont: Yes
-  # 2026/12/13 21:58:24 INFO grub-mount: No (need fuse or fuse3 libraries)
-  # 2026/12/13 21:58:24 INFO grub-protect: No (need libtasn1 library)
-  # 2026/12/13 21:58:24 INFO starfield theme: No (No DejaVu found)
-  # 2026/12/13 21:58:24 INFO With libzfs support: No (need zfs library)
-  # 2026/12/13 21:58:24 INFO Build-time grub-mkfont: No (no fonts)
-  # 2026/12/13 21:58:24 INFO Without unifont (no build-time grub-mkfont)
-  # 2026/12/13 21:58:24 INFO Without liblzma (no support for XZ-compressed mips images) (need lzma library)
-  # 2026/12/13 21:58:24 INFO With stack smashing protector: No
+  # 2026/12/13 22:49:41 INFO GRUB2 will be compiled with following components:
+  # 2026/12/13 22:49:41 INFO Platform: x86_64-efi
+  # 2026/12/13 22:49:41 INFO With devmapper support: No (need libdevmapper header)
+  # 2026/12/13 22:49:41 INFO With memory debugging: No
+  # 2026/12/13 22:49:41 INFO With disk cache statistics: No
+  # 2026/12/13 22:49:41 INFO With boot time statistics: No
+  # 2026/12/13 22:49:41 INFO efiemu runtime: No (not available on efi)
+  # 2026/12/13 22:49:41 INFO grub-mkfont: Yes
+  # 2026/12/13 22:49:41 INFO grub-mount: No (need fuse or fuse3 libraries)
+  # 2026/12/13 22:49:41 INFO grub-protect: No (need libtasn1 library)
+  # 2026/12/13 22:49:41 INFO starfield theme: Yes
+  # 2026/12/13 22:49:41 INFO With DejaVuSans font from /usr/share/fonts/ttf-dejavu/DejaVuSans.ttf
+  # 2026/12/13 22:49:41 INFO With libzfs support: No (need zfs library)
+  # 2026/12/13 22:49:41 INFO Build-time grub-mkfont: Yes
+  # 2026/12/13 22:49:41 INFO Without unifont
+  # 2026/12/13 22:49:41 INFO Without liblzma (no support for XZ-compressed mips images) (need lzma library)
+  # 2026/12/13 22:49:41 INFO With stack smashing protector: No
   # 2026/12/13 21:58:24 INFO *******************************************************
   - uses: autoconf/configure
     with:
@@ -65,7 +70,8 @@ pipeline:
         --target=x86_64 \
         --with-platform=efi \
         --disable-efiemu \
-        --disable-werror
+        --disable-werror \
+        --with-dejavufont=/usr/share/fonts/ttf-dejavu/DejaVuSans.ttf
 
   - uses: autoconf/make
 

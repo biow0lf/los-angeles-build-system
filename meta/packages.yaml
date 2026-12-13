@@ -86,6 +86,7 @@ packages:
   - gst-libav
   - mpv
   - linux-headers
+  - linux-zen
 
   # - glad
   # - sdl2_image
@@ -128,27 +129,11 @@ packages:
   # - grub
   # - gst-plugins-bad
   # - gtk-layer-shell
-  # - hyprcursor
-  # - hyprgraphics
-  # - hypridle
   # - hyprland
-  # - hyprland-protocols
   # - hyprland-qt-support
-  # - hyprlang
-  # - hyprlauncher
-  # - hyprlock
-  # - hyprpaper
-  # - hyprpicker
   # - hyprpolkitagent
-  # - hyprpwcenter
   # - hyprqt6engine
-  # - hyprshutdown
-  # - hyprsunset
   # - hyprsysteminfo
-  # - hyprtoolkit
-  # - hyprutils
-  # - hyprwayland-scanner
-  # - hyprwire
   # - kanshi
   # - labwc
   # - lib32-zlib
@@ -168,7 +153,6 @@ packages:
   # - libxfce4ui
   # - libxfce4util
   # - linux-firmware
-  # - linux-zen
   # - llvm-22-spirv
   # - llvm-23-spirv
   # - los-angeles-linux-base
@@ -216,7 +200,6 @@ packages:
   # - wlroots
   # - wpa_supplicant
   # - xcb-util-errors
-  # - xdg-desktop-portal-hyprland
   # - xfce-base-meta
   # - xfce4-terminal
   # - xfconf

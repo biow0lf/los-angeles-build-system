@@ -90,6 +90,7 @@ packages:
   - linux-zen
   - grub
   - glad
+  - ttf-jetbrains-mono
 
   # - sdl2_image
   # - supertux
@@ -185,7 +186,6 @@ packages:
   # - stb_image_resize
   # - the_silver_searcher
   # - tomlplusplus
-  # - ttf-jetbrains-mono
   # - unfriendly-devtools
   # - unfriendly-keys
   # - venus-protocol

@@ -1,10 +1,10 @@
 # SPDX-FileCopyrightText: 2026 Igor Zubkov <igor.zubkov@gmail.com>
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: 0BSD
 
 package:
   name: ttf-jetbrains-mono
   version: 2.304
-  epoch: 0
+  epoch: 1
   description: "Typeface for developers, by JetBrains"
   url: https://jetbrains.com/lp/mono
   copyright:

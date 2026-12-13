@@ -3,7 +3,7 @@
 
 package:
   name: mangowm
-  version: 0.19.14
+  version: 0.19.15
   epoch: 0
   description: "A fast, feature-rich Wayland compositor built on dwl"
   url: https://mangowm.github.io/
@@ -30,11 +30,10 @@ environment:
       - xwayland-dev
 
 pipeline:
-  - uses: git-checkout
+  - uses: fetch
     with:
-      repository: https://github.com/mangowm/mango/
-      tag: ${{package.version}}
-      expected-commit: 35f232827bffc742786c8e845299112491d5b58e
+      uri: https://github.com/mangowm/mango/archive/refs/tags/0.19.15.tar.gz
+      expected-sha256: ac09d0c3ac4a23c0dfd0d6501aeb9799c8fd68cb5163285ceea09269830b4d8d
 
   - uses: meson/configure
 

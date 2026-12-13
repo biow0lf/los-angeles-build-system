@@ -75,6 +75,7 @@ packages:
   - xdg-desktop-portal-hyprland
   - hyprsunset
   - hyprshutdown
+  - hyprpolkitagent
   - cutefish-core
   - fallout1-ce
   - fallout2-ce
@@ -87,8 +88,9 @@ packages:
   - mpv
   - linux-headers
   - linux-zen
+  - grub
+  - glad
 
-  # - glad
   # - sdl2_image
   # - supertux
   # - glm
@@ -126,12 +128,10 @@ packages:
   # - fwupd
   # - garcon
   # - greetd
-  # - grub
   # - gst-plugins-bad
   # - gtk-layer-shell
   # - hyprland
   # - hyprland-qt-support
-  # - hyprpolkitagent
   # - hyprqt6engine
   # - hyprsysteminfo
   # - kanshi
@@ -194,7 +194,6 @@ packages:
   # - vlc
   # - vte
   # - which
-  # - wireplumber
   # - wlopm
   # - wlr-randr
   # - wlroots

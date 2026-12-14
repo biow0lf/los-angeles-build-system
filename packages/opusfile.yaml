@@ -4,7 +4,7 @@
 package:
   name: opusfile
   version: 0.12
-  epoch: 0
+  epoch: 1
   description: Library for opening, seeking, and decoding .opus files
   url: https://opus-codec.org
   copyright:
@@ -16,7 +16,7 @@ environment:
       - build-base
       - busybox
       - file
-      - openssl-4.0-dev
+      - openssl-dev
       - libogg-dev
       - opus-dev
 

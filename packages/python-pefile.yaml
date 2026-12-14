@@ -1,0 +1,35 @@
+# SPDX-FileCopyrightText: 2026 Igor Zubkov <igor.zubkov@gmail.com>
+# SPDX-License-Identifier: 0BSD
+
+package:
+  name: python-pefile
+  version: 2024.8.26
+  epoch: 0
+  description: Python module to read and work with PE (Portable Executable) files
+  url: https://github.com/erocarrera/pefile
+  copyright:
+    - license: MIT
+
+environment:
+  contents:
+    packages:
+      - build-base
+      - busybox
+      - python
+      - python-setuptools
+
+pipeline:
+  - uses: fetch
+    with:
+      uri: https://files.pythonhosted.org/packages/03/4f/2750f7f6f025a1507cd3b7218691671eecfd0bbebebe8b39aa0fe1d360b8/pefile-2024.8.26.tar.gz
+      expected-sha256: 3ff6c5d8b43e8c37bb6e6dd5085658d658a7a0bdcd20b6a07b1fcfc1c4e9d632
+
+  - name: "Build wheel"
+    runs: |
+      pip3 wheel -w dist --no-build-isolation --no-deps --no-cache-dir .
+
+  - name: "Install wheel"
+    runs: |
+      pip3 install --no-index --find-links dist --root ${{targets.destdir}} pefile
+
+  - uses: strip

@@ -4,7 +4,7 @@
 package:
   name: libtorrent
   version: 0.16.25
-  epoch: 3
+  epoch: 4
   description: BitTorrent library with a focus on high performance
   url: https://rtorrent.net
   copyright:

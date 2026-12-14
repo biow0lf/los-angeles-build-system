@@ -1,16 +1,13 @@
 package:
   name: stunnel
-  version: "5.82"
-  epoch: 2 # openssl: 3.6->4.0
+  version: 5.82
+  epoch: 3
   description: SSL encryption wrapper between network client and server
   copyright:
     - license: GPL-2.0-or-later
   dependencies:
     runtime:
       - libgcc # This isn't detected by melange for some reason
-
-vars:
-  openssl-version: "4.0"
 
 environment:
   contents:
@@ -21,8 +18,8 @@ environment:
       - busybox
       - glibc-2.44-dev
       - linux-headers
-      - openssl-${{vars.openssl-version}}-dev
-      - python3
+      - openssl-dev
+      - python
   environment:
     CFLAGS: -DOPENSSL_NO_MD4 -DOPENSSL_NO_ENGINE
 
@@ -87,7 +84,7 @@ test:
       packages:
         - curl
         - openssl
-        - python3
+        - python
         - wait-for-it
   pipeline:
     - uses: test/tw/ldd-check

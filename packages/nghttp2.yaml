@@ -1,19 +1,10 @@
 package:
   name: nghttp2
-  version: "1.71.0"
-  epoch: 0 # test/tw/soversion-check
+  version: 1.71.0
+  epoch: 1
   description: "experimental HTTP/2 client, server and library"
   copyright:
     - license: MIT
-  resources:
-    cpu: "2"
-    memory: 5Gi
-  test-resources:
-    cpu: "1"
-    memory: 1Gi
-
-vars:
-  openssl-version: "4.0"
 
 environment:
   contents:
@@ -26,7 +17,7 @@ environment:
       - glibc-2.44-dev
       - libev-dev
       - libtool
-      - openssl-${{vars.openssl-version}}-dev
+      - openssl-dev
       - pkgconf-dev
       - python3
       - wolfi-base

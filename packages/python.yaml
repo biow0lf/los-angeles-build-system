@@ -4,7 +4,7 @@
 package:
   name: python
   version: 3.15.3
-  epoch: 3
+  epoch: 4
   description: The Python programming language
   url: https://www.python.org/
   copyright:
@@ -26,7 +26,7 @@ environment:
       - zstd-dev
       - readline-dev
       - ncurses-dev
-      - openssl-4.0-dev
+      - openssl-dev
 
 pipeline:
   - uses: fetch

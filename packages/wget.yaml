@@ -1,7 +1,7 @@
 package:
   name: wget
   version: 1.25.0
-  epoch: 21 # rebuild
+  epoch: 22
   description: "GNU wget"
   url: https://gitlab.com/gnuwget/wget
   copyright:
@@ -16,9 +16,6 @@ package:
     cpu: "1"
     memory: 2Gi
 
-vars:
-  openssl-version: "4.0"
-
 environment:
   contents:
     packages:
@@ -30,7 +27,7 @@ environment:
       - gettext-dev
       - glibc-2.44-dev
       - gperf
-      - openssl-${{vars.openssl-version}}-dev
+      - openssl-dev
       - pkgconf-dev
       - python3
       - texinfo

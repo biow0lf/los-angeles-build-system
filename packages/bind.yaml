@@ -1,9 +1,7 @@
-# @biow0lf: use openssl-4.0-dev
-
 package:
   name: bind
-  version: "9.20.30"
-  epoch: 0
+  version: 9.20.30
+  epoch: 1
   description: The ISC DNS server
   copyright:
     - license: MPL-2.0
@@ -11,15 +9,6 @@ package:
     runtime:
       - merged-usrsbin
       - wolfi-baselayout
-  resources:
-    cpu: "2"
-    memory: 6Gi
-  test-resources:
-    cpu: "1"
-    memory: 1Gi
-
-vars:
-  openssl-version: "4.0"
 
 environment:
   contents:
@@ -42,7 +31,7 @@ environment:
       - libxml2-dev
       - nghttp2-dev
       - openldap-dev
-      - openssl-${{vars.openssl-version}}-dev
+      - openssl-dev
       - perl
       - pkgconf-dev
       - protobuf-c-dev

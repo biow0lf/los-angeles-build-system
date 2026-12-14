@@ -4,7 +4,7 @@
 package:
   name: libtorrent
   version: 0.16.25
-  epoch: 2
+  epoch: 3
   description: BitTorrent library with a focus on high performance
   url: https://rtorrent.net
   copyright:
@@ -17,7 +17,7 @@ environment:
       - busybox
       - curl-dev
       - zlib-dev
-      - openssl-4.0-dev
+      - openssl-dev
 
 pipeline:
   - uses: fetch

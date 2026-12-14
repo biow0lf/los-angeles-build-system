@@ -1,15 +1,10 @@
 package:
   name: libnvme
-  version: "1.16.2"
-  epoch: 0
+  version: 1.16.2
+  epoch: 1
   description: C Library for NVM Express on Linux
   copyright:
     - license: LGPL-2.1-or-later
-  resources:
-    memory: 2Gi
-
-vars:
-  openssl-version: "4.0"
 
 environment:
   contents:
@@ -22,9 +17,9 @@ environment:
       - keyutils-dev
       - meson
       - ninja
-      - openssl-${{vars.openssl-version}}-dev
-      - python3
-      - python3-dev
+      - openssl-dev
+      - python
+      - python-dev
       - swig
 
 pipeline:
@@ -47,7 +42,7 @@ subpackages:
     dependencies:
       runtime:
         - libnvme
-        - openssl-${{vars.openssl-version}}-dev
+        - openssl-dev
     pipeline:
       - uses: split/dev
     test:
@@ -57,7 +52,7 @@ subpackages:
             - build-base
             - json-c-dev
             - keyutils-dev
-            - openssl-${{vars.openssl-version}}-dev
+            - openssl-dev
       pipeline:
         - uses: test/tw/devpackage
         - uses: test/pkgconf

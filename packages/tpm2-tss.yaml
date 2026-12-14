@@ -1,16 +1,10 @@
 package:
   name: tpm2-tss
-  version: "4.2.1"
-  epoch: 0 # openssl: 3.6->4.0
+  version: 4.2.1
+  epoch: 1
   description: "Implementation of the TCG Trusted Platform Module 2.0 Software Stack (TSS2)"
   copyright:
     - license: BSD-2-Clause
-  resources:
-    cpu: "2"
-    memory: 5Gi
-
-vars:
-  openssl-version: "4.0"
 
 environment:
   contents:
@@ -25,7 +19,7 @@ environment:
       - json-c-dev
       - libltdl
       - libtool
-      - openssl-${{vars.openssl-version}}-dev
+      - openssl-dev
       - pkgconf
       - pkgconf-dev
   environment:
@@ -55,7 +49,7 @@ subpackages:
       - uses: split/dev
     dependencies:
       runtime:
-        - openssl-${{vars.openssl-version}}-dev
+        - openssl-dev
     description: tpm2-tss dev
     test:
       pipeline:

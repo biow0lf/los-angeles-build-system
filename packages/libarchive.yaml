@@ -1,15 +1,10 @@
-# @biow0lf: use openssl-4.0-dev
-
 package:
   name: libarchive
-  version: "3.8.11"
-  epoch: 0
+  version: 3.8.11
+  epoch: 1
   description: "multi-format archive and compression library"
   copyright:
     - license: BSD-2-Clause
-
-vars:
-  openssl-version: "4.0"
 
 environment:
   contents:
@@ -24,7 +19,7 @@ environment:
       - glibc-2.44-dev
       - libtool
       - lz4-dev
-      - openssl-${{vars.openssl-version}}-dev
+      - openssl-dev
       - pkgconf-dev
       - wolfi-base
       - xz-dev
@@ -66,7 +61,7 @@ subpackages:
       runtime:
         - bzip2-dev
         - lz4-dev
-        - openssl-${{vars.openssl-version}}-dev
+        - openssl-dev
         - xz-dev
         - zlib-dev
         - zstd-dev

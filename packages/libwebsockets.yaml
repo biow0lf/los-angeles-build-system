@@ -1,19 +1,10 @@
 package:
   name: libwebsockets
-  version: "5.0.0"
-  epoch: 3 # openssl: 3.6->4.0
+  version: 5.0.0
+  epoch: 4
   description: C library for lightweight websocket clients and servers
   copyright:
     - license: MIT
-  resources:
-    cpu: "1"
-    memory: 2Gi
-  test-resources:
-    cpu: "1"
-    memory: 1Gi
-
-vars:
-  openssl-version: "4.0"
 
 environment:
   contents:
@@ -27,7 +18,7 @@ environment:
       - glibc-2.44-dev
       - libuv-dev
       - linux-headers
-      - openssl-${{vars.openssl-version}}-dev
+      - openssl-dev
       - samurai
       - zlib-dev
 
@@ -104,7 +95,7 @@ test:
       packages:
         - build-base
         - libwebsockets-dev
-        - openssl-${{vars.openssl-version}}-dev
+        - openssl-dev
         - pkgconf
   pipeline:
     - uses: test/tw/ldd-check

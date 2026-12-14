@@ -4,7 +4,7 @@
 package:
   name: pulseaudio
   version: 17.0
-  epoch: 17
+  epoch: 18
   description: A featureful, general-purpose sound server
   url: https://wiki.freedesktop.org/Software/PulseAudio/
   copyright:
@@ -39,7 +39,7 @@ environment:
       - bluez-dev
       - sbc-dev
       - libcap-dev
-      - openssl-4.0-dev
+      - openssl-dev
 
 pipeline:
   - uses: fetch
@@ -51,7 +51,6 @@ pipeline:
   # 2026/12/06 17:52:09 INFO Program orcc found: NO
   # 2026/12/06 17:52:09 INFO Run-time dependency webrtc-audio-processing-1 found: NO  (tried pkg-config and cmake)
   # 2026/12/06 17:52:09 INFO Run-time dependency lirc found: NO  (tried pkg-config and cmake)
-  # 2026/12/06 17:52:09 INFO Run-time dependency openssl found: NO  (tried pkg-config, system and cmake)
   # 2026/12/06 17:52:09 INFO Run-time dependency gstreamer-1.0 found: NO  (tried pkg-config and cmake)
   # 2026/12/06 17:52:09 INFO Run-time dependency gstreamer-app-1.0 found: NO  (tried pkg-config and cmake)
   # 2026/12/06 17:52:09 INFO Run-time dependency gstreamer-rtp-1.0 found: NO  (tried pkg-config and cmake)

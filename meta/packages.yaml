@@ -26,6 +26,7 @@ packages:
   - python-installer
   - meson
   - ninja
+  - python-pefile
   - libtorrent
   - rtorrent
   - cpio

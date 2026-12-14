@@ -1,9 +1,7 @@
-# @biow0lf: use openssl-4.0-dev
-
 package:
   name: openldap-2.7
-  version: "2.7.2"
-  epoch: 0
+  version: 2.7.2
+  epoch: 1
   description: LDAP Server
   copyright:
     - license: OLDAP-2.8
@@ -13,12 +11,6 @@ package:
     runtime:
       - merged-usrsbin
       - wolfi-baselayout
-  resources:
-    cpu: "5"
-    memory: 2Gi
-
-vars:
-  openssl-version: "4.0"
 
 var-transforms:
   - from: ${{package.version}}
@@ -47,7 +39,7 @@ environment:
       - libtool
       - libuuid
       - mosquitto-dev
-      - openssl-${{vars.openssl-version}}-dev
+      - openssl-dev
       - unixodbc-dev
 
 pipeline:

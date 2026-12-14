@@ -91,6 +91,7 @@ packages:
   - grub
   - glad
   - ttf-jetbrains-mono
+  - openssl
 
   # - sdl2_image
   # - supertux

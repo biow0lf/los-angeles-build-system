@@ -70,3 +70,4 @@ gst-plugins-base-lang
 
 openssl-3.6
 openssl-3.6-dev
+openssl-doc

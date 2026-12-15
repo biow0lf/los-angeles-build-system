@@ -4,8 +4,8 @@
 package:
   name: python-pefile
   version: 2024.8.26
-  epoch: 0
-  description: Python module to read and work with PE (Portable Executable) files
+  epoch: 1
+  description: Python PE parsing module
   url: https://github.com/erocarrera/pefile
   copyright:
     - license: MIT

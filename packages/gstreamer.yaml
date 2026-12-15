@@ -4,7 +4,7 @@
 package:
   name: gstreamer
   version: 1.28.10
-  epoch: 2
+  epoch: 3
   description: Multimedia graph framework
   url: https://gstreamer.freedesktop.org/
   copyright:
@@ -26,6 +26,7 @@ environment:
       - gtk-3-dev
       - gmp-dev
       - gsl-dev
+      - rust
 
 pipeline:
   - uses: fetch
@@ -33,7 +34,10 @@ pipeline:
       uri: https://gstreamer.freedesktop.org/src/gstreamer/gstreamer-${{package.version}}.tar.xz
       expected-sha256: 041320e1889a998af84084546dbc4028d977727c4b9e247e67b6716dc0e597f8
 
-  # 2026/12/08 18:58:57 INFO Compiler for language rust for the host machine not found.
+  # 2026/12/15 11:07:18 INFO Library nsl found: NO
+  # 2026/12/15 11:07:18 INFO Program setcap /usr/sbin/setcap /sbin/setcap found: NO
+  # 2026/12/15 11:07:18 INFO Run-time dependency libcap found: NO  (tried pkg-config and cmake)
+  # 2026/12/15 11:07:18 INFO Message: How to install gst-ptp-helper: setuid-root
   - uses: meson/configure
     with:
       opts: |

@@ -1,20 +1,12 @@
-# @biow0lf: use openssl-4.0-dev
-
 package:
   name: cmake
-  version: "4.4.5"
-  epoch: 0 # glibc: 2.43->2.44
+  version: 4.4.5
+  epoch: 1
   description: "CMake is an open-source, cross-platform family of tools designed to build, test and package software"
   dependencies:
     provider-priority: 10
   copyright:
     - license: BSD-3-Clause
-  resources:
-    cpu: "14"
-    memory: 9Gi
-  test-resources:
-    cpu: "1"
-    memory: 1Gi
 
 environment:
   contents:
@@ -31,15 +23,12 @@ environment:
       - libuv-dev
       - ncurses-dev
       - nghttp2-dev
-      - openssl-${{vars.openssl-version}}-dev
+      - openssl-dev
       - rhash-dev
       - samurai
       - wolfi-base
       - xz-dev
       - zlib-dev
-
-vars:
-  openssl-version: "4.0"
 
 pipeline:
   - uses: git-checkout

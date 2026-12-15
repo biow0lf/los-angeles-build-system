@@ -4,11 +4,14 @@
 package:
   name: python-jinja2
   version: 3.1.6
-  epoch: 0
+  epoch: 1
   description: A simple pythonic template language written in Python
   url: https://pypi.org/project/Jinja/
   copyright:
     - license: BSD-3-Clause
+  dependencies:
+    runtime:
+      - python-markupsafe
 
 environment:
   contents:

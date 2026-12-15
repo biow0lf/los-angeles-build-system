@@ -3,12 +3,15 @@
 
 package:
   name: xdg-desktop-portal-umbriel
-  version: 1.0.0
+  version: 1.1.0
   epoch: 0
   description: "XDG Desktop Portal for Umbriel"
   url: https://github.com/noctalia-dev/xdg-desktop-portal-umbriel
   copyright:
     - license: "MIT"
+  # dependencies:
+  #   runtime:
+  #     - xdg-desktop-portal
 
 environment:
   contents:
@@ -34,7 +37,7 @@ pipeline:
     with:
       repository: https://github.com/noctalia-dev/xdg-desktop-portal-umbriel
       tag: v${{package.version}}
-      expected-commit: 605ae52badf5895c9c7d9fc577fb152f2aed5896
+      expected-commit: dc36ea11c476aff7d25521b1f33c0f47949fcacf
 
   - uses: meson/configure
 

@@ -154,7 +154,7 @@ subpackages:
         - libgcrypt-dev
         # - gnutls-dev
         - merged-usrsbin
-        - openssl-${{vars.openssl-version}}-dev
+        - openssl-dev
         - wolfi-baselayout
         - zlib-dev
     test:

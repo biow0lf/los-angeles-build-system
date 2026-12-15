@@ -97,6 +97,7 @@ packages:
   - mcfly
   - orc
   - flac
+  - libtheora
 
   # - sdl2_image
   # - supertux

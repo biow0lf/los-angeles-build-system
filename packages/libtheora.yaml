@@ -1,0 +1,51 @@
+# SPDX-FileCopyrightText: 2026 Igor Zubkov <igor.zubkov@gmail.com>
+# SPDX-License-Identifier: 0BSD
+
+package:
+  name: libtheora
+  version: 1.2.0
+  epoch: 11
+  description: Standard encoder and decoder library for the Theora video compression format
+  url: https://www.theora.org/
+  copyright:
+    - license: BSD-3-Clause
+
+environment:
+  contents:
+    packages:
+      - build-base
+      - busybox
+      - libogg-dev
+      - libvorbis-dev
+
+pipeline:
+  - uses: fetch
+    with:
+      uri: https://downloads.xiph.org/releases/theora/libtheora-1.2.0.tar.gz
+      expected-sha256: 279327339903b544c28a92aeada7d0dcfd0397b59c2f368cc698ac56f515906e
+
+  - uses: autoconf/configure
+    with:
+      opts: |
+        --disable-silent-rules \
+        --disable-static \
+        --enable-shared
+
+  - uses: autoconf/make
+
+  - uses: autoconf/make-install
+
+  - name: "remove docs..."
+    runs: |
+      rm -rf ${{targets.destdir}}/usr/share/doc/libtheora
+
+  - uses: strip
+
+subpackages:
+  - name: libtheora-dev
+    pipeline:
+      - uses: split/dev
+    dependencies:
+      runtime:
+        - libtheora=${{package.full-version}}
+    description: libtheora dev

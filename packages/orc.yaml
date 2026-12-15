@@ -1,0 +1,45 @@
+# SPDX-FileCopyrightText: 2026 Igor Zubkov <igor.zubkov@gmail.com>
+# SPDX-License-Identifier: 0BSD
+
+package:
+  name: orc
+  version: 0.4.44
+  epoch: 1
+  description: Optimized Inner Loop Runtime Compiler
+  url: https://gstreamer.freedesktop.org/
+  copyright:
+    - license: BSD-3-Clause
+
+environment:
+  contents:
+    packages:
+      - build-base
+      - busybox
+
+pipeline:
+  - uses: fetch
+    with:
+      uri: https://gstreamer.freedesktop.org/src/orc/orc-0.4.44.tar.xz
+      expected-sha256: 4aeb97aea2b58224029dc2b23d7d064cfa990cb4fb8c4da440bcbe9c95bc5d2d
+
+  - uses: meson/configure
+    with:
+      opts: |
+        -D orc-test=disabled \
+        -D examples=disabled \
+        -D hotdoc=disabled
+
+  - uses: meson/compile
+
+  - uses: meson/install
+
+  - uses: strip
+
+subpackages:
+  - name: orc-dev
+    pipeline:
+      - uses: split/dev
+    dependencies:
+      runtime:
+        - orc=${{package.full-version}}
+    description: orc dev

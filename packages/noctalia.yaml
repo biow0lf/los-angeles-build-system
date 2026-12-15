@@ -3,8 +3,8 @@
 
 package:
   name: noctalia
-  version: 5.7.0
-  epoch: 1
+  version: 5.8.0
+  epoch: 0
   description: "A sleek, customizable desktop shell crafted for Wayland"
   url: https://noctalia.dev/
   copyright:
@@ -61,7 +61,7 @@ pipeline:
     with:
       repository: https://github.com/noctalia-dev/noctalia
       tag: v${{package.version}}
-      expected-commit: e0a4374110154eda3c0d012f70a4e375f0f33a27
+      expected-commit: 102ad37c506cfa11607b041bb1f32e9c1cac1b36
 
   - uses: meson/configure
 

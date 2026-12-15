@@ -1,16 +1,10 @@
 package:
   name: rhash
-  version: "1.4.6"
-  epoch: 8 # openssl: 3.6->4.0
+  version: 1.4.6
+  epoch: 9
   description: "cross-platform asynchronous I/O library"
   copyright:
     - license: 0BSD
-  resources:
-    cpu: "1"
-    memory: 5Gi
-
-vars:
-  openssl-version: "4.0"
 
 environment:
   contents:
@@ -19,7 +13,7 @@ environment:
       - busybox
       - ca-certificates-bundle
       - glibc-2.44-dev
-      - openssl-${{vars.openssl-version}}-dev
+      - openssl-dev
       - wolfi-base
 
 pipeline:

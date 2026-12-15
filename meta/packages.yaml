@@ -96,6 +96,7 @@ packages:
   - openssl
   - mcfly
   - orc
+  - flac
 
   # - sdl2_image
   # - supertux

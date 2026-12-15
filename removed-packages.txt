@@ -85,3 +85,16 @@ openssl-hardened-4.0
 openssl-hardened-dev
 openssl-provider-legacy
 openssl-provider-legacy-allowed
+ffmpeg-7
+ffmpeg-7-dev
+ffmpeg-7-doc
+ffmpeg-7-libavcodec61
+ffmpeg-7-libavdevice61
+ffmpeg-7-libavfilter10
+ffmpeg-7-libavformat61
+ffmpeg-7-libavutil59
+ffmpeg-7-libpostproc58
+ffmpeg-7-libswresample5
+ffmpeg-7-libswscale8
+ffmpeg-7-qt-faststart
+ffmpeg-7-static

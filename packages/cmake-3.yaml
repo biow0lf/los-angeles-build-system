@@ -1,16 +1,13 @@
 package:
   name: cmake-3
-  version: "3.31.12"
-  epoch: 4
+  version: 3.31.12
+  epoch: 5
   description: "CMake 3.x is an open-source, cross-platform family of tools designed to build, test and package software"
   dependencies:
     provides:
       - cmake=${{package.full-version}}
   copyright:
     - license: BSD-3-Clause
-  resources:
-    cpu: "34"
-    memory: 25Gi
 
 environment:
   contents:
@@ -27,15 +24,12 @@ environment:
       - libuv-dev
       - ncurses-dev
       - nghttp2-dev
-      - openssl-${{vars.openssl-version}}-dev
+      - openssl-dev
       - rhash-dev
       - samurai
       - wolfi-base
       - xz-dev
       - zlib-dev
-
-vars:
-  openssl-version: "4.0"
 
 pipeline:
   - uses: git-checkout

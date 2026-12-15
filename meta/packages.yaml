@@ -94,6 +94,7 @@ packages:
   - glad
   - ttf-jetbrains-mono
   - openssl
+  - mcfly
 
   # - sdl2_image
   # - supertux
@@ -161,7 +162,6 @@ packages:
   # - los-angeles-linux-base
   # - los-angeles-linux-release
   # - lowdown
-  # - mcfly
   # - md4c
   # - mesa
   # - mobile-broadband-provider-info

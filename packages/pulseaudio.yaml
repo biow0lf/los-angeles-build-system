@@ -4,7 +4,7 @@
 package:
   name: pulseaudio
   version: 17.0
-  epoch: 18
+  epoch: 19
   description: A featureful, general-purpose sound server
   url: https://wiki.freedesktop.org/Software/PulseAudio/
   copyright:

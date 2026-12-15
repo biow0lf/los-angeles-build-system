@@ -4,7 +4,7 @@
 package:
   name: orc
   version: 0.4.44
-  epoch: 1
+  epoch: 2
   description: Optimized Inner Loop Runtime Compiler
   url: https://gstreamer.freedesktop.org/
   copyright:
@@ -25,7 +25,6 @@ pipeline:
   - uses: meson/configure
     with:
       opts: |
-        -D orc-test=disabled \
         -D examples=disabled \
         -D hotdoc=disabled
 

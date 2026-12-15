@@ -4,7 +4,7 @@
 package:
   name: sdl2_mixer
   version: 2.8.2
-  epoch: 2
+  epoch: 3
   description: An audio mixer that supports various file formats for Simple Directmedia Layer
   url: https://github.com/libsdl-org/SDL_mixer
   copyright:
@@ -13,7 +13,7 @@ package:
     runtime:
       - libmodplug
       - libvorbis
-      - libflac
+      - flac
       - mpg123
       - opusfile
 

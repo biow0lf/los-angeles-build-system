@@ -4,7 +4,7 @@
 package:
   name: gst-plugins-good
   version: 1.28.10
-  epoch: 2
+  epoch: 3
   description: Multimedia graph framework
   url: https://gstreamer.freedesktop.org/
   copyright:
@@ -25,6 +25,12 @@ environment:
       - mpg123-dev
       - gtk-3-dev
       - flac-dev
+      - orc-dev
+      - nasm
+      - openssl-dev
+      - lame-dev
+      - speex-dev
+      - jack-dev
 
 pipeline:
   - uses: fetch

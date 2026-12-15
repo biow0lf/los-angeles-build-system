@@ -3,7 +3,7 @@
 
 package:
   name: linux-zen
-  version: 7.3.8
+  version: 7.3.9
   epoch: 0 # zen1
   description: Linux ZEN
   url: https://github.com/zen-kernel/zen-kernel
@@ -20,8 +20,7 @@ environment:
       - flex
       - bison
       - rust-1.99
-      - openssl-4.0
-      - openssl-4.0-dev
+      - openssl-dev
       - elfutils-dev
       - diffutils
       - findutils
@@ -44,13 +43,13 @@ pipeline:
   - uses: fetch
     with:
       uri: https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-${{package.version}}.tar.xz
-      expected-sha256: 92e118f37ec9971bb20f91144cc5907fac4af7899f60109681ce2462e0e22eec
+      expected-sha256: 0b4e36affa68dcfe85fee4575e1760060fbf5d47b1794d63f9509c1a5dcc34ae
       extract: false
 
   - uses: fetch
     with:
       uri: https://github.com/zen-kernel/zen-kernel/releases/download/v${{package.version}}-zen1/linux-v${{package.version}}-zen1.patch.zst
-      expected-sha256: b0407184c0f287acaf80c0c9b3c48dda6a6fbc81aaeb149431983076617389bc
+      expected-sha256: 25b1530468a4a65fb3523863ab15aead956f847bf89bf49a3dcc4bcacbce804e
       extract: false
 
   - runs: |

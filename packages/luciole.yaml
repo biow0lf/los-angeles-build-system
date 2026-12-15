@@ -3,7 +3,7 @@
 
 package:
   name: luciole
-  version: 1.1.0
+  version: 1.2.0
   epoch: 0
   description: Luciole, a native Wayland file manager using Noctalia rendering and controls
   url: https://github.com/noctalia-dev/luciole
@@ -38,7 +38,7 @@ pipeline:
     with:
       repository: https://github.com/noctalia-dev/luciole
       tag: v${{package.version}}
-      expected-commit: cee9d89f85be28be2a7439f300edaccf13da9454
+      expected-commit: 0005e9057087d3924fe3b6f061bb8d81057f8e19
 
   - uses: meson/configure
     with:

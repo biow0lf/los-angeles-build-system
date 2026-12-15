@@ -1,7 +1,7 @@
 package:
   name: pipewire
   version: 1.6.12
-  epoch: 0
+  epoch: 1
   description: Low-latency audio/video router and processor
   url: https://pipewire.org
   copyright:
@@ -33,6 +33,8 @@ environment:
       - fftw-dev
       - libcanberra-dev
       - libxfixes-dev
+      - gstreamer-dev
+      - openssl-dev
 
 pipeline:
   - uses: fetch
@@ -43,7 +45,6 @@ pipeline:
   # TODO: review configure and build process
   # TODO: bluez
   # TODO: gstreamer
-  # TODO: openssl
   - uses: meson/configure
     with:
       opts: |

@@ -96,7 +96,7 @@ environment:
       - python
       - python-jinja2
       - python-pefile
-      # - py${{vars.python-version}}-pyelftools
+      - python-pyelftools
       - quota-tools
       - rsync
       - tpm2-tss

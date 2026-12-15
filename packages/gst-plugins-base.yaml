@@ -4,7 +4,7 @@
 package:
   name: gst-plugins-base
   version: 1.28.10
-  epoch: 0
+  epoch: 1
   description: Multimedia graph framework
   url: https://gstreamer.freedesktop.org/
   copyright:
@@ -37,6 +37,8 @@ environment:
       - opus-dev
       - libtheora-dev
       - libsdl2-dev
+      - orc-dev
+      - libgudev-dev
 
 pipeline:
   - uses: fetch

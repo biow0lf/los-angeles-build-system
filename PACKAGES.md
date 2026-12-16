@@ -76,7 +76,7 @@
 * python-markupsafe -- DONE
 * python-jinja2 -- DONE
 * Systemd-262.2
-* D-Bus-1.16.6-- ???
+* dbus -- DONE
 * Man-DB-2.13.3 -- ???
 * Procps-ng-4.0.8
 * Util-linux-2.42.4

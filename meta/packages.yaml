@@ -98,6 +98,8 @@ packages:
   - orc
   - flac
   - libtheora
+  - libplacebo
+  - automake
 
   # - sdl2_image
   # - supertux
@@ -152,7 +154,6 @@ packages:
   # - libliftoff
   # - libmbim
   # - libndp
-  # - libplacebo
   # - libqalculate
   # - libqmi
   # - libqrtr-glib

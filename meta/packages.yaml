@@ -101,6 +101,7 @@ packages:
   - libplacebo
   - automake
   - autoconf
+  - libtool
 
   # - sdl2_image
   # - supertux

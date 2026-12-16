@@ -39,7 +39,7 @@
 * bison -- DONE
 * Grep-3.12
 * Bash-5.3
-* Libtool-2.6.2
+* libtool -- DONE
 * GDBM-1.26
 * Gperf-3.3
 * Expat-2.11.0
@@ -81,3 +81,5 @@
 * Procps-ng-4.0.8
 * Util-linux-2.42.4
 * E2fsprogs-1.47.4
+
+## From BLFS book

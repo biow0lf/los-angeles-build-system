@@ -103,5 +103,8 @@ libflac++
 orc-compiler
 libtheora-static
 libtheora-doc
+
 automake-doc
 autoconf-doc
+libtool-doc
+libltdl

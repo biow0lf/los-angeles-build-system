@@ -4,7 +4,7 @@
 package:
   name: libxfce4util
   version: 4.20.1
-  epoch: 0
+  epoch: 1
   description: "libxfce4util is used to share commonly used non-GTK+ utilities among the Xfce applications"
   url: https://www.xfce.org
   copyright:
@@ -15,6 +15,7 @@ environment:
     packages:
       - build-base
       - busybox
+      - gettext-dev
       - glib-dev
       - gobject-introspection-dev
       - vala

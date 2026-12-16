@@ -102,3 +102,4 @@ libflac
 libflac++
 orc-compiler
 libtheora-static
+libtheora-doc

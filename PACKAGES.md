@@ -47,7 +47,7 @@
 * Less-710
 * Perl-5.44.0
 * Autoconf-2.73
-* Automake-1.20
+* automake -- DONE
 * openssl -- DONE
 * Libffi-3.8.3
 * Sqlite-3550000

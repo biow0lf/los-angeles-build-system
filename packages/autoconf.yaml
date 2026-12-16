@@ -1,0 +1,38 @@
+# SPDX-FileCopyrightText: 2026 Igor Zubkov <igor.zubkov@gmail.com>
+# SPDX-License-Identifier: 0BSD
+
+package:
+  name: autoconf
+  version: 2.73
+  epoch: 2
+  description: A GNU tool for automatically configuring source code
+  url: https://www.gnu.org/software/autoconf/
+  copyright:
+    - license: GPL2, GPL3, custom
+  dependencies:
+    runtime:
+      - m4
+      - perl
+
+environment:
+  contents:
+    packages:
+      - build-base
+      - busybox
+
+pipeline:
+  - uses: fetch
+    with:
+      uri: https://ftp.gnu.org/gnu/autoconf/autoconf-2.73.tar.xz
+      expected-sha256: 9fd672b1c8425fac2fa67fa0477b990987268b90ff36d5f016dae57be0d6b52e
+
+  - uses: autoconf/configure
+    with:
+      opts: |
+        --disable-silent-rules
+
+  - uses: autoconf/make
+
+  - uses: autoconf/make-install
+
+  - uses: strip

@@ -30,7 +30,7 @@
 * Libcap-2.78
 * Libxcrypt-4.5.2
 * Shadow-4.20.4
-* Gawk-5.4.2
+* gawk -- DONE
 * GCC-16.2.0
 * Ncurses-6.6
 * sed -- DONE

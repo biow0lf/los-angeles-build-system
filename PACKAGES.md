@@ -46,7 +46,7 @@
 * Inetutils-2.8
 * Less-710
 * Perl-5.44.0
-* Autoconf-2.73
+* autoconf -- DONE
 * automake -- DONE
 * openssl -- DONE
 * Libffi-3.8.3

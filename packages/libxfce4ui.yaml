@@ -21,7 +21,7 @@
 package:
   name: libxfce4ui
   version: 4.20.1
-  epoch: 0
+  epoch: 1
   description: "library is used to share commonly used Xfce widgets among the Xfce applications"
   url: https://www.xfce.org
   copyright:
@@ -50,6 +50,9 @@ pipeline:
       expected-sha256: 84bfc4daab9e466193540c3665eee42b2cf4d24e3f38fc3e8d1e0a2bebe3b8f1
 
   - uses: autoconf/configure
+    with:
+      opts: |
+        --sbindir=/usr/bin
 
   - uses: autoconf/make
 

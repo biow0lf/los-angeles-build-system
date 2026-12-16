@@ -1,0 +1,83 @@
+# Tracking packages by LFS/BLFS books
+
+## From LFS book
+
+* man-pages -- DONE
+* iana-etc -- DONE
+* glibc (with patches)
+* zlib 1.4
+* Bzip2-1.0.8
+* Xz-5.8.5
+* Lz4-1.11.1
+* Zstd-1.6.0
+* file -- DONE
+* Readline-8.3
+* Pcre2-10.49
+* m4 -- DONE
+* Bc-7.0.3
+* flex -- DONE
+* Tcl-9.0.4
+* Expect-5.45.4
+* DejaGNU-1.6.3
+* ninja -- DONE
+* Pkgconf-3.0.11
+* Binutils-2.47
+* GMP-6.3.0
+* MPFR-4.2.2
+* MPC-1.4.1
+* Attr-2.6.0
+* Acl-2.4.0
+* Libcap-2.78
+* Libxcrypt-4.5.2
+* Shadow-4.20.4
+* Gawk-5.4.2
+* GCC-16.2.0
+* Ncurses-6.6
+* sed -- DONE
+* Psmisc-23.7
+* Gettext-1.0
+* bison -- DONE
+* Grep-3.12
+* Bash-5.3
+* Libtool-2.6.2
+* GDBM-1.26
+* Gperf-3.3
+* Expat-2.11.0
+* Inetutils-2.8
+* Less-710
+* Perl-5.44.0
+* Autoconf-2.73
+* Automake-1.20
+* openssl -- DONE
+* Libffi-3.8.3
+* Sqlite-3550000
+* mpdecimal-4.0.1
+* python -- DONE
+* python-flit-core -- DONE
+* python-packaging -- DONE
+* python-wheel -- DONE
+* python-setuptools -- DONE
+* meson -- DONE
+* Kmod-34.4
+* Coreutils-9.12
+* Diffutils-3.12
+* Findutils-4.11.0
+* Groff-1.25.0
+* GRUB-2.16
+* gzip -- DONE
+* IPRoute2-7.3.0
+* Kbd-2.10.0
+* Libpipeline-1.5.8
+* make -- DONE
+* Patch-2.8.1
+* tar -- DONE
+* Texinfo-7.3
+* Vim-9.2.1434
+* python-markupsafe -- DONE
+* python-jinja2 -- DONE
+* Systemd-262.2
+* D-Bus-1.16.6-- ???
+* Man-DB-2.13.3 -- ???
+* Procps-ng-4.0.8
+* Util-linux-2.42.4
+* E2fsprogs-1.47.4

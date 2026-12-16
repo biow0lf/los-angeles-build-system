@@ -1,16 +1,10 @@
 package:
   name: graphviz
-  version: "16.1.0"
-  epoch: 0 # glibc: 2.43->2.44
+  version: 16.1.0
+  epoch: 1
   description: Graph Visualization Tools
   copyright:
     - license: EPL-1.0
-  resources:
-    cpu: "1"
-    memory: 1Gi
-  test-resources:
-    cpu: "1"
-    memory: 1Gi
 
 vars:
   python-version: '3.14'
@@ -33,7 +27,6 @@ environment:
       - glibc-2.44-dev
       - gmp-dev
       - libjpeg-turbo-dev
-      - libltdl
       - libpng-dev
       - libsm-dev
       - libtool

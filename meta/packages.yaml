@@ -102,6 +102,7 @@ packages:
   - automake
   - autoconf
   - libtool
+  - flac123
 
   # - sdl2_image
   # - supertux

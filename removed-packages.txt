@@ -98,6 +98,6 @@ ffmpeg-7-libswresample5
 ffmpeg-7-libswscale8
 ffmpeg-7-qt-faststart
 ffmpeg-7-static
-
 libflac
 libflac++
+orc-compiler

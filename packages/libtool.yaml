@@ -1,0 +1,37 @@
+# SPDX-FileCopyrightText: 2026 Igor Zubkov <igor.zubkov@gmail.com>
+# SPDX-License-Identifier: 0BSD
+
+package:
+  name: libtool
+  version: 2.6.2
+  epoch: 0
+  description: A generic library support script
+  url: https://www.gnu.org/software/libtool/
+  copyright:
+    - license: LGPL-2.0-or-later WITH Libtool-exception
+
+environment:
+  contents:
+    packages:
+      - build-base
+      - busybox
+
+pipeline:
+  - uses: fetch
+    with:
+      uri: https://ftpmirror.gnu.org/libtool/libtool-2.6.2.tar.gz
+      expected-sha256: 24adb3aa9ae035c70faba344af57d73215eb89281045af6c7ccd307751f8b0bf
+
+  # 2026/12/16 21:22:20 INFO checking for the default library search path... /lib /usr/lib /usr/local/lib /usr/lib
+  - uses: autoconf/configure
+    with:
+      opts: |
+        --disable-silent-rules \
+        --disable-static \
+        --enable-shared
+
+  - uses: autoconf/make
+
+  - uses: autoconf/make-install
+
+  - uses: strip

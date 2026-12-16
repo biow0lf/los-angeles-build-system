@@ -1,16 +1,12 @@
 package:
   name: libevent
-  version: "2.1.13"
-  epoch: 3 # openssl: 3.6->4.0
+  version: 2.1.13
+  epoch: 4
   description: An event notification library
   copyright:
     - license: BSD-3-Clause
-  resources:
-    cpu: "2"
-    memory: 2Gi
 
 vars:
-  openssl-version: "4.0"
   python-version: '3.14'
 
 environment:
@@ -23,7 +19,7 @@ environment:
       - ca-certificates-bundle
       - glibc-2.44-dev
       - libtool
-      - openssl-${{vars.openssl-version}}-dev
+      - openssl-dev
       - python3-dev
 
 pipeline:

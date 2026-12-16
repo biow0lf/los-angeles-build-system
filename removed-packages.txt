@@ -101,3 +101,4 @@ ffmpeg-7-static
 libflac
 libflac++
 orc-compiler
+libtheora-static

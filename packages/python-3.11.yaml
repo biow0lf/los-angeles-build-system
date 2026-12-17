@@ -1,8 +1,7 @@
-#nolint:depends-on-unversioned-py-provides
 package:
   name: python-3.11
-  version: "3.11.18"
-  epoch: 1 # run upstream regrtest subset via shared pipeline
+  version: 3.11.18
+  epoch: 2
   description: "the Python programming language"
   copyright:
     - license: PSF-2.0
@@ -15,9 +14,6 @@ package:
   resources:
     cpu: "5"
     memory: 9Gi
-
-vars:
-  openssl-version: "4.0"
 
 environment:
   contents:
@@ -33,7 +29,7 @@ environment:
       - linux-headers
       - mpdecimal-dev
       - ncurses-dev
-      - openssl-${{vars.openssl-version}}-dev
+      - openssl-dev
       - readline-dev
       - sqlite-dev
       - xz-dev

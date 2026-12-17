@@ -1,13 +1,7 @@
-# @biow0lf: use openssl-4.0-dev
-
-#nolint:depends-on-unversioned-py-provides
-vars:
-  openssl-version: "4.0"
-
 package:
   name: python-3.13
   version: "3.13.18_git20261030"
-  epoch: 0 # run upstream regrtest subset via shared pipeline
+  epoch: 1
   description: "the Python programming language"
   copyright:
     - license: PSF-2.0
@@ -37,7 +31,7 @@ environment:
       - linux-headers
       - mpdecimal-dev
       - ncurses-dev
-      - openssl-${{vars.openssl-version}}-dev
+      - openssl-dev
       - readline-dev
       - sqlite-dev
       - tcl-dev

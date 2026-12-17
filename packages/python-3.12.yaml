@@ -1,8 +1,7 @@
-#nolint:depends-on-unversioned-py-provides
 package:
   name: python-3.12
-  version: "3.12.15"
-  epoch: 3
+  version: 3.12.15
+  epoch: 4
   description: "the Python programming language"
   copyright:
     - license: PSF-2.0
@@ -15,9 +14,6 @@ package:
       - python-3=${{package.full-version}}
     runtime:
       - ${{package.name}}-base=${{package.full-version}}
-
-vars:
-  openssl-version: "4.0"
 
 environment:
   contents:
@@ -35,7 +31,7 @@ environment:
       - linux-headers
       - mpdecimal-dev
       - ncurses-dev
-      - openssl-${{vars.openssl-version}}-dev
+      - openssl-dev
       - readline-dev
       - sqlite-dev
       - tcl-dev

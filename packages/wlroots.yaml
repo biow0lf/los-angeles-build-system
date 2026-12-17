@@ -48,7 +48,6 @@ pipeline:
       tag: ${{package.version}}
       expected-commit: 4748d7d6088bf598e8f0858f128b9d2c99f3f6e0
 
-  # TODO: Run-time dependency xcb-errors found: NO  (tried pkg-config and cmake)
   - uses: meson/configure
 
   - uses: meson/compile

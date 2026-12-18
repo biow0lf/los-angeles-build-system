@@ -1,0 +1,6 @@
+# games packages
+packages:
+  - supertux
+  - rocksndiamonds
+  - fallout1-ce
+  - fallout2-ce

@@ -108,6 +108,7 @@ packages:
   - xorgproto
   - libxau
   - libxdmcp
+  - xcb-proto
 
   # - sdl2_image
   # - supertux

@@ -4,3 +4,4 @@ packages:
   - xorgproto
   - libxau
   - libxdmcp
+  - xcb-proto

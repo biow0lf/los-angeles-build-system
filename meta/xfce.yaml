@@ -1,0 +1,10 @@
+# xfce packages
+packages:
+  - libxfce4util
+  - xfconf
+  - libxfce4ui
+  - exo
+  - garcon
+  # apps
+  - xfce4-terminal
+  - parole

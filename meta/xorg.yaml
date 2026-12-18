@@ -1,0 +1,4 @@
+# list of xorg packages
+packages:
+  - util-macros
+  - xorgproto

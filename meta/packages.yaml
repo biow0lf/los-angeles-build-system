@@ -106,6 +106,8 @@ packages:
   - wlroots
   # xorg start
   - util-macros
+  - xorgproto
+  # xorg end
 
   # - sdl2_image
   # - supertux

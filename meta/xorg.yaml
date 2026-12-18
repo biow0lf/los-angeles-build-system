@@ -6,3 +6,4 @@ packages:
   - libxdmcp
   - xcb-proto
   - libxcb
+  - xtrans

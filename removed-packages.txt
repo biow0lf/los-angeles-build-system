@@ -114,3 +114,4 @@ libxdmcp-doc
 py3.13-xcbgen
 libxcb-static
 libxcb-doc
+xtrans-dev

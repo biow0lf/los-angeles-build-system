@@ -110,6 +110,7 @@ packages:
   - libxdmcp
   - xcb-proto
   - libxcb
+  - xtrans
 
   # - sdl2_image
   # - supertux

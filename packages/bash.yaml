@@ -1,7 +1,7 @@
 package:
   name: bash
   version: 5.3.20
-  epoch: 0 # update to bash-5.3 patch 20
+  epoch: 1 # update to bash-5.3 patch 20
   description: "GNU bourne again shell"
   copyright:
     - license: GPL-3.0-or-later
@@ -41,8 +41,6 @@ pipeline:
         --prefix=/usr \
         --bindir=/usr/bin \
         --sysconfdir=/etc \
-        --without-libidn \
-        --with-ssl=openssl \
         --disable-nls \
         --enable-readline \
         --without-bash-malloc \

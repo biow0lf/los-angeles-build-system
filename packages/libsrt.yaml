@@ -1,13 +1,10 @@
 package:
   name: libsrt
-  version: "1.5.7"
-  epoch: 5
+  version: 1.5.7
+  epoch: 6
   description: "Secure Reliable Transport (SRT)"
   copyright:
     - license: MPL-2.0
-
-vars:
-  openssl-version: "4.0"
 
 environment:
   contents:
@@ -17,8 +14,7 @@ environment:
       - ca-certificates-bundle
       - cmake-3
       - glibc-2.44-dev
-      - openssl
-      - openssl-${{vars.openssl-version}}-dev
+      - openssl-dev
       - wolfi-base
 
 pipeline:

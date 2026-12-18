@@ -104,6 +104,8 @@ packages:
   - libtool
   - flac123
   - wlroots
+  # xorg start
+  - util-macros
 
   # - sdl2_image
   # - supertux

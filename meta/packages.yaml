@@ -109,6 +109,7 @@ packages:
   - libxau
   - libxdmcp
   - xcb-proto
+  - libxcb
 
   # - sdl2_image
   # - supertux

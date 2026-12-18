@@ -112,3 +112,5 @@ util-macros-dev
 libxau-doc
 libxdmcp-doc
 py3.13-xcbgen
+libxcb-static
+libxcb-doc

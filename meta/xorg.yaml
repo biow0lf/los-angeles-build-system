@@ -5,3 +5,4 @@ packages:
   - libxau
   - libxdmcp
   - xcb-proto
+  - libxcb

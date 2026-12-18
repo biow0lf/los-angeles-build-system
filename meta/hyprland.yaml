@@ -1,0 +1,25 @@
+# hyprland packages
+packages:
+  - hyprland-protocols
+  - hyprwayland-scanner
+  - hyprutils
+  - hyprgraphics
+  - hyprlang
+  - hyprcursor
+  - aquamarine
+  - hyprtoolkit
+  - xdg-desktop-portal-hyprland
+  - hyprwire
+  - hyprpaper
+  - hyprpicker
+  - hyprlauncher
+  - hypridle
+  - hyprlock
+  - hyprsunset
+  - hyprpwcenter
+  - hyprshutdown
+  # - hyprland
+  # - hyprsysteminfo
+  # - hyprpolkitagent
+  # - hyprland-qt-support
+  # - hyprqt6engine

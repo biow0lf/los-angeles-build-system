@@ -15,7 +15,7 @@ package:
   # in the same PR. A test is included here that will fail otherwise.
   # Separate epoch-only bumps are fine.
   version: 2.1.28
-  epoch: 60 # fix build
+  epoch: 61
   description: "Cyrus Simple Authentication Service Layer (SASL) compiled for heimdal"
   copyright:
     - license: BSD-3-Clause
@@ -27,9 +27,6 @@ package:
   resources:
     cpu: "1"
     memory: 2Gi
-
-vars:
-  openssl-version: "4.0"
 
 var-transforms:
   - from: ${{package.name}}
@@ -46,7 +43,7 @@ environment:
       - glibc-2.44-dev
       - heimdal-dev
       - libtool
-      - openssl-${{vars.openssl-version}}-dev
+      - openssl-dev
       - sqlite-dev
   environment:
     CFLAGS: "-Wno-error=implicit-function-declaration -std=gnu17"

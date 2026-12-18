@@ -1,7 +1,7 @@
 package:
   name: cargo-c
   version: 0.10.26
-  epoch: 3
+  epoch: 3 # rebuild
   description: build and install C-compatible libraries
   copyright:
     - license: MIT

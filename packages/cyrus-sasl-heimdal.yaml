@@ -37,6 +37,8 @@ var-transforms:
 environment:
   contents:
     packages:
+      - build-base
+      - busybox
       - autoconf
       - automake
       - gdbm-dev

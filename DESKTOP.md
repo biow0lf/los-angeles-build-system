@@ -141,7 +141,7 @@
 
 * wayland
 * wayland-protocols
-* wlroots 0.20.2
+* wlroots 0.20.3
 * mangowm
 * labwc
 

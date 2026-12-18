@@ -3,8 +3,8 @@
 
 package:
   name: dux-search
-  version: 2.1.1
-  epoch: 1
+  version: 2.2.0
+  epoch: 0
   description: Blazingly fast and efficient file system search tool
   url: https://duxlabs.dev/docs/dsearch/
   copyright:
@@ -20,8 +20,8 @@ environment:
 pipeline:
   - uses: fetch
     with:
-      uri: https://github.com/duxlabs-dev/dux-search/archive/refs/tags/v2.1.1.tar.gz
-      expected-sha256: dc325cec0303a87bee0f611308f71840ae9507e7db87cb7cec8b46ae4f0e5cda
+      uri: https://github.com/duxlabs-dev/dux-search/archive/refs/tags/v2.2.0.tar.gz
+      expected-sha256: 334040251e0f8282df57f1fd1729c9cb319feba0ba0367a504d6cc199ddadb5f
 
   - uses: patch
     with:

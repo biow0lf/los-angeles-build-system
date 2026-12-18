@@ -109,3 +109,4 @@ libtool-doc
 libltdl
 
 util-macros-dev
+libxau-doc

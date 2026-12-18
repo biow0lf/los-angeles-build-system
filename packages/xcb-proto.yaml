@@ -1,0 +1,35 @@
+# SPDX-FileCopyrightText: 2026 Igor Zubkov <igor.zubkov@gmail.com>
+# SPDX-License-Identifier: 0BSD
+
+package:
+  name: xcb-proto
+  version: 1.17.0
+  epoch: 12
+  description: XML-XCB protocol descriptions
+  url: https://xcb.freedesktop.org/
+  copyright:
+    - license: X11-distribute-modifications-variant
+
+environment:
+  contents:
+    packages:
+      - build-base
+      - busybox
+      - python
+
+pipeline:
+  - uses: fetch
+    with:
+      uri: https://xorg.freedesktop.org/archive/individual/proto/xcb-proto-1.17.0.tar.xz
+      expected-sha256: 2c1bacd2110f4799f74de6ebb714b94cf6f80fb112316b1219480fd22562148c
+
+  - uses: autoconf/configure
+    with:
+      opts: |
+        --disable-silent-rules
+
+  - uses: autoconf/make
+
+  - uses: autoconf/make-install
+
+  - uses: strip

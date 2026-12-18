@@ -110,3 +110,4 @@ libltdl
 
 util-macros-dev
 libxau-doc
+libxdmcp-doc

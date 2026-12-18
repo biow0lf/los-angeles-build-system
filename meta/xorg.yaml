@@ -3,3 +3,4 @@ packages:
   - util-macros
   - xorgproto
   - libxau
+  - libxdmcp

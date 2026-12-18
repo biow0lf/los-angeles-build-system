@@ -107,6 +107,7 @@ packages:
   - util-macros
   - xorgproto
   - libxau
+  - libxdmcp
 
   # - sdl2_image
   # - supertux

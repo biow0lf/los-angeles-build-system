@@ -1,0 +1,6 @@
+# noctalia shell
+packages:
+  - noctalia
+  - umbriel
+  - xdg-desktop-portal-umbriel
+  - luciole

@@ -117,6 +117,7 @@ packages:
   - kmod
   - python-docutils
   - accountsservice
+  - patch
 
   # - sdl2_image
   # - supertux

@@ -119,3 +119,6 @@ libx11-static
 libx11-doc
 libxext-doc
 libxext6
+kmod-doc
+kmod-libs
+kmod-bash-completion

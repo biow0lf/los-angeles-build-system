@@ -114,6 +114,7 @@ packages:
   - libx11
   - libxext
   - kmod
+  - python-docutils
 
   # - sdl2_image
   # - supertux

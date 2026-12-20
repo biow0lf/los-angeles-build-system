@@ -1,0 +1,34 @@
+# SPDX-FileCopyrightText: 2026 Igor Zubkov <igor.zubkov@gmail.com>
+# SPDX-License-Identifier: 0BSD
+
+package:
+  name: python-docutils
+  version: 0.23.2
+  epoch: 0
+  description: Python Documentation Utilities
+  url: https://pypi.org/project/docutils/
+  copyright:
+    - license: BSD-2-Clause AND GPL-3.0-or-later AND Python-2.0
+
+environment:
+  contents:
+    packages:
+      - build-base
+      - busybox
+      - python
+      - python-flit-core
+
+pipeline:
+  - uses: fetch
+    with:
+      uri: https://files.pythonhosted.org/packages/7b/23/ea3a45c92502f5ce03735e02bbd9ce2f140817a0768f728cfa7307f7acc5/docutils-0.23.2.tar.gz
+      expected-sha256: fec9e0c783ddf63dd47727924e28382f5ba2ceae089eb68f150781cd8c4a8bee
+
+  - name: "Build wheel"
+    runs: |
+      pip3 wheel -w dist --no-build-isolation --no-deps --no-cache-dir .
+
+  - name: "Install wheel"
+    runs: |
+      pip3 install --no-index --find-links dist --root ${{targets.destdir}} docutils
+

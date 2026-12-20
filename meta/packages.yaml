@@ -1,3 +1,4 @@
+# all packages
 packages:
   - tar
   - make
@@ -115,6 +116,7 @@ packages:
   - libxext
   - kmod
   - python-docutils
+  - accountsservice
 
   # - sdl2_image
   # - supertux

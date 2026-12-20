@@ -1,16 +1,12 @@
 package:
   name: gobject-introspection
   version: "1.86.0"
-  epoch: 3 # glibc: 2.43->2.44
+  epoch: 4
   description: Introspection system for GObject-based libraries
   copyright:
     - license: LGPL-2.0-or-later AND GPL-2.0-or-later AND MIT
-  resources:
-    cpu: "2"
-    memory: 7Gi
 
 vars:
-  python-version: 3.13
   bins: "g-ir-annotation-tool g-ir-compiler g-ir-generate g-ir-inspect g-ir-scanner"
 
 environment:
@@ -32,8 +28,9 @@ environment:
       - libtool
       - meson
       - posix-libc-utils
-      - py${{vars.python-version}}-build-base-dev
-      - python-${{vars.python-version}}
+      - python
+      - python-dev
+      - python-setuptools
 
 pipeline:
   - uses: git-checkout
@@ -52,17 +49,6 @@ pipeline:
 
   - uses: meson/install
 
-  - name: update shbang
-    runs: |
-      # replace usr/bin/env python3
-      d=${{targets.destdir}}/usr/bin
-      # change '/usr/bin/env python3' or '/usr/bin/python3' to /usr/bin/python3.XX
-      op='1s,^#!/usr/bin/\(env python3\|python3\)$,#!/usr/bin/python${{vars.python-version}},'
-      for f in "$d"/*; do
-         [ -f "$f" ] || continue
-         sed -i -e "$op" "$f";
-      done
-
   - uses: strip
 
 subpackages:
@@ -80,7 +66,7 @@ subpackages:
         # g-ir-annotation-tool as of version 1.82.0 still imports distutils and
         # will fail with any python 3.12+ unless we add setuptools.
         # https://gitlab.gnome.org/GNOME/gobject-introspection/-/issues/395
-        - py${{vars.python-version}}-setuptools
+        - python-setuptools
     pipeline:
       - runs: |
           mkdir -p ${{targets.contextdir}}/usr/share \

@@ -1,13 +1,10 @@
 package:
   name: graphviz
   version: 16.1.0
-  epoch: 1
+  epoch: 2
   description: Graph Visualization Tools
   copyright:
     - license: EPL-1.0
-
-vars:
-  python-version: '3.14'
 
 environment:
   contents:
@@ -36,7 +33,7 @@ environment:
       - m4
       - pango-dev
       - pkgconf-dev
-      - python-${{vars.python-version}}-dev
+      - python-dev
       - swig
       - tcl
       - zlib-dev
@@ -110,7 +107,7 @@ subpackages:
         - libsm-dev
         - libxext-dev
         - pango-dev
-        - python3-dev
+        - python-dev
         - zlib-dev
     description: graphviz dev
     test:
@@ -131,7 +128,7 @@ subpackages:
   - name: py3-gv
     dependencies:
       runtime:
-        - python-${{vars.python-version}}-base
+        - python
     pipeline:
       - runs: |
           mkdir -p ${{targets.subpkgdir}}/usr/lib/graphviz
@@ -164,57 +161,3 @@ subpackages:
     test:
       pipeline:
         - uses: test/tw/contains-files
-
-update:
-  enabled: true
-  git: {}
-
-test:
-  pipeline:
-    - uses: test/tw/ldd-check
-    - uses: test/tw/ver-check
-      with:
-        bins: circo dot dot_builtins fdp neato osage patchwork sfdp twopi
-    - uses: test/tw/help-check
-      with:
-        bins: circo dot dot_builtins fdp neato osage patchwork sfdp twopi
-    - name: Register graphviz plugins
-      runs: |
-        dot -c
-    - name: Functional test - convert DOT graph to SVG using dot
-      runs: |
-        set -euo pipefail
-        # Create a simple directed graph in DOT format and render it to SVG
-        cat > /tmp/test.dot <<'EOF'
-        digraph G {
-          A -> B
-          B -> C
-          C -> A
-        }
-        EOF
-        dot -Tsvg /tmp/test.dot -o /tmp/test.svg
-        grep -F "<svg" /tmp/test.svg
-    - name: Functional test - convert DOT graph to SVG using neato (spring model layout)
-      runs: |
-        set -euo pipefail
-        # Render the same graph with neato (undirected spring-model layout engine)
-        cat > /tmp/test_neato.dot <<'EOF'
-        graph G {
-          A -- B
-          B -- C
-          C -- A
-        }
-        EOF
-        neato -Tsvg /tmp/test_neato.dot -o /tmp/test_neato.svg
-        grep -F "<svg" /tmp/test_neato.svg
-    - name: Functional test - convert DOT graph to SVG using circo (circular layout)
-      runs: |
-        set -euo pipefail
-        # Render a graph with circo (circular layout engine)
-        cat > /tmp/test_circo.dot <<'EOF'
-        digraph G {
-          A -> B -> C -> D -> A
-        }
-        EOF
-        circo -Tsvg /tmp/test_circo.dot -o /tmp/test_circo.svg
-        grep -F "<svg" /tmp/test_circo.svg

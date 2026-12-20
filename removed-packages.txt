@@ -117,3 +117,5 @@ libxcb-doc
 xtrans-dev
 libx11-static
 libx11-doc
+libxext-doc
+libxext6

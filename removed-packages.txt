@@ -122,3 +122,4 @@ libxext6
 kmod-doc
 kmod-libs
 kmod-bash-completion
+patch-doc

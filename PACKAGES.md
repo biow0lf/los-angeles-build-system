@@ -69,7 +69,7 @@
 * Kbd-2.10.0
 * Libpipeline-1.5.8
 * make -- DONE
-* Patch-2.8.1
+* patch -- DONE
 * tar -- DONE
 * Texinfo-7.3
 * Vim-9.2.1434

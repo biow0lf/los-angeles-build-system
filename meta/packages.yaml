@@ -112,6 +112,7 @@ packages:
   - libxcb
   - xtrans
   - libx11
+  - libxext
 
   # - sdl2_image
   # - supertux

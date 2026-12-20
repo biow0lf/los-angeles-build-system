@@ -8,3 +8,4 @@ packages:
   - libxcb
   - xtrans
   - libx11
+  - libxext

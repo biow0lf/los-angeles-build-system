@@ -138,8 +138,7 @@ pipeline:
         -Dsysupdate=disabled \
         -Dtpm2=enabled \
         -Dbpf-framework=disabled \
-        -Dukify=enabled \
-        -Dman=enabled
+        -Dukify=enabled
 
   - uses: meson/compile
 

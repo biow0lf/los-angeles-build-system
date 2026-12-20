@@ -7,3 +7,4 @@ packages:
   - xcb-proto
   - libxcb
   - xtrans
+  - libx11

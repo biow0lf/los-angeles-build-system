@@ -111,6 +111,7 @@ packages:
   - xcb-proto
   - libxcb
   - xtrans
+  - libx11
 
   # - sdl2_image
   # - supertux

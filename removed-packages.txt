@@ -115,3 +115,5 @@ py3.13-xcbgen
 libxcb-static
 libxcb-doc
 xtrans-dev
+libx11-static
+libx11-doc

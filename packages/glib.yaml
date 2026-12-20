@@ -2,21 +2,13 @@
 package:
   name: glib
   version: "2.90.1"
-  epoch: 1
+  epoch: 2
   description: Common C routines used by Gtk+ and other libs
   copyright:
     - license: LGPL-2.1-or-later
-  resources:
-    cpu: "2"
-    memory: 4Gi
-  test-resources:
-    cpu: "1"
-    memory: 1Gi
-
-vars:
-  # build uses rst2man from py3-docutils and also invokes 'python3'
-  # installed /usr/bin/gtester-report gets correct shbang (/usr/bin/python3.XX)
-  python-version: 3.13
+  dependencies:
+    runtime:
+      - python
 
 environment:
   contents:
@@ -37,8 +29,8 @@ environment:
       - libxslt-dev
       - meson
       - pcre2-dev
-      - py${{vars.python-version}}-docutils-bin
-      - python-${{vars.python-version}}
+      - python
+      - python-docutils
       - util-linux-dev
       - zlib-dev
 
@@ -69,17 +61,6 @@ pipeline:
   - uses: meson/compile
 
   - uses: meson/install
-
-  - name: update shbang
-    runs: |
-      # replace usr/bin/env python3
-      d=${{targets.destdir}}/usr/bin
-      # change '/usr/bin/env python3' or '/usr/bin/python3' to /usr/bin/python3.XX
-      op='1s,^#!/usr/bin/\(env python3\|python3\)$,#!/usr/bin/python${{vars.python-version}},'
-      for f in "$d"/*; do
-         [ -f "$f" ] || continue
-         sed -i -e "$op" "$f";
-      done
 
   - uses: strip
 

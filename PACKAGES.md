@@ -58,7 +58,7 @@
 * python-wheel -- DONE
 * python-setuptools -- DONE
 * meson -- DONE
-* Kmod-34.4
+* kmod -- DONE
 * Coreutils-9.12
 * Diffutils-3.12
 * Findutils-4.11.0

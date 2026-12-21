@@ -5,7 +5,7 @@
 package:
   name: libxkbcommon
   version: "1.13.2"
-  epoch: 5 # add bash-completion to build reqs
+  epoch: 6
   description: keyboard handling library
   copyright:
     - license: MIT
@@ -52,7 +52,7 @@ pipeline:
         -Denable-wayland=true \
         -Denable-docs=false \
         -Denable-x11=true \
-        -Ddefault_library=both \
+        -Ddefault_library=shared \
         build
       meson compile -C build
       DESTDIR="${{targets.destdir}}" meson install --no-rebuild -C build
@@ -60,18 +60,6 @@ pipeline:
   - uses: strip
 
 subpackages:
-  - name: libxkbcommon-static
-    pipeline:
-      - uses: split/static
-    dependencies:
-      runtime:
-        - libxcb-static
-        - libxml2-static
-    description: libxkbcommon static
-    test:
-      pipeline:
-        - uses: test/tw/staticpackage
-
   - name: libxkbcommon-dev
     pipeline:
       - uses: split/dev

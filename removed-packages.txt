@@ -141,3 +141,4 @@ glib-static
 libsecret-static
 curl-static
 graphite2-static
+libpsl-static

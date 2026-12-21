@@ -1,7 +1,7 @@
 package:
   name: graphite2
-  version: "1.3.15"
-  epoch: 2 # glibc: 2.43->2.44
+  version: 1.3.15
+  epoch: 3
   description: reimplementation of the SIL Graphite text processing engine
   copyright:
     - license: LGPL-2.1-or-later OR MPL-1.1
@@ -19,7 +19,6 @@ environment:
       - ca-certificates-bundle
       - cmake-3
       - freetype-dev
-      - gcc-16-default
       - glibc-2.44-dev
       - python3
       - samurai
@@ -43,36 +42,12 @@ pipeline:
         -DGRAPHITE2_NFILEFACE=ON
       cmake --build build-shared
 
-      # static
-      cmake -B build-static -G Ninja \
-        -DCMAKE_INSTALL_PREFIX=/usr \
-        -DCMAKE_BUILD_TYPE=MinSizeRel \
-        -DGRAPHITE2_COMPARE_RENDERER=OFF \
-        -DGRAPHITE2_NFILEFACE=ON \
-        -DBUILD_SHARED_LIBS=OFF
-      cmake --build build-static
-
   - runs: |
-      DESTDIR=${{targets.destdir}} cmake --install build-static
       DESTDIR=${{targets.destdir}} cmake --install build-shared
-
-  - name: remove libtool .la files
-    runs: find "${{targets.destdir}}" -name '*.la' -delete
 
   - uses: strip
 
 subpackages:
-  - name: graphite2-static
-    pipeline:
-      - uses: split/static
-    dependencies:
-      runtime:
-        - freetype-static
-    description: graphite2 static
-    test:
-      pipeline:
-        - uses: test/tw/staticpackage
-
   - name: graphite2-dev
     pipeline:
       - uses: split/dev

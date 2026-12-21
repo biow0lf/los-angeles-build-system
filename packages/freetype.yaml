@@ -1,16 +1,10 @@
 package:
   name: freetype
-  version: "2.14.3"
-  epoch: 6 # glibc: 2.43->2.44
+  version: 2.14.3
+  epoch: 7
   description: TrueType font rendering library
   copyright:
     - license: FTL OR GPL-2.0-or-later
-  resources:
-    cpu: "1"
-    memory: 4Gi
-  test-resources:
-    cpu: "1"
-    memory: 3Gi
 
 var-transforms:
   - from: ${{package.version}}
@@ -47,7 +41,8 @@ pipeline:
   - uses: autoconf/configure
     with:
       opts: |
-        --enable-static \
+        --enable-shared \
+        --disable-static \
         --with-brotli \
         --with-bzip2 \
         --with-png \
@@ -60,19 +55,6 @@ pipeline:
   - uses: strip
 
 subpackages:
-  - name: freetype-static
-    description: freetype static library
-    dependencies:
-      runtime:
-        - libpng-static
-        - libx11-static
-        - zlib-static
-    pipeline:
-      - uses: split/static
-    test:
-      pipeline:
-        - uses: test/tw/staticpackage
-
   - name: freetype-dev
     pipeline:
       - uses: split/dev

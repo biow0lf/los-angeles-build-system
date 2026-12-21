@@ -34,7 +34,7 @@ environment:
       - openldap-dev
       - openssl-dev
       - perl
-      - python3
+      - python
       - stunnel
       - wolfi-base
       - zlib-dev

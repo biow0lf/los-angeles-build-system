@@ -140,3 +140,4 @@ fontconfig-static
 glib-static
 libsecret-static
 curl-static
+graphite2-static

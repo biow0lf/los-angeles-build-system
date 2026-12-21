@@ -1,17 +1,10 @@
-#nolint:unused-var-transform
 package:
   name: libxml2
-  version: "2.15.4"
-  epoch: 2 # test/tw/soversion-check
+  version: 2.15.4
+  epoch: 3
   description: XML parsing library, version 2
   copyright:
     - license: MIT
-  resources:
-    cpu: "1"
-    memory: 5Gi
-  test-resources:
-    cpu: "1"
-    memory: 1Gi
 
 # creates a new var that contains only the major and minor version to be used in the fetch URL
 # e.g. 2.10.1 will create a new var mangled-package-version=2.10
@@ -39,7 +32,7 @@ environment:
       - libtool
       - libxslt
       - pkgconf-dev
-      - python3-dev
+      - python-dev
       - xz-dev
       - zlib-dev
   environment:
@@ -59,7 +52,7 @@ pipeline:
       opts: |
         PYTHON=/usr/bin/python3 \
         --enable-shared=yes \
-        --enable-static=yes \
+        --enable-static=no \
         --with-lzma \
         --with-zlib \
         --with-python \
@@ -79,43 +72,6 @@ subpackages:
       pipeline:
         - uses: test/tw/ldd-check
         - uses: test/tw/soversion-check
-
-  - name: ${{package.name}}-static
-    pipeline:
-      - uses: split/static
-    dependencies:
-      runtime:
-        - zlib-static
-    test:
-      environment:
-        contents:
-          packages:
-            - binutils # readelf
-            - build-base
-            - ${{package.name}}-dev==${{package.full-version}}
-            - posix-libc-utils # ldd
-      pipeline:
-        - uses: test/tw/staticpackage
-        - name: validate that static library has been built with -fPIC on x86
-          if: ${{build.arch}} == 'x86_64'
-          runs: |
-            if readelf -a -W /usr/lib/libxml2.a | \
-              grep -E 'R_X86_64_PC32\s+0+\sstderr\s'; then
-              echo "ERROR: libxml2.a uses unsupported relocations for dynamic linking against glibc" 1>&2
-              echo "ERROR: This was previously fix by explicitly setting CFLAGS=-fPIC in 2.15.1" 1>&2
-              exit 1
-            fi
-        - name: validate that static linking works
-          runs: |
-            echo '#include <libxml/parser.h>' > test.c
-            echo 'int main() {return 0;}' >> test.c
-            gcc -c test.c $(xml2-config --cflags)
-            gcc test.o /usr/lib/libxml2.a $(xml2-config --libs) -o test
-            # Should not be dynamically linked
-            if ldd test | grep libxml2; then
-              exit 1
-            fi
-            ./test || exit 1
 
   - name: ${{package.name}}-doc
     pipeline:

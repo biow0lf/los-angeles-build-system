@@ -1,13 +1,10 @@
 package:
   name: cairo
-  version: "1.18.6"
-  epoch: 1 # keep machine code in the LTO-built static archives
+  version: 1.18.6
+  epoch: 2
   description: A vector graphics library
   copyright:
     - license: LGPL-2.1
-  resources:
-    cpu: "2"
-    memory: 7Gi
 
 environment:
   contents:
@@ -27,7 +24,7 @@ environment:
       - libxrender-dev
       - meson
       - pixman-dev
-      - python3
+      - python
       - xcb-util
       - xcb-util-dev
       - zlib-dev
@@ -40,14 +37,9 @@ pipeline:
       expected-commit: 018b3424a10ecd37450360f21454ecf0f3007e17
 
   - runs: |
-      # b_lto alone produces slim LTO objects, so the archives in cairo-static
-      # held only GCC bytecode that nothing but the same GCC version could link.
-      # Fat objects keep the machine code in them.
       meson . output \
-        -Db_lto=true \
-        -Dc_args=-ffat-lto-objects \
         -Dgtk_doc=false \
-        -Ddefault_library=both \
+        -Ddefault_library=shared \
         -Dtests=disabled \
         --prefix=/usr
 
@@ -58,28 +50,6 @@ pipeline:
   - uses: strip
 
 subpackages:
-  - name: cairo-static
-    pipeline:
-      - uses: split/static
-      # The fat LTO objects carry GCC bytecode next to the machine code; ship
-      # only the machine code.
-      - uses: strip-lto-bytecode
-    test:
-      pipeline:
-        - uses: test/tw/staticpackage
-        - uses: test/lto-bytecode-check
-    dependencies:
-      runtime:
-        - fontconfig-static
-        - freetype-static
-        - glib-static
-        - libpng-static
-        - libx11-static
-        - libxcb-static
-        - pixman-static
-        - zlib-static
-    description: cairo static
-
   - name: cairo-dev
     pipeline:
       - uses: split/dev

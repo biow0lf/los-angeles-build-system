@@ -107,6 +107,9 @@ automake-doc
 autoconf-doc
 libtool-doc
 libltdl
+jitterentropy-library
+jitterentropy-library-dev
+jitterentropy-library-doc
 
 util-macros-dev
 libxau-doc
@@ -123,6 +126,3 @@ kmod-doc
 kmod-libs
 kmod-bash-completion
 patch-doc
-jitterentropy-library
-jitterentropy-library-dev
-jitterentropy-library-doc

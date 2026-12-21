@@ -129,3 +129,10 @@ patch-doc
 zlib-static
 zlib-doc
 libpng-static
+libxml2-static
+libxslt-static
+tiff-static
+libxkbcommon-static
+cairo-static
+freetype-static
+harfbuzz-static

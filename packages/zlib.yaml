@@ -1,0 +1,88 @@
+# SPDX-FileCopyrightText: 2026 Igor Zubkov <igor.zubkov@gmail.com>
+# SPDX-License-Identifier: 0BSD
+
+package:
+  name: zlib
+  version: 1.4
+  epoch: 0
+  description: Compression library implementing the deflate compression method found in gzip and PKZIP
+  url: https://www.zlib.net/
+  copyright:
+    - license: Zlib
+
+environment:
+  contents:
+    packages:
+      - build-base
+      - busybox
+
+pipeline:
+  - uses: fetch
+    with:
+      uri: https://github.com/madler/zlib/releases/download/v1.4/zlib-1.4.tar.xz
+      expected-sha256: 4f11c512053d7bab8d9e9b89bde3575add3e4c50a383b42ef6cb837035fc5a7c
+
+  - uses: cmake/configure
+    with:
+      opts: |
+        -DZLIB_BUILD_SHARED=ON \
+        -DZLIB_BUILD_STATIC=OFF \
+        -DZLIB_BUILD_TESTING=OFF \
+        -DZLIB_BUILD_MINIZIP=ON \
+        -DMINIZIP_BUILD_SHARED=ON \
+        -DMINIZIP_BUILD_STATIC=OFF \
+        -DMINIZIP_BUILD_TESTING=OFF \
+        -DMINIZIP_INSTALL=ON
+
+  - uses: cmake/build
+
+  - uses: cmake/install
+
+  - uses: strip
+
+subpackages:
+  - name: minizip
+    pipeline:
+      - runs: |
+          mkdir -p ${{targets.contextdir}}/usr/bin
+
+          mv ${{targets.destdir}}/usr/bin/* ${{targets.contextdir}}/usr/bin
+
+          mkdir -p ${{targets.contextdir}}/usr/lib
+
+          mv ${{targets.destdir}}/usr/lib/libminizip.so.1* ${{targets.contextdir}}/usr/lib
+    dependencies:
+      runtime:
+        - zlib=${{package.full-version}}
+    description: minizip from zlib
+
+  - name: minizip-dev
+    pipeline:
+      - runs: |
+          mkdir -p ${{targets.contextdir}}/usr/include/minizip/
+
+          mv ${{targets.destdir}}/usr/include/minizip/* ${{targets.contextdir}}/usr/include/minizip/
+
+          mkdir -p ${{targets.contextdir}}/usr/lib/
+
+          mv ${{targets.destdir}}/usr/lib/libminizip.so ${{targets.contextdir}}/usr/lib/
+
+          mkdir -p ${{targets.contextdir}}/usr/lib/cmake/minizip
+
+          mv ${{targets.destdir}}/usr/lib/cmake/minizip/* ${{targets.contextdir}}/usr/lib/cmake/minizip/
+
+          mkdir -p ${{targets.contextdir}}/usr/lib/pkgconfig/
+
+          mv ${{targets.destdir}}/usr/lib/pkgconfig/minizip.pc ${{targets.contextdir}}/usr/lib/pkgconfig/
+    dependencies:
+      runtime:
+        - minizip=${{package.full-version}}
+    description: minizip dev
+
+  - name: zlib-dev
+    pipeline:
+      - uses: split/dev
+    dependencies:
+      runtime:
+        - zlib=${{package.full-version}}
+    description: zlib dev

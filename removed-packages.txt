@@ -139,3 +139,4 @@ harfbuzz-static
 fontconfig-static
 glib-static
 libsecret-static
+curl-static

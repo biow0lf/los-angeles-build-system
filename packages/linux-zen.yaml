@@ -3,7 +3,7 @@
 
 package:
   name: linux-zen
-  version: 7.3.9
+  version: 7.3.10
   epoch: 0 # zen1
   description: Linux ZEN
   url: https://github.com/zen-kernel/zen-kernel
@@ -43,13 +43,13 @@ pipeline:
   - uses: fetch
     with:
       uri: https://cdn.kernel.org/pub/linux/kernel/v7.x/linux-${{package.version}}.tar.xz
-      expected-sha256: 0b4e36affa68dcfe85fee4575e1760060fbf5d47b1794d63f9509c1a5dcc34ae
+      expected-sha256: 42d0e97a7573f377b98f372b69a71c4e7551c9694937917134f076d4961030a1
       extract: false
 
   - uses: fetch
     with:
       uri: https://github.com/zen-kernel/zen-kernel/releases/download/v${{package.version}}-zen1/linux-v${{package.version}}-zen1.patch.zst
-      expected-sha256: 25b1530468a4a65fb3523863ab15aead956f847bf89bf49a3dcc4bcacbce804e
+      expected-sha256: 78749debfb1cb10de66374a2ae52296402414068c8ab241d503ba162ab37f7e1
       extract: false
 
   - runs: |

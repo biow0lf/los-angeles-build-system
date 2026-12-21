@@ -3,8 +3,8 @@
 
 package:
   name: hyprlauncher
-  version: 0.1.7
-  epoch: 2
+  version: 0.1.8
+  epoch: 0
   description: A multipurpose and versatile launcher / picker for Hyprland
   url: https://github.com/hyprwm/hyprlauncher
   copyright:
@@ -29,7 +29,7 @@ pipeline:
     with:
       repository: https://github.com/hyprwm/hyprlauncher
       tag: v${{package.version}}
-      expected-commit: d08efd580c782fbf52ec299f77cd6c0fef7ee3d5
+      expected-commit: 0c3c6a8f7bf83d312b8c9af5aa8e08435ad33705
 
   - uses: cmake/configure
 

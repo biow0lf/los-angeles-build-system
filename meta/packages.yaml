@@ -118,6 +118,7 @@ packages:
   - python-docutils
   - accountsservice
   - patch
+  - zlib
 
   # - sdl2_image
   # - supertux

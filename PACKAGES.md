@@ -5,7 +5,7 @@
 * man-pages -- DONE
 * iana-etc -- DONE
 * glibc (with patches)
-* zlib 1.4
+* zlib -- DONE
 * Bzip2-1.0.8
 * Xz-5.8.5
 * Lz4-1.11.1

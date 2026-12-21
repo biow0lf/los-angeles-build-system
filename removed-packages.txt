@@ -128,3 +128,4 @@ kmod-bash-completion
 patch-doc
 zlib-static
 zlib-doc
+libpng-static

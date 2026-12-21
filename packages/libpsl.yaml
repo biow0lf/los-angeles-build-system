@@ -1,8 +1,8 @@
 # Generated from https://git.alpinelinux.org/aports/plain/main/libpsl/APKBUILD
 package:
   name: libpsl
-  version: "0.23.3"
-  epoch: 4 # upstream-tests/make-check
+  version: 0.23.3
+  epoch: 5
   description: C library for the Publix Suffix List
   copyright:
     - license: MIT
@@ -37,6 +37,9 @@ pipeline:
       ./autogen.sh
 
   - uses: autoconf/configure
+    with:
+      opts: |
+        --disable-static
 
   - uses: autoconf/make
 
@@ -47,14 +50,6 @@ pipeline:
   - uses: strip
 
 subpackages:
-  - name: libpsl-static
-    pipeline:
-      - uses: split/static
-    test:
-      pipeline:
-        - uses: test/tw/staticpackage
-    description: libpsl static
-
   - name: libpsl-dev
     pipeline:
       - uses: split/dev

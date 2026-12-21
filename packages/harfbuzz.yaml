@@ -2,8 +2,8 @@
 
 package:
   name: harfbuzz
-  version: "15.0.0"
-  epoch: 3 # so:libicuuc.so.78
+  version: 15.0.0
+  epoch: 4
   description: Text shaping library
   copyright:
     - license: MIT
@@ -33,7 +33,7 @@ environment:
       - icu-dev
       - meson
       - posix-libc-utils
-      - python3
+      - python
       - zlib-dev
 
 pipeline:
@@ -55,7 +55,7 @@ pipeline:
   - uses: meson/configure
     with:
       opts: |
-        --default-library=both \
+        --default-library=shared \
         -Dcpp_std=c++17 \
         -Dglib=enabled \
         -Dgobject=enabled \
@@ -73,22 +73,6 @@ pipeline:
   - uses: strip
 
 subpackages:
-  - name: harfbuzz-static
-    pipeline:
-      - uses: split/static
-    test:
-      pipeline:
-        - uses: test/tw/staticpackage
-    dependencies:
-      runtime:
-        - cairo-static
-        - freetype-static
-        - glib-static
-        - graphite2-static
-        - libpng-static
-        - zlib-static
-    description: harfbuzz static
-
   - name: harfbuzz-dev
     pipeline:
       - uses: split/dev

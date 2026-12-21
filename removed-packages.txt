@@ -137,3 +137,5 @@ cairo-static
 freetype-static
 harfbuzz-static
 fontconfig-static
+glib-static
+libsecret-static

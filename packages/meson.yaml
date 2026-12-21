@@ -3,8 +3,8 @@
 
 package:
   name: meson
-  version: 1.12.1
-  epoch: 2
+  version: 1.13.0
+  epoch: 0
   description: High productivity build system
   url: https://mesonbuild.com
   copyright:
@@ -25,7 +25,7 @@ pipeline:
   - uses: fetch
     with:
       uri: https://github.com/mesonbuild/meson/releases/download/${{package.version}}/meson-${{package.version}}.tar.gz
-      expected-sha256: ab0a6ca09f8ef70c564c8241fb5a23957886a0b53fb58412b5e07eaf07dba743
+      expected-sha256: 9c689a80a73bd51d98868f463f3554a64e4def838a609c2bfd223f048b0c2d02
 
   - name: "Build wheel"
     runs: |

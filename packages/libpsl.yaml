@@ -23,7 +23,7 @@ environment:
       - libunistring-dev
       - meson
       - pkgconf-dev
-      - python3
+      - python
 
 pipeline:
   - uses: git-checkout

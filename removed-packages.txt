@@ -136,3 +136,4 @@ libxkbcommon-static
 cairo-static
 freetype-static
 harfbuzz-static
+fontconfig-static

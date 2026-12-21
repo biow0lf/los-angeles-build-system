@@ -123,3 +123,6 @@ kmod-doc
 kmod-libs
 kmod-bash-completion
 patch-doc
+jitterentropy-library
+jitterentropy-library-dev
+jitterentropy-library-doc

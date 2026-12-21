@@ -45,6 +45,9 @@ pipeline:
   - runs: |
       DESTDIR=${{targets.destdir}} cmake --install build-shared
 
+  - name: remove libtool .la files
+    runs: find "${{targets.destdir}}" -name '*.la' -delete
+
   - uses: strip
 
 subpackages:

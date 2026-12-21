@@ -1,16 +1,10 @@
 package:
   name: tiff
   version: "4.7.2"
-  epoch: 5 # upstream-tests/make-check
+  epoch: 6
   description: Provides support for the Tag Image File Format or TIFF
   copyright:
     - license: libtiff
-  resources:
-    cpu: "1"
-    memory: 3Gi
-  test-resources:
-    cpu: "1"
-    memory: 1Gi
 
 environment:
   contents:
@@ -45,7 +39,7 @@ pipeline:
     with:
       opts: |
         --enable-pic \
-        --enable-static
+        --disable-static
 
   - uses: autoconf/make
 
@@ -83,23 +77,6 @@ subpackages:
         - uses: test/tw/devpackage
         - uses: test/pkgconf
         - uses: test/tw/ldd-check
-
-  - name: "tiff-static"
-    description: "Statically linked tiff"
-    dependencies:
-      runtime:
-        - ${{package.name}}-dev=${{package.full-version}}
-        - libjpeg-turbo-static
-        - libwebp-static
-        - zlib-static
-        - zstd-static
-    pipeline:
-      - uses: split/static
-        with:
-          package: "tiff-dev"
-    test:
-      pipeline:
-        - uses: test/tw/staticpackage
 
 update:
   enabled: true

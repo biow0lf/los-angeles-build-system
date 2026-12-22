@@ -4,7 +4,7 @@
 package:
   name: hyprpwcenter
   version: 0.1.2
-  epoch: 1
+  epoch: 2
   description: "A GUI Pipewire control center"
   url: https://github.com/hyprwm/hyprpwcenter
   copyright:

@@ -1,14 +1,17 @@
 # SPDX-FileCopyrightText: 2026 Igor Zubkov <igor.zubkov@gmail.com>
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: 0BSD
 
 package:
   name: xdg-desktop-portal-cutefish
   version: 0.1
-  epoch: 0
+  epoch: 1
   description: "The xdg-desktop-portal backend for Cutefish"
   url: https://github.com/cutefishos/xdg-desktop-portal-cutefish
   copyright:
     - license: BSD-3
+  # dependencies:
+  #   runtime:
+  #     - xdg-desktop-portal
 
 environment:
   contents:
@@ -30,7 +33,7 @@ pipeline:
     with:
       repository: https://github.com/cutefishos/xdg-desktop-portal-cutefish
       depth: -1
-      expected-commit: 19765bcce46880e36a8cfb6b7bdcc6bd09076b59
+      expected-commit: 00b5828a55b5f103cfbe84dc91ee7011c965b1bb
 
   - uses: cmake/configure
 

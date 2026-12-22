@@ -18,8 +18,8 @@ packages:
   - hyprsunset
   - hyprpwcenter
   - hyprshutdown
+  - hyprpolkitagent
   # - hyprland
   # - hyprsysteminfo
-  # - hyprpolkitagent
   # - hyprland-qt-support
   # - hyprqt6engine

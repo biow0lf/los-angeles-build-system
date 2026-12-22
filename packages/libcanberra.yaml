@@ -21,7 +21,7 @@ environment:
       - alsa-lib-dev
       - pulseaudio-dev
       - systemd-dev
-      - gtk-doc
+      # - gtk-doc
 
 pipeline:
   - uses: fetch

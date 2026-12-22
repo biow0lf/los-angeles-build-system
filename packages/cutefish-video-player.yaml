@@ -1,10 +1,10 @@
 # SPDX-FileCopyrightText: 2026 Igor Zubkov <igor.zubkov@gmail.com>
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: 0BSD
 
 package:
   name: cutefish-video-player
   version: 0.1
-  epoch: 0
+  epoch: 1
   description: "The video player of the Cutefish desktop, built on libmpv"
   url: https://github.com/cutefishos/video-player
   copyright:
@@ -25,7 +25,7 @@ pipeline:
     with:
       repository: https://github.com/cutefishos/video-player
       depth: -1
-      expected-commit: b31015e3083f56a001e932ecda0aa68f51ec0478
+      expected-commit: 6d8b46a1bec13b392584b0db9b8c60d63993ed67
 
   - uses: cmake/configure
 

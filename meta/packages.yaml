@@ -140,6 +140,7 @@ packages:
   - cutefish-disk-utility
   - cutefish-preview
   - cutefish-system-monitor
+  - cutefish-computer-use
 
   # - sdl2_image
   # - supertux

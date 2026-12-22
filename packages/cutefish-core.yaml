@@ -4,7 +4,7 @@
 package:
   name: cutefish-core
   version: 0.1
-  epoch: 1
+  epoch: 2
   description: "The Cutefish session, system services and their helpers"
   url: https://github.com/cutefishos/cutefish-core
   copyright:
@@ -34,7 +34,7 @@ pipeline:
     with:
       repository: https://github.com/cutefishos/cutefish-core
       depth: -1
-      expected-commit: b3103fef2d8597c10db2f1cc7bc7b604e3fc9e2c
+      expected-commit: de4a29fb47e94a1e75666bafba211901ce08ca77
 
   - uses: cmake/configure
 

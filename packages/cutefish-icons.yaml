@@ -1,10 +1,10 @@
 # SPDX-FileCopyrightText: 2026 Igor Zubkov <igor.zubkov@gmail.com>
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: 0BSD
 
 package:
   name: cutefish-icons
   version: 0.1
-  epoch: 0
+  epoch: 1
   description: "The Cutefish icon theme"
   url: https://github.com/cutefishos/icons
   copyright:
@@ -21,7 +21,7 @@ pipeline:
     with:
       repository: https://github.com/cutefishos/icons
       depth: -1
-      expected-commit: 79e92537a2c67d7023db9fd9395b36f09de18218
+      expected-commit: e8cd78d458b1405aa50afa1074c360eed7d7faf5
 
   - uses: cmake/configure
 

@@ -1,10 +1,10 @@
 # SPDX-FileCopyrightText: 2026 Igor Zubkov <igor.zubkov@gmail.com>
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: 0BSD
 
 package:
   name: cutefish-compositor
   version: 0.1
-  epoch: 0
+  epoch: 1
   description: "The Cutefish Wayland compositor"
   url: https://github.com/cutefishos/cutefish-compositor
   copyright:
@@ -37,7 +37,7 @@ pipeline:
     with:
       repository: https://github.com/cutefishos/cutefish-compositor
       depth: -1
-      expected-commit: 1c0a07717e147d625dcd5cc7014a6af329006dcd
+      expected-commit: c40fd8aa4848be5626aad47bddfb8fd854c7e495
 
   - uses: cmake/configure
 

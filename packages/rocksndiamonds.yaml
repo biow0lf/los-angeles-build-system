@@ -25,7 +25,7 @@ pipeline:
   - uses: fetch
     with:
       uri: https://releases-artsoft.org/linux/rocksndiamonds/rocksndiamonds-4.4.3.0-linux.tar.gz
-      expected-sha256: 59ebdc8985923919a3f3cd7ceb2e9a073ca5b4755ffda0f908f4bf498bc61f99
+      expected-sha256: 6a554b8cafcb265c45f6bd83f55fdb642261e98acda8ab15559625c65ac30fe7
 
   - name: "make clean..."
     runs: |

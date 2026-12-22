@@ -4,7 +4,7 @@
 package:
   name: hyprpolkitagent
   version: 0.2.0
-  epoch: 0
+  epoch: 1
   description: A polkit authentication agent written in hyprtoolkit
   url: https://github.com/hyprwm/hyprpolkitagent
   copyright:

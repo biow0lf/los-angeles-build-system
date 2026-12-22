@@ -142,3 +142,4 @@ libsecret-static
 curl-static
 graphite2-static
 libpsl-static
+xz-doc

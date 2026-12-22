@@ -7,7 +7,7 @@
 * glibc (with patches)
 * zlib -- DONE
 * Bzip2-1.0.8
-* Xz-5.8.5
+* xz -- DONE
 * Lz4-1.11.1
 * Zstd-1.6.0
 * file -- DONE

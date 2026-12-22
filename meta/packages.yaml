@@ -120,6 +120,7 @@ packages:
   - patch
   - zlib
   - labwc-themes
+  - xz
 
   # - sdl2_image
   # - supertux

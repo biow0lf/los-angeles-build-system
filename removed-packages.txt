@@ -144,3 +144,4 @@ graphite2-static
 libpsl-static
 xz-doc
 bc-doc
+kbd-doc

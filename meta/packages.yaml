@@ -122,6 +122,7 @@ packages:
   - labwc-themes
   - xz
   - bc
+  - kbd
 
   # - sdl2_image
   # - supertux

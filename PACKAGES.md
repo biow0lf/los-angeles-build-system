@@ -66,7 +66,7 @@
 * GRUB-2.16
 * gzip -- DONE
 * IPRoute2-7.3.0
-* Kbd-2.10.0
+* kbd -- DONE
 * Libpipeline-1.5.8
 * make -- DONE
 * patch -- DONE

@@ -31,6 +31,7 @@ environment:
       - libarchive-dev
       - gettext-dev
       - gtest-dev
+      - curl-dev
       - dbus
 
 pipeline:

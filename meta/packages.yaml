@@ -138,6 +138,7 @@ packages:
   - cutefish-text-editor
   - cutefish-clock
   - cutefish-disk-utility
+  - cutefish-preview
 
   # - sdl2_image
   # - supertux

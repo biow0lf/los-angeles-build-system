@@ -16,3 +16,4 @@ packages:
   - cutefish-text-editor
   - cutefish-clock
   - cutefish-disk-utility
+  - cutefish-preview

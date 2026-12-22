@@ -4,7 +4,7 @@
 package:
   name: labwc-themes
   version: 0.2.0
-  epoch: 0
+  epoch: 0 # rebuild
   description: Collection of server-side decoration themes for labwc
   url: https://github.com/labwc/labwc-themes
   copyright:

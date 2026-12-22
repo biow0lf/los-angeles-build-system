@@ -1,0 +1,16 @@
+# cutefish packages
+packages:
+  - cutefish-core
+  - cutefish-calendar
+  - cutefish-dm
+  - cutefish-toolkit
+  - cutefish-framework
+  - cutefish-compositor
+  - cutefish-filemanager
+  - cutefish-icons
+  - cutefish-wallpapers
+  - cutefish-settings
+  - xdg-desktop-portal-cutefish
+  - cutefish-video-player
+  - cutefish-calculator
+  - cutefish-text-editor

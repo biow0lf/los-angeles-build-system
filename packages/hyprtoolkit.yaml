@@ -3,15 +3,13 @@
 
 package:
   name: hyprtoolkit
-  version: 0.6.0
-  epoch: 5
+  version: 0.8.0
+  epoch: 0
   description: "A modern C++ Wayland-native GUI toolkit"
   url: https://github.com/hyprwm/hyprtoolkit
   copyright:
     - license: "BSD-3"
 
-# TODO: 2026/10/21 22:18:09 INFO -- Checking for module 'libinotify'
-#       2026/10/21 22:18:09 INFO --   Package 'libinotify' not found
 environment:
   contents:
     packages:
@@ -38,7 +36,7 @@ pipeline:
     with:
       repository: https://github.com/hyprwm/hyprtoolkit
       tag: v${{package.version}}
-      expected-commit: f8cbaf42e1f7fdc9c7565d7be3e935f6d56c7a39
+      expected-commit: 954ad520a378e50827e342ca25c7b5230cfe40e4
 
   - uses: cmake/configure
 

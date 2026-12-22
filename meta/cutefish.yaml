@@ -14,3 +14,5 @@ packages:
   - cutefish-video-player
   - cutefish-calculator
   - cutefish-text-editor
+  - cutefish-clock
+  - cutefish-disk-utility

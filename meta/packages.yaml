@@ -139,6 +139,7 @@ packages:
   - cutefish-clock
   - cutefish-disk-utility
   - cutefish-preview
+  - cutefish-system-monitor
 
   # - sdl2_image
   # - supertux

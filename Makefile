@@ -97,7 +97,6 @@ build-package: build-builder-image
 		melange build packages/$(PKG).yaml \
 		--arch $(ARCH) \
 		--runner=docker \
-		--log-level=debug \
 		--repository-append=packages-out \
 		--repository-append=$(PUBLISHED_REPO) \
 		--keyring-append=keys/melange.rsa.pub \

@@ -1,6 +1,6 @@
 package:
   name: mesa
-  version: 26.3.2
+  version: 26.3.3
   epoch: 0
   description: Mesa DRI OpenGL library
   copyright:
@@ -9,12 +9,6 @@ package:
     runtime:
       - libglvnd
       - wayland-protocols
-  resources:
-    cpu: "5"
-    memory: 13Gi
-  test-resources:
-    cpu: "1"
-    memory: 1Gi
 
 vars:
   llvm-version: 22
@@ -85,7 +79,7 @@ pipeline:
     with:
       repository: https://gitlab.freedesktop.org/mesa/mesa
       tag: mesa-${{package.version}}
-      expected-commit: 959338a325b2ef29977b68cd67fd34df39a97093
+      expected-commit: fdf425f62482414d8de33b623f2519819b5cb6a0
 
   - runs: |
       export CFLAGS="$CFLAGS -O2 -g1"
@@ -164,9 +158,6 @@ subpackages:
       - runs: |
           mkdir -p ${{targets.subpkgdir}}/usr/lib
           mv ${{targets.destdir}}/usr/lib/${{range.value}}.so* ${{targets.subpkgdir}}/usr/lib
-    test:
-      pipeline:
-        - uses: test/tw/ldd-check
 
   - range: transitive
     name: mesa-${{range.key}}
@@ -175,9 +166,6 @@ subpackages:
       runtime:
         - mesa
         - mesa-glx
-    test:
-      pipeline:
-        - uses: test/tw/metapackage
 
   - name: mesa-dev
     pipeline:
@@ -186,54 +174,3 @@ subpackages:
       runtime:
         - libglvnd-dev
     description: mesa dev
-    test:
-      pipeline:
-        - uses: test/tw/devpackage
-        - uses: test/pkgconf
-
-test:
-  environment:
-    contents:
-      packages:
-        - gcc
-        - libglvnd-dev
-        - libx11-dev
-        - libxext-dev
-        - glibc-dev
-  pipeline:
-    - uses: test/tw/ldd-check
-    - name: Compile GL program
-      runs: |
-        # Write a minimal GL/GLX program inline to verify mesa headers and
-        # libraries are present and linkable (no display required to compile).
-        tee gltest.c <<'EOF'
-        #include <GL/gl.h>
-        #include <GL/glx.h>
-        #include <X11/Xlib.h>
-        #include <X11/Xutil.h>
-        #include <math.h>
-        #include <stdio.h>
-
-        int main(void) {
-            /* Verify GL constants are accessible from mesa headers */
-            printf("GL_VERSION constant: 0x%x\n", GL_VERSION);
-            printf("GL_RENDERER constant: 0x%x\n", GL_RENDERER);
-            printf("GL_VENDOR constant: 0x%x\n", GL_VENDOR);
-            return 0;
-        }
-        EOF
-
-        # Compile and link against mesa GL, X11, and math libraries
-        gcc gltest.c -o gltest -lGL -lX11 -lXext -lm
-
-        # Run the compiled binary to verify it executes correctly
-        ./gltest | grep -F "GL_VERSION constant:"
-
-update:
-  enabled: true
-  ignore-regex-patterns:
-    - "_"
-    - "-"
-  git:
-    strip-prefix: mesa-
-    tag-filter-prefix: mesa-

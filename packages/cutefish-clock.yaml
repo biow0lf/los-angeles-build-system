@@ -1,0 +1,37 @@
+# SPDX-FileCopyrightText: 2026 Igor Zubkov <igor.zubkov@gmail.com>
+# SPDX-License-Identifier: 0BSD
+
+package:
+  name: cutefish-clock
+  version: 0.1
+  epoch: 0
+  description: The clock of the Cutefish desktop
+  url: https://github.com/cutefishos/clock
+  copyright:
+    - license: BSD-3
+
+environment:
+  contents:
+    packages:
+      - build-base
+      - busybox
+      - gettext-dev
+      - cutefish-toolkit-dev
+      - icu-dev
+      - pipewire-dev
+      - gtest-dev
+
+pipeline:
+  - uses: git-checkout
+    with:
+      repository: https://github.com/cutefishos/clock
+      depth: -1
+      expected-commit: 1c19161b022875a6d1029b365e934e8fd3245286
+
+  - uses: cmake/configure
+
+  - uses: cmake/build
+
+  - uses: cmake/install
+
+  - uses: strip

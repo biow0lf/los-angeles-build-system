@@ -135,6 +135,7 @@ packages:
   - xdg-desktop-portal-cutefish
   - cutefish-video-player
   - cutefish-calculator
+  - cutefish-text-editor
 
   # - sdl2_image
   # - supertux

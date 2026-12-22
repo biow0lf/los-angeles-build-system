@@ -14,7 +14,7 @@
 * Readline-8.3
 * Pcre2-10.49
 * m4 -- DONE
-* Bc-7.0.3
+* bc -- DONE
 * flex -- DONE
 * Tcl-9.0.4
 * Expect-5.45.4

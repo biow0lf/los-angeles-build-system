@@ -121,6 +121,7 @@ packages:
   - zlib
   - labwc-themes
   - xz
+  - bc
 
   # - sdl2_image
   # - supertux

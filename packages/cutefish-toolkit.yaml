@@ -16,7 +16,7 @@ environment:
       - build-base
       - busybox
       - bash
-      - python-3.13
+      - python
       - wayland-dev
       - wayland-protocols-dev
       - libglvnd-dev

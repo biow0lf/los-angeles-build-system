@@ -1,0 +1,43 @@
+# SPDX-FileCopyrightText: 2026 Igor Zubkov <igor.zubkov@gmail.com>
+# SPDX-License-Identifier: 0BSD
+
+# FIXME: fix linux pam support
+
+package:
+  name: kbd
+  version: 2.10.0
+  epoch: 4
+  description: Keytable files and keyboard utilities
+  url: https://kbd-project.org
+  copyright:
+    - license: GPL-2.0-or-later
+
+environment:
+  contents:
+    packages:
+      - build-base
+      - busybox
+      - coreutils
+      - gettext-dev
+      - linux-pam-dev
+
+pipeline:
+  - uses: fetch
+    with:
+      uri: https://www.kernel.org/pub/linux/utils/kbd/kbd-2.10.0.tar.xz
+      expected-sha256: 6e5ca4f8d76ee9e3a8db700b667f13e12aac9933828a64e1aaad93d26be9b479
+
+  # 2026/12/22 17:45:59 INFO checking for xkbcommon... no
+  - uses: autoconf/configure
+    with:
+      opts: |
+        --disable-silent-rules \
+        --disable-compress \
+        --enable-optional-progs \
+        --disable-tests
+
+  - uses: autoconf/make
+
+  - uses: autoconf/make-install
+
+  - uses: strip

@@ -79,7 +79,6 @@ packages:
   - hyprsunset
   - hyprshutdown
   - hyprpolkitagent
-  - cutefish-core
   - fallout1-ce
   - fallout2-ce
   - dbus-glib
@@ -123,19 +122,24 @@ packages:
   - xz
   - bc
   - kbd
+  - cutefish-core
+  - cutefish-calendar
+  - cutefish-dm
+  - cutefish-toolkit
+  - cutefish-framework
+  - cutefish-compositor
+  - cutefish-filemanager
+  - cutefish-icons
+  - cutefish-wallpapers
+  - cutefish-settings
+  - xdg-desktop-portal-cutefish
+  - cutefish-video-player
+  - cutefish-calculator
 
   # - sdl2_image
   # - supertux
   # - glm
   # - lzfse
-  # - cutefish-toolkit
-  # - cutefish-framework
-  # - cutefish-core
-  # - cutefish-compositor
-  # - cutefish-filemanager
-  # - cutefish-icons
-  # - cutefish-wallpapers
-  # - cutefish-settings
   # - alsa-firmware
   # - alsa-oss
   # - alsa-ucm-conf

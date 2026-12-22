@@ -1,0 +1,39 @@
+# SPDX-FileCopyrightText: 2026 Igor Zubkov <igor.zubkov@gmail.com>
+# SPDX-License-Identifier: 0BSD
+
+package:
+  name: cutefish-computer-use
+  version: 0.1
+  epoch: 0
+  description: An MCP server that lets agent apps see and use the Cutefish desktop
+  url: https://github.com/cutefishos/cutefish-computer-use
+  copyright:
+    - license: BSD-3
+
+environment:
+  contents:
+    packages:
+      - build-base
+      - busybox
+      - rust-1.99
+
+pipeline:
+  - uses: git-checkout
+    with:
+      repository: https://github.com/cutefishos/cutefish-computer-use
+      depth: -1
+      expected-commit: 785bf14844d4e9e7b816f6a8bd29949a0b3b3e7b
+
+  - name: "cargo build..."
+    runs:
+      rm -f .cargo/config.toml
+
+      cargo build --release
+
+  - name: "install..."
+    runs: |
+      mkdir -p ${{targets.destdir}}/usr/bin/
+
+      install -m 755 target/release/cutefish-computer-use ${{targets.destdir}}/usr/bin/
+
+  - uses: strip

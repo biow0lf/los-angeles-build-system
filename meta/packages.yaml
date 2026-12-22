@@ -119,6 +119,7 @@ packages:
   - accountsservice
   - patch
   - zlib
+  - labwc-themes
 
   # - sdl2_image
   # - supertux

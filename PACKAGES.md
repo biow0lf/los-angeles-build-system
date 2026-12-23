@@ -77,7 +77,7 @@
 * python-jinja2 -- DONE
 * Systemd-262.2
 * dbus -- DONE
-* Man-DB-2.13.3
+* man-db -- DONE
 * Procps-ng-4.0.8
 * Util-linux-2.42.4
 * E2fsprogs-1.47.4

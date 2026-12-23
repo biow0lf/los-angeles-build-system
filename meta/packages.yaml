@@ -142,6 +142,7 @@ packages:
   - cutefish-system-monitor
   - cutefish-computer-use
   - texinfo
+  - man-db
 
   # - sdl2_image
   # - supertux

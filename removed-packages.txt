@@ -145,3 +145,4 @@ libpsl-static
 xz-doc
 bc-doc
 kbd-doc
+texinfo-doc

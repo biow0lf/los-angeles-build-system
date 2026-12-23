@@ -145,6 +145,7 @@ packages:
   - man-db
   - groff
   - gmp
+  - mpfr
 
   # - sdl2_image
   # - supertux

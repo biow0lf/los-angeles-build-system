@@ -3,7 +3,7 @@
 
 package:
   name: mangowm
-  version: 0.19.19
+  version: 0.19.20
   epoch: 0
   description: "A fast, feature-rich Wayland compositor built on dwl"
   url: https://mangowm.github.io/
@@ -32,8 +32,8 @@ environment:
 pipeline:
   - uses: fetch
     with:
-      uri: https://github.com/mangowm/mango/archive/refs/tags/0.19.19.tar.gz
-      expected-sha256: 88eca76a93cc7ebea79c636e3692bab98b65dc92c7d72ca7f6c0677d6c662bba
+      uri: https://github.com/mangowm/mango/archive/refs/tags/0.19.20.tar.gz
+      expected-sha256: b294aea6e1cb95a3c5e6f1cfee1202d0067d380f6ab4ce3374d45fe16721e1d0
 
   - uses: meson/configure
 

@@ -62,7 +62,7 @@
 * Coreutils-9.12
 * Diffutils-3.12
 * Findutils-4.11.0
-* Groff-1.25.0
+* groff -- DONE
 * GRUB-2.16
 * gzip -- DONE
 * IPRoute2-7.3.0

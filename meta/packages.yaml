@@ -143,6 +143,7 @@ packages:
   - cutefish-computer-use
   - texinfo
   - man-db
+  - groff
 
   # - sdl2_image
   # - supertux

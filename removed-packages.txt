@@ -147,3 +147,6 @@ bc-doc
 kbd-doc
 texinfo-doc
 man-db-doc
+groff-doc
+groff-info
+groff-base

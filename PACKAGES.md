@@ -22,7 +22,7 @@
 * ninja -- DONE
 * Pkgconf-3.0.11
 * Binutils-2.47
-* GMP-6.3.0
+* gmp -- DONE
 * MPFR-4.2.2
 * MPC-1.4.1
 * Attr-2.6.0

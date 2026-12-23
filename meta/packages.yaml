@@ -144,6 +144,7 @@ packages:
   - texinfo
   - man-db
   - groff
+  - gmp
 
   # - sdl2_image
   # - supertux

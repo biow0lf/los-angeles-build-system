@@ -24,7 +24,7 @@
 * Binutils-2.47
 * gmp -- DONE
 * mpfr -- DONE
-* MPC-1.4.1
+* mpc -- DONE
 * Attr-2.6.0
 * Acl-2.4.0
 * Libcap-2.78

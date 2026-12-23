@@ -150,3 +150,4 @@ man-db-doc
 groff-doc
 groff-info
 groff-base
+mpc-doc

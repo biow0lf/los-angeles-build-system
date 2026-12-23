@@ -146,6 +146,7 @@ packages:
   - groff
   - gmp
   - mpfr
+  - mpc
 
   # - sdl2_image
   # - supertux

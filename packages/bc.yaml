@@ -4,7 +4,7 @@
 package:
   name: bc
   version: 1.08.2
-  epoch: 10
+  epoch: 11
   description: An arbitrary precision calculator language
   url: https://www.gnu.org/software/bc/
   copyright:
@@ -34,5 +34,9 @@ pipeline:
   - uses: autoconf/make
 
   - uses: autoconf/make-install
+
+  - name: "remove /usr/share/info/dir..."
+    runs: |
+      rm -rf ${{targets.destdir}}/usr/share/info/dir
 
   - uses: strip

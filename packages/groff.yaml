@@ -4,7 +4,7 @@
 package:
   name: groff
   version: 1.25.0
-  epoch: 0
+  epoch: 1
   description: GNU troff text-formatting system
   url: https://www.gnu.org/software/groff/
   copyright:
@@ -45,5 +45,9 @@ pipeline:
   - uses: autoconf/make
 
   - uses: autoconf/make-install
+
+  - name: "remove /usr/share/info/dir..."
+    runs: |
+      rm -rf ${{targets.destdir}}/usr/share/info/dir
 
   - uses: strip

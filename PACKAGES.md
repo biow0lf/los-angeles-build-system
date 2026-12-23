@@ -23,7 +23,7 @@
 * Pkgconf-3.0.11
 * Binutils-2.47
 * gmp -- DONE
-* MPFR-4.2.2
+* mpfr -- DONE
 * MPC-1.4.1
 * Attr-2.6.0
 * Acl-2.4.0

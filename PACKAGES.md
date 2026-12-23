@@ -71,7 +71,7 @@
 * make -- DONE
 * patch -- DONE
 * tar -- DONE
-* Texinfo-7.3
+* texinfo -- DONE
 * Vim-9.2.1434
 * python-markupsafe -- DONE
 * python-jinja2 -- DONE

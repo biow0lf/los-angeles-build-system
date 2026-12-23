@@ -141,6 +141,7 @@ packages:
   - cutefish-preview
   - cutefish-system-monitor
   - cutefish-computer-use
+  - texinfo
 
   # - sdl2_image
   # - supertux

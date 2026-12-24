@@ -148,11 +148,12 @@ packages:
   - mpfr
   - mpc
   - libfs
+  - mpdecimal
+  - lzfse
 
   # - sdl2_image
   # - supertux
   # - glm
-  # - lzfse
   # - alsa-firmware
   # - alsa-oss
   # - alsa-ucm-conf

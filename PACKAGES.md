@@ -51,7 +51,7 @@
 * openssl -- DONE
 * Libffi-3.8.3
 * Sqlite-3550000
-* mpdecimal-4.0.1
+* mpdecimal -- DONE
 * python -- DONE
 * python-flit-core -- DONE
 * python-packaging -- DONE

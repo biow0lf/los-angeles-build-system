@@ -151,3 +151,4 @@ groff-doc
 groff-info
 groff-base
 mpc-doc
+mpdecimal-doc

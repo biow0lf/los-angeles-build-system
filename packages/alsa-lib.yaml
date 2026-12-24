@@ -1,0 +1,46 @@
+# SPDX-FileCopyrightText: 2026 Igor Zubkov <igor.zubkov@gmail.com>
+# SPDX-License-Identifier: 0BSD
+
+package:
+  name: alsa-lib
+  version: 1.2.16.1
+  epoch: 6
+  description: Advanced Linux Sound Architecture (ALSA) library
+  url: https://www.alsa-project.org/wiki/Main_Page
+  copyright:
+    - license: LGPL-2.1-or-later
+
+environment:
+  contents:
+    packages:
+      - build-base
+      - busybox
+
+pipeline:
+  - uses: fetch
+    with:
+      uri: https://www.alsa-project.org/files/pub/lib/alsa-lib-1.2.16.1.tar.bz2
+      expected-sha256: f740db7f488255944ffd4428416ee3390a96742856916433df468c281436480e
+
+  - uses: autoconf/configure
+    with:
+      opts: |
+        --disable-silent-rules \
+        --without-debug \
+        --disable-static \
+        --enable-shared
+
+  - uses: autoconf/make
+
+  - uses: autoconf/make-install
+
+  - uses: strip
+
+subpackages:
+  - name: alsa-lib-dev
+    pipeline:
+      - uses: split/dev
+    dependencies:
+      runtime:
+        - alsa-lib=${{package.full-version}}
+    description: alsa-lib dev

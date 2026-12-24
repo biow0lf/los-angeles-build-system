@@ -44,7 +44,7 @@
 * Gperf-3.3
 * Expat-2.11.0
 * Inetutils-2.8
-* Less-710
+* less -- DONE
 * Perl-5.44.0
 * autoconf -- DONE
 * automake -- DONE

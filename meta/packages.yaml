@@ -165,6 +165,7 @@ packages:
   - acl
   - alsa-lib
   - labwc
+  - hyprscreenshot
 
   # - sdl2_image
   # - supertux

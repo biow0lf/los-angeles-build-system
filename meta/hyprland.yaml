@@ -19,6 +19,11 @@ packages:
   - hyprpwcenter
   - hyprshutdown
   - hyprpolkitagent
+  - hyprscreenshot
+  # - hypriv
+  # - hyprtoolkit-lua
+  # - hyprland-guiutils
+  # - hyprsm
   # - hyprland
   # - hyprsysteminfo
   # - hyprland-qt-support

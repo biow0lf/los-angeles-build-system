@@ -154,6 +154,7 @@ packages:
   - less
   - grep
   - attr
+  - elementary-wallpapers
 
   # - sdl2_image
   # - supertux
@@ -174,7 +175,6 @@ packages:
   # - edgepad
   # - efibootmgr
   # - efivar
-  # - elementary-wallpapers
   # - exo
   # - expect
   # - fast_float

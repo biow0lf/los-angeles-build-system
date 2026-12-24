@@ -164,6 +164,7 @@ packages:
   - libxfce4util
   - acl
   - alsa-lib
+  - labwc
 
   # - sdl2_image
   # - supertux
@@ -194,7 +195,6 @@ packages:
   # - hyprqt6engine
   # - hyprsysteminfo
   # - kanshi
-  # - labwc
   # - lib32-zlib
   # - libcanberra
   # - libdisplay-info

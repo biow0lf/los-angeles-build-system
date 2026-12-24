@@ -166,6 +166,7 @@ packages:
   - alsa-lib
   - labwc
   - hyprscreenshot
+  - glaze
 
   # - sdl2_image
   # - supertux

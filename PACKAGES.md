@@ -25,7 +25,7 @@
 * gmp -- DONE
 * mpfr -- DONE
 * mpc -- DONE
-* Attr-2.6.0
+* attr -- DONE
 * Acl-2.4.0
 * Libcap-2.78
 * Libxcrypt-4.5.2

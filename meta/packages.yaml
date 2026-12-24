@@ -153,6 +153,7 @@ packages:
   - ripgrep
   - less
   - grep
+  - attr
 
   # - sdl2_image
   # - supertux

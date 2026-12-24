@@ -154,3 +154,5 @@ mpc-doc
 mpdecimal-doc
 less-doc
 grep-doc
+libattr1
+attr-doc

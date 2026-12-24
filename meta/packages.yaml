@@ -159,6 +159,7 @@ packages:
   - alsa-oss
   - alsa-plugins
   - alsa-ucm-conf
+  - alsa-utils
 
   # - sdl2_image
   # - supertux

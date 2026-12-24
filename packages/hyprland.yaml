@@ -1,0 +1,60 @@
+# SPDX-FileCopyrightText: 2026 Igor Zubkov <igor.zubkov@gmail.com>
+# SPDX-License-Identifier: 0BSD
+
+package:
+  name: hyprland
+  version: 0.57.2
+  epoch: 0
+  description: Hyprland is an independent, highly customizable, dynamic tiling Wayland compositor
+  url: https://github.com/hyprwm/Hyprland
+  copyright:
+    - license: BSD-3
+
+environment:
+  contents:
+    packages:
+      - build-base
+      - busybox
+      - python
+      - libglvnd-dev
+      - glslang-dev
+      - spirv-tools-dev
+      - glaze
+      - aquamarine-dev
+      - hyprlang-dev
+      - hyprcursor-dev
+      - hyprutils-dev
+      - hyprgraphics-dev
+      - wayland-dev
+      - wayland-protocols-dev
+      - libcanberra-dev
+      - libinput-dev
+      - lcms2-dev
+      - libxcursor-dev
+      - muparser-dev
+      - re2-dev
+      - libei-dev
+      - libxkbcommon-dev
+      - mesa-dev
+      - mesa-gbm
+      - hyprwayland-scanner
+      - xcb-util-wm-dev
+      - xcb-util-errors-dev
+      - hyprland-protocols
+      - systemd-dev
+      - hyprwire-dev
+      - readline-dev
+
+pipeline:
+  - uses: fetch
+    with:
+      uri: https://github.com/hyprwm/Hyprland/releases/download/v0.57.2/source-v0.57.2.tar.gz
+      expected-sha256: 34dbec0738ab88c8228caf89385662688ab1601ea58fbe5c60a6b6ab383db46d
+
+  - uses: cmake/configure
+
+  - uses: cmake/build
+
+  - uses: cmake/install
+
+  - uses: strip

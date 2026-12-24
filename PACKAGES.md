@@ -26,7 +26,7 @@
 * mpfr -- DONE
 * mpc -- DONE
 * attr -- DONE
-* Acl-2.4.0
+* acl -- DONE
 * Libcap-2.78
 * Libxcrypt-4.5.2
 * Shadow-4.20.4

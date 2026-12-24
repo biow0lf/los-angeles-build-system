@@ -156,3 +156,5 @@ less-doc
 grep-doc
 libattr1
 attr-doc
+libacl1
+acl-doc

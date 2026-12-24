@@ -162,6 +162,7 @@ packages:
   - alsa-utils
   - libxfce4ui
   - libxfce4util
+  - acl
 
   # - sdl2_image
   # - supertux

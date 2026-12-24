@@ -157,6 +157,7 @@ packages:
   - elementary-wallpapers
   - alsa-firmware
   - alsa-oss
+  - alsa-plugins
 
   # - sdl2_image
   # - supertux

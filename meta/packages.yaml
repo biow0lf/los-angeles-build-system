@@ -156,11 +156,11 @@ packages:
   - attr
   - elementary-wallpapers
   - alsa-firmware
+  - alsa-oss
 
   # - sdl2_image
   # - supertux
   # - glm
-  # - alsa-oss
   # - alsa-ucm-conf
   # - calamares
   # - cliamp

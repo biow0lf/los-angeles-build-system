@@ -160,6 +160,8 @@ packages:
   - alsa-plugins
   - alsa-ucm-conf
   - alsa-utils
+  - libxfce4ui
+  - libxfce4util
 
   # - sdl2_image
   # - supertux
@@ -204,8 +206,6 @@ packages:
   # - libqmi
   # - libqrtr-glib
   # - libsfdo
-  # - libxfce4ui
-  # - libxfce4util
   # - llvm-22-spirv
   # - llvm-23-spirv
   # - los-angeles-linux-base

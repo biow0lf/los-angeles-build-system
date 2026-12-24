@@ -158,11 +158,11 @@ packages:
   - alsa-firmware
   - alsa-oss
   - alsa-plugins
+  - alsa-ucm-conf
 
   # - sdl2_image
   # - supertux
   # - glm
-  # - alsa-ucm-conf
   # - calamares
   # - cliamp
   # - concord

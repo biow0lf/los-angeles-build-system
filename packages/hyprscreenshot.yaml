@@ -1,0 +1,33 @@
+# SPDX-FileCopyrightText: 2026 Igor Zubkov <igor.zubkov@gmail.com>
+# SPDX-License-Identifier: 0BSD
+
+package:
+  name: hyprscreenshot
+  version: 0.1.0
+  epoch: 0
+  description: A hyprtoolkit-based screenshot utility
+  url: https://github.com/hyprwm/hyprscreenshot
+  copyright:
+    - license: BSD-3
+
+environment:
+  contents:
+    packages:
+      - build-base
+      - busybox
+      - hyprtoolkit-dev
+
+pipeline:
+  - uses: fetch
+    with:
+      uri: https://github.com/hyprwm/hyprscreenshot/archive/refs/tags/v0.1.0.tar.gz
+      expected-sha256: f29cdf1f0ab87f61841500e218107a6b56a51efdc2c77e77de254d8a44ecb180
+
+  # TODO: tesseract, for OCR
+  - uses: cmake/configure
+
+  - uses: cmake/build
+
+  - uses: cmake/install
+
+  - uses: strip

@@ -18,7 +18,3 @@ older prebuilt Go release).
 - [ ] `aws-cli-2` (AWS CLI) -- Wolfi's own package name is `aws-cli-2`,
       not `awscli`/`aws-cli`; forkable verbatim; not yet
       fetched/evaluated.
-- [ ] `ag` (the Silver Searcher, fast code-search grep replacement) --
-      does **not** exist anywhere in Wolfi's repo under `ag`,
-      `the-silver-searcher`, or any other name found via a full tree
-      search. Needs a from-scratch recipe -- not started.

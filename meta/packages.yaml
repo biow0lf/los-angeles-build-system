@@ -147,6 +147,7 @@ packages:
   - gmp
   - mpfr
   - mpc
+  - libfs
 
   # - sdl2_image
   # - supertux

@@ -9,3 +9,4 @@ packages:
   - xtrans
   - libx11
   - libxext
+  - libfs

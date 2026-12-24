@@ -89,7 +89,6 @@ packages:
   - gst-libav
   - mpv
   - linux-headers
-  - linux-zen
   - grub
   - glad
   - ttf-jetbrains-mono
@@ -150,6 +149,8 @@ packages:
   - libfs
   - mpdecimal
   - lzfse
+  - linux-firmware
+  - ripgrep
 
   # - sdl2_image
   # - supertux
@@ -165,7 +166,6 @@ packages:
   # - difi
   # - directx-headers
   # - dos2unix
-  # - dracut
   # - dust
   # - dysk
   # - edgepad
@@ -201,7 +201,6 @@ packages:
   # - libsfdo
   # - libxfce4ui
   # - libxfce4util
-  # - linux-firmware
   # - llvm-22-spirv
   # - llvm-23-spirv
   # - los-angeles-linux-base

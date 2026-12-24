@@ -155,11 +155,11 @@ packages:
   - grep
   - attr
   - elementary-wallpapers
+  - alsa-firmware
 
   # - sdl2_image
   # - supertux
   # - glm
-  # - alsa-firmware
   # - alsa-oss
   # - alsa-ucm-conf
   # - calamares

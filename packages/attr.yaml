@@ -1,0 +1,46 @@
+# SPDX-FileCopyrightText: 2026 Igor Zubkov <igor.zubkov@gmail.com>
+# SPDX-License-Identifier: 0BSD
+
+package:
+  name: attr
+  version: 2.6.0
+  epoch: 5
+  description: Extended attribute support library for ACL support
+  url: https://savannah.nongnu.org/projects/attr
+  copyright:
+    - license: LGPL-2.1-or-later AND GPL-2.0-or-later
+
+environment:
+  contents:
+    packages:
+      - build-base
+      - busybox
+      - gettext-dev
+
+pipeline:
+  - uses: fetch
+    with:
+      uri: https://download.savannah.nongnu.org/releases/attr/attr-2.6.0.tar.xz
+      expected-sha256: 6c8a2148a7b85043b68492bce43316b0e2e214fc4e628c7ede078e76e216330b
+
+  - uses: autoconf/configure
+    with:
+      opts: |
+        --disable-silent-rules \
+        --disable-static \
+        --enable-shared
+
+  - uses: autoconf/make
+
+  - uses: autoconf/make-install
+
+  - uses: strip
+
+subpackages:
+  - name: attr-dev
+    pipeline:
+      - uses: split/dev
+    dependencies:
+      runtime:
+        - attr=${{package.full-version}}
+    description: attr dev

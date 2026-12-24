@@ -163,6 +163,7 @@ packages:
   - libxfce4ui
   - libxfce4util
   - acl
+  - alsa-lib
 
   # - sdl2_image
   # - supertux

@@ -153,3 +153,4 @@ groff-base
 mpc-doc
 mpdecimal-doc
 less-doc
+grep-doc

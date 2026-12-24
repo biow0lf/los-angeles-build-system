@@ -37,7 +37,7 @@
 * Psmisc-23.7
 * Gettext-1.0
 * bison -- DONE
-* Grep-3.12
+* grep -- DONE
 * Bash-5.3
 * libtool -- DONE
 * GDBM-1.26

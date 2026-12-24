@@ -152,6 +152,7 @@ packages:
   - linux-firmware
   - ripgrep
   - less
+  - grep
 
   # - sdl2_image
   # - supertux

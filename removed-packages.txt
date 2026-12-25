@@ -158,3 +158,9 @@ libattr1
 attr-doc
 libacl1
 acl-doc
+bluez-dbg
+bluez-doc
+bluez-btmgmt
+bluez-btmon
+bluez-cups
+bluez-meshctl

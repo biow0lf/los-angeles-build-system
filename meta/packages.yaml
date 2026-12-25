@@ -169,6 +169,7 @@ packages:
   - glaze
   - hyprland
   - bluez
+  - hyprland-guiutils
 
   # - sdl2_image
   # - supertux

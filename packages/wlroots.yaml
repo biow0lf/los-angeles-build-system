@@ -4,12 +4,13 @@
 package:
   name: wlroots
   version: 0.20.3
-  epoch: 0
+  epoch: 1
   description: A modular Wayland compositor library
   url: https://gitlab.freedesktop.org/wlroots/wlroots/
   copyright:
     - license: MIT
 
+# TODO: cleanup packages build list
 environment:
   contents:
     packages:

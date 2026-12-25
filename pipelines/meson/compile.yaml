@@ -12,4 +12,4 @@ inputs:
 
 pipeline:
   - runs: |
-      meson compile -j $(nproc) -C ${{inputs.output-dir}}
+      meson compile -j $(nproc) -C ${{inputs.output-dir}} -v

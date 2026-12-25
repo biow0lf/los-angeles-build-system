@@ -4,7 +4,7 @@
 package:
   name: mpv
   version: 0.42.0
-  epoch: 4
+  epoch: 5
   description: "Media player"
   url: https://github.com/mpv-player/mpv
   copyright:
@@ -93,9 +93,6 @@ pipeline:
   # 2026/12/08 19:45:02 INFO Dependency libva-x11 for host machine skipped: feature vaapi-x11 disabled
   # 2026/12/08 19:45:02 INFO Dependency libva-win32 for host machine skipped: feature vaapi-win32 disabled
   # 2026/12/08 19:45:02 INFO Dependency vdpau for host machine skipped: feature vdpau disabled
-  # 2026/12/08 19:45:02 INFO Program rst2man rst2man.py found: NO
-  # 2026/12/08 19:45:02 INFO Program rst2html rst2html.py skipped: feature html-build disabled
-  # 2026/12/08 19:45:02 INFO Program rst2pdf skipped: feature pdf-build disabled
   # 2026/12/08 19:45:02 INFO Message: List of enabled features: alsa build-date clone cplugins dmabuf-interop-gl dmabuf-wayland drm dvbin egl egl-drm egl-wayland ffmpeg gbm gl glibc-thread-name glob glob-posix gpl iconv jack jpeg lcms2 libarchive libass libavdevice libcurl libdl libplacebo linux-fstatfs memfd-create memrchr pipe2 pipewire posix posix-shm ppoll pthread-condattr-setclock pulse vaapi vaapi-drm vaapi-wayland vector vt.h wayland wayland-protocols-1-39 wayland-protocols-1-41 wayland-protocols-1-44 wayland-protocols-1-47 wayland-protocols-1-48 x11-clipboard zlib
   # 2026/12/08 19:45:02 INFO
   # 2026/12/08 19:45:02 INFO mpv 0.42.0

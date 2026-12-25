@@ -4,7 +4,7 @@
 package:
   name: hyprland
   version: 0.57.2
-  epoch: 0
+  epoch: 1
   description: Hyprland is an independent, highly customizable, dynamic tiling Wayland compositor
   url: https://github.com/hyprwm/Hyprland
   copyright:
@@ -59,3 +59,12 @@ pipeline:
   - uses: cmake/install
 
   - uses: strip
+
+subpackages:
+  - name: hyprland-dev
+    pipeline:
+      - uses: split/dev
+    dependencies:
+      runtime:
+        - hyprland=${{package.full-version}}
+    description: hyprland dev

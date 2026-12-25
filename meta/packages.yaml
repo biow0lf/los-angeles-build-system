@@ -168,6 +168,7 @@ packages:
   - hyprscreenshot
   - glaze
   - hyprland
+  - bluez
 
   # - sdl2_image
   # - supertux

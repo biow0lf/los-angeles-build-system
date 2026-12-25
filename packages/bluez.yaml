@@ -1,0 +1,69 @@
+# SPDX-FileCopyrightText: 2026 Igor Zubkov <igor.zubkov@gmail.com>
+# SPDX-License-Identifier: 0BSD
+
+package:
+  name: bluez
+  version: 5.88
+  epoch: 0
+  description: Bluetooth stack for Linux
+  url: https://bluez.github.io/
+  copyright:
+    - license: BSD-3
+
+environment:
+  contents:
+    packages:
+      - build-base
+      - busybox
+      - glib-dev
+      - dbus-dev
+      - systemd-dev
+      - libical-dev
+      - readline-dev
+      - python-docutils
+      - json-c-dev
+      - alsa-lib-dev
+      - ell-dev
+
+pipeline:
+  - uses: fetch
+    with:
+      uri: https://www.kernel.org/pub/linux/bluetooth/bluez-5.88.tar.xz
+      expected-sha256: 6952c39eb5f8b0ee712cc50ab3bcff03be17c410dd97ca640f4849d9a1653ba3
+
+#  - name: "autoreconf -fiv..."
+#    runs: autoreconf -fiv
+
+  - uses: autoconf/configure
+    with:
+      opts: |
+        --disable-silent-rules \
+        --disable-dependency-tracking \
+        --disable-static \
+        --enable-shared \
+        --enable-library \
+        --libexecdir=/usr/lib \
+        --enable-btpclient \
+        --enable-midi \
+        --enable-sixaxis \
+        --enable-mesh \
+        --enable-hid2hci \
+        --enable-experimental \
+        --enable-datafiles \
+        --enable-external-ell \
+        --enable-deprecated
+
+  - uses: autoconf/make
+
+  - uses: autoconf/make-install
+
+  - uses: strip
+
+subpackages:
+  - name: bluez-dev
+    pipeline:
+      - uses: split/dev
+    dependencies:
+      runtime:
+        - bluez=${{package.full-version}}
+    description: bluez dev

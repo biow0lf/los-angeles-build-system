@@ -3,8 +3,8 @@
 
 package:
   name: parole
-  version: 4.20.0
-  epoch: 1
+  version: 4.20.1
+  epoch: 0
   description: Modern media player based on the GStreamer framework
   url: https://docs.xfce.org/apps/parole/start
   copyright:
@@ -33,8 +33,8 @@ environment:
 pipeline:
   - uses: fetch
     with:
-      uri: https://archive.xfce.org/src/apps/parole/4.20/parole-4.20.0.tar.xz
-      expected-sha256: 5cf753e670d6518701133eb860d8bceb3a08a496af6a2b7cc67b93320230c983
+      uri: https://archive.xfce.org/src/apps/parole/4.20/parole-${{package.version}}.tar.xz
+      expected-sha256: 727e84f80f82d50c6d31d5f1d721393624812efd2d59fdd44d872daaf4e549a6
 
   # 2026/12/10 21:58:34 INFO Run-time dependency taglib_c found: NO  (tried pkg-config and cmake)
   - uses: meson/configure

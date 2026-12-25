@@ -4,7 +4,7 @@
 package:
   name: libxau
   version: 1.0.12
-  epoch: 12
+  epoch: 13
   description: X11 authorisation library
   url: https://xorg.freedesktop.org/
   copyright:

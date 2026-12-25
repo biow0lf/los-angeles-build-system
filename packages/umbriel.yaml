@@ -4,7 +4,7 @@
 package:
   name: umbriel
   version: 1.1.0
-  epoch: 1
+  epoch: 2
   description: "A Wayland compositor built on wlroots"
   url: https://noctalia.dev/
   copyright:

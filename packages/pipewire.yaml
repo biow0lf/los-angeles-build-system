@@ -4,7 +4,7 @@
 package:
   name: pipewire
   version: 1.6.12
-  epoch: 3
+  epoch: 4
   description: Low-latency audio/video router and processor
   url: https://pipewire.org
   copyright:
@@ -42,10 +42,13 @@ environment:
       - sbc-dev
 
 pipeline:
-  - uses: fetch
+  # We are using git-checkout due gitlab inability to generate release archives once.
+  # And in reproducible way (sha256sum's changes sometimes).
+  - uses: git-checkout
     with:
-      uri: https://gitlab.freedesktop.org/pipewire/pipewire/-/archive/1.6.12/pipewire-1.6.12.tar.bz2
-      expected-sha256: 21f8e48f8cd0eaf9ade514c5088c267317d2e99c947277841a8480e721147e23
+      repository: https://gitlab.freedesktop.org/pipewire/pipewire
+      tag: ${{package.version}}
+      expected-commit: d3069f761fe7d6e54980d55d59de22ce8cdf6bb4
 
   # TODO: review configure and build process
   # TODO: bluez

@@ -4,7 +4,7 @@
 package:
   name: luciole
   version: 1.3.0
-  epoch: 1
+  epoch: 2
   description: Luciole, a native Wayland file manager using Noctalia rendering and controls
   url: https://github.com/noctalia-dev/luciole
   copyright:

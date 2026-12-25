@@ -4,7 +4,7 @@
 package:
   name: mpv
   version: 0.42.0
-  epoch: 5
+  epoch: 6
   description: "Media player"
   url: https://github.com/mpv-player/mpv
   copyright:

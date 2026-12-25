@@ -24,10 +24,13 @@ environment:
       - glib-gir
 
 pipeline:
-  - uses: fetch
+  # We are using git-checkout due gitlab inability to generate release archives once.
+  # And in reproducible way (sha256sum's changes sometimes).
+  - uses: git-checkout
     with:
-      uri: https://gitlab.freedesktop.org/pipewire/wireplumber/-/archive/0.5.21/wireplumber-0.5.21.tar.bz2
-      expected-sha256: b5da3bbcd2c4f5cbb2527533718403b4414fd4c3e7a334cc2e4f5f5da3ee97aa
+      repository: https://gitlab.freedesktop.org/pipewire/wireplumber
+      tag: ${{package.version}}
+      expected-commit: e1517228aba0b604bfdc410e4ae58a5faee1deba
 
   # 2026/12/06 14:40:01 INFO   For documentation
   # 2026/12/06 14:40:01 INFO     Python 3 Sphinx related modules: NO

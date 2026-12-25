@@ -4,7 +4,7 @@
 package:
   name: dbus
   version: 1.16.6
-  epoch: 0
+  epoch: 1
   description: Freedesktop.org message bus system
   url: https://www.freedesktop.org/wiki/Software/dbus/
   copyright:

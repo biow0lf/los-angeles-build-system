@@ -1,31 +1,14 @@
 # SPDX-FileCopyrightText: 2026 Igor Zubkov <igor.zubkov@gmail.com>
 # SPDX-License-Identifier: 0BSD
 
-# 2026/10/22 14:42:45 INFO Build Configuration:
-# 2026/10/22 14:42:45 INFO
-# 2026/10/22 14:42:45 INFO * Glade 3.0 UI Designer:     no
-# 2026/10/22 14:42:45 INFO * Keyboard library support:  yes
-# 2026/10/22 14:42:45 INFO * X11 Support:               yes
-# 2026/10/22 14:42:45 INFO   * Libsm support:           yes
-# 2026/10/22 14:42:45 INFO   * Startup notif support:   yes
-# 2026/10/22 14:42:45 INFO * Wayland Support:           yes
-# 2026/10/22 14:42:45 INFO * Debug support:             minimum
-# 2026/10/22 14:42:45 INFO * Build tests:               no
-# 2026/10/22 14:42:45 INFO * GNU Visibility:            yes
-# 2026/10/22 14:42:45 INFO * Vendor:                    none
-# 2026/10/22 14:42:45 INFO * System Info (libgtop):     no
-# 2026/10/22 14:42:45 INFO * System Info (epoxy):       no (assumes libgtop)
-# 2026/10/22 14:42:45 INFO * System Info (gudev):       no (assumes libgtop)
-# 2026/10/22 14:42:45 INFO * Manual website:            https://docs.xfce.org/help.php
-
 package:
   name: libxfce4ui
-  version: 4.20.1
-  epoch: 1
+  version: 4.20.3
+  epoch: 0
   description: "library is used to share commonly used Xfce widgets among the Xfce applications"
   url: https://www.xfce.org
-  copyright:
-    - license: LGPL-2.0-or-later
+  # copyright:
+  #   - license: LGPL-2.0-or-later
 
 environment:
   contents:
@@ -37,22 +20,41 @@ environment:
       - gtk-3-dev
       - libxfce4util-dev
       - xfconf-dev
-      - gtk-doc
-      - gobject-introspection-dev
-      - vala
-      - glib-gir
-      - startup-notification-dev
+      # - gtk-doc
+      # - gobject-introspection-dev
+      # - vala
+      # - glib-gir
+      # - startup-notification-dev
 
 pipeline:
   - uses: fetch
     with:
-      uri: https://archive.xfce.org/src/xfce/libxfce4util/4.20/libxfce4util-4.20.1.tar.bz2
-      expected-sha256: 84bfc4daab9e466193540c3665eee42b2cf4d24e3f38fc3e8d1e0a2bebe3b8f1
+      uri: https://archive.xfce.org/src/xfce/libxfce4ui/4.20/libxfce4ui-4.20.3.tar.bz2
+      expected-sha256: 86cd6de5d2096887115dbe1e3fb1f678566f577f3393e6788f17e90eef91b620
 
+  # 2026/12/25 20:11:16 INFO checking for optional package gladeui-2.0 >= 3.5.0... not found
+  # TODO: gtk-doc
+
+  # 2026/12/25 20:26:01 INFO Build Configuration:
+  # 2026/12/25 20:26:01 INFO
+  # 2026/12/25 20:26:01 INFO * Glade 3.0 UI Designer:     no
+  # 2026/12/25 20:26:01 INFO * Keyboard library support:  yes
+  # 2026/12/25 20:26:01 INFO * X11 Support:               yes
+  # 2026/12/25 20:26:01 INFO   * Libsm support:           yes
+  # 2026/12/25 20:26:01 INFO   * Startup notif support:   no
+  # 2026/12/25 20:26:01 INFO * Wayland Support:           yes
+  # 2026/12/25 20:26:01 INFO * Debug support:             minimum
+  # 2026/12/25 20:26:01 INFO * Build tests:               no
+  # 2026/12/25 20:26:01 INFO * GNU Visibility:            yes
+  # 2026/12/25 20:26:01 INFO * Vendor:                    none
+  # 2026/12/25 20:26:01 INFO * System Info (libgtop):     no
+  # 2026/12/25 20:26:01 INFO * System Info (epoxy):       no (assumes libgtop)
+  # 2026/12/25 20:26:01 INFO * System Info (gudev):       no (assumes libgtop)
+  # 2026/12/25 20:26:01 INFO * Manual website:            https://docs.xfce.org/help.php
   - uses: autoconf/configure
-    with:
-      opts: |
-        --sbindir=/usr/bin
+    # with:
+    #   opts: |
+    #     --sbindir=/usr/bin
 
   - uses: autoconf/make
 

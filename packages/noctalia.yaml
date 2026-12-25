@@ -4,7 +4,7 @@
 package:
   name: noctalia
   version: 5.8.0
-  epoch: 0
+  epoch: 1
   description: "A sleek, customizable desktop shell crafted for Wayland"
   url: https://noctalia.dev/
   copyright:

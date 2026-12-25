@@ -4,7 +4,7 @@
 package:
   name: accountsservice
   version: 26.27.3
-  epoch: 0
+  epoch: 1
   description: D-Bus interface for user account query and manipulation
   url: https://gitlab.freedesktop.org/accountsservice/accountsservice
   copyright:
@@ -33,18 +33,18 @@ pipeline:
     with:
       uri: https://gitlab.freedesktop.org/accountsservice/accountsservice/-/archive/26.27.3/accountsservice-26.27.3.tar.bz2
       expected-sha256: 77e26080fd644df3e339fef561bb77f901e43557dc73e620afb6c10789b9a9e8
-  
+
   - runs: |
-      cp -f gv.sh generate-version.sh   
-  
+      cp -f gv.sh generate-version.sh
+
   - uses: meson/configure
-  
+
   - uses: meson/compile
-  
+
   - uses: meson/install
-  
+
   - uses: strip
- 
+
 subpackages:
   - name: accountsservice-dev
     pipeline:

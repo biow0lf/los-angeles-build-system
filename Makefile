@@ -103,6 +103,7 @@ build-package: build-builder-image
 		--signing-key=keys/melange.rsa \
 		--out-dir=./packages-out \
 		--pipeline-dir=pipelines \
+		--source-package=false \
 		--cache-dir=$(CURDIR)/$(MELANGE_CACHE_DIR)/sources \
 		--apk-cache-dir=$(MELANGE_CACHE_DIR)/apk \
 		--cache-source=/var/cache/melange/ \
@@ -120,6 +121,7 @@ bubble-build:
 		--signing-key=keys/melange.rsa \
 		--out-dir=./packages-out \
 		--pipeline-dir=pipelines \
+		--source-package=false \
 		--cache-dir=$(CURDIR)/$(MELANGE_CACHE_DIR)/sources \
 		--apk-cache-dir=$(MELANGE_CACHE_DIR)/apk \
 		$(SOURCE_DIR_FLAG)

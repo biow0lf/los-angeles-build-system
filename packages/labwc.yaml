@@ -4,7 +4,7 @@
 package:
   name: labwc
   version: 0.20.3
-  epoch: 1 # rebuild
+  epoch: 2
   description: "A Wayland window-stacking compositor"
   url: https://labwc.github.io/
   copyright:
@@ -42,7 +42,7 @@ pipeline:
   - uses: meson/configure
     with:
       opts: |
-        -Dtest=enabled
+        -D test=enabled
 
   - uses: meson/compile
 

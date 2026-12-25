@@ -167,6 +167,7 @@ packages:
   - labwc
   - hyprscreenshot
   - glaze
+  - hyprland
 
   # - sdl2_image
   # - supertux
@@ -192,7 +193,6 @@ packages:
   # - greetd
   # - gst-plugins-bad
   # - gtk-layer-shell
-  # - hyprland
   # - hyprland-qt-support
   # - hyprqt6engine
   # - hyprsysteminfo

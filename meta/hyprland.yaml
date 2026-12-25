@@ -20,11 +20,11 @@ packages:
   - hyprshutdown
   - hyprpolkitagent
   - hyprscreenshot
+  - hyprland
   # - hypriv
   # - hyprtoolkit-lua
   # - hyprland-guiutils
   # - hyprsm
-  # - hyprland
   # - hyprsysteminfo
   # - hyprland-qt-support
   # - hyprqt6engine

@@ -110,11 +110,9 @@ libltdl
 jitterentropy-library
 jitterentropy-library-dev
 jitterentropy-library-doc
-
 util-macros-dev
 libxau-doc
 libxdmcp-doc
-py3.13-xcbgen
 libxcb-static
 libxcb-doc
 xtrans-dev
@@ -129,6 +127,7 @@ patch-doc
 zlib-static
 zlib-doc
 libpng-static
+
 libxml2-static
 libxslt-static
 tiff-static
@@ -164,3 +163,5 @@ bluez-btmgmt
 bluez-btmon
 bluez-cups
 bluez-meshctl
+
+py3.13-xcbgen

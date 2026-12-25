@@ -29,13 +29,16 @@ environment:
       - gettext-dev
 
 pipeline:
-  - uses: fetch
+  # We are using git-checkout due gitlab inability to generate release archives once.
+  # And in reproducible way (sha256sum's changes sometimes).
+  - uses: git-checkout
     with:
-      uri: https://gitlab.freedesktop.org/accountsservice/accountsservice/-/archive/26.27.3/accountsservice-26.27.3.tar.bz2
-      expected-sha256: 77e26080fd644df3e339fef561bb77f901e43557dc73e620afb6c10789b9a9e8
+      repository: https://gitlab.freedesktop.org/accountsservice/accountsservice
+      tag: ${{package.version}}
+      expected-commit: 4e254d9624cc48224c9920b9509df0b144f7be0c
 
-  - runs: |
-      cp -f gv.sh generate-version.sh
+  # - runs: |
+  #     cp -f gv.sh generate-version.sh
 
   - uses: meson/configure
 

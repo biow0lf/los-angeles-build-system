@@ -4,7 +4,7 @@
 package:
   name: parole
   version: 4.20.1
-  epoch: 0
+  epoch: 1
   description: Modern media player based on the GStreamer framework
   url: https://docs.xfce.org/apps/parole/start
   copyright:

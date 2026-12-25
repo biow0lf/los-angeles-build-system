@@ -4,7 +4,7 @@
 package:
   name: wireplumber
   version: 0.5.21
-  epoch: 0
+  epoch: 1
   description: Session / policy manager implementation for PipeWire
   url: https://gitlab.freedesktop.org/pipewire/wireplumber
   copyright:

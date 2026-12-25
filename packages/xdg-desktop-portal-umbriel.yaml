@@ -4,7 +4,7 @@
 package:
   name: xdg-desktop-portal-umbriel
   version: 1.1.0
-  epoch: 0
+  epoch: 1
   description: "XDG Desktop Portal for Umbriel"
   url: https://github.com/noctalia-dev/xdg-desktop-portal-umbriel
   copyright:

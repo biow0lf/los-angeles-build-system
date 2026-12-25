@@ -21,9 +21,9 @@ packages:
   - hyprpolkitagent
   - hyprscreenshot
   - hyprland
+  - hyprland-guiutils
   # - hypriv
   # - hyprtoolkit-lua
-  # - hyprland-guiutils
   # - hyprsm
   # - hyprsysteminfo
   # - hyprland-qt-support

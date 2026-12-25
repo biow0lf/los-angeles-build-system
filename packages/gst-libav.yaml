@@ -4,7 +4,7 @@
 package:
   name: gst-libav
   version: 1.28.10
-  epoch: 0
+  epoch: 1
   description: GStreamer Libav (ffmpeg)
   url: https://gstreamer.freedesktop.org/
   copyright:

@@ -231,7 +231,6 @@ packages:
   # - nettle-3
   # - networkmanager
   # - noctalia-greeter
-  # - onefetch
   # - paprefs
   # - pavucontrol
   # - po4a
@@ -254,7 +253,6 @@ packages:
   # - vibez
   # - vlc
   # - vte
-  # - which
   # - wlopm
   # - wlr-randr
   # - wpa_supplicant

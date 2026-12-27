@@ -1,10 +1,10 @@
 # SPDX-FileCopyrightText: 2026 Igor Zubkov <igor.zubkov@gmail.com>
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: 0BSD
 
 package:
   name: exo
   version: 4.20.0
-  epoch: 0
+  epoch: 1
   description: "exo is an extension library used in the Xfce desktop"
   url: https://www.xfce.org
   copyright:
@@ -20,7 +20,7 @@ environment:
       - gtk-3-dev
       - libxfce4util-dev
       - libxfce4ui-dev
-      - gtk-doc
+      # - gtk-doc
 
 pipeline:
   - uses: fetch
@@ -28,6 +28,7 @@ pipeline:
       uri: https://archive.xfce.org/xfce/4.20/src/exo-4.20.0.tar.bz2
       expected-sha256: 4277f799245f1efde01cd917fd538ba6b12cf91c9f8a73fe2035fd5456ec078d
 
+  # TODO: add gtk-doc
   - uses: autoconf/configure
 
   - uses: autoconf/make

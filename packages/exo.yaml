@@ -25,7 +25,7 @@ environment:
 pipeline:
   - uses: fetch
     with:
-      uri: https://archive.xfce.org/xfce/4.20/src/exo-4.20.0.tar.bz2
+      uri: https://archive.xfce.org/src/xfce/exo/4.20/exo-4.20.0.tar.bz2
       expected-sha256: 4277f799245f1efde01cd917fd538ba6b12cf91c9f8a73fe2035fd5456ec078d
 
   # TODO: add gtk-doc

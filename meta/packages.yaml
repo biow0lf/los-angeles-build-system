@@ -170,6 +170,10 @@ packages:
   - hyprland
   - bluez
   - hyprland-guiutils
+  - exo
+  - garcon
+  - xfconf
+  - xfce4-terminal
 
   # - sdl2_image
   # - supertux
@@ -187,11 +191,9 @@ packages:
   # - edgepad
   # - efibootmgr
   # - efivar
-  # - exo
   # - expect
   # - fast_float
   # - fwupd
-  # - garcon
   # - greetd
   # - gst-plugins-bad
   # - gtk-layer-shell
@@ -256,7 +258,5 @@ packages:
   # - wpa_supplicant
   # - xcb-util-errors
   # - xfce-base-meta
-  # - xfce4-terminal
-  # - xfconf
   # - xwayland
   # - yt-dlp

@@ -4,10 +4,11 @@
 package:
   name: which
   version: 2.26
-  epoch: 0
+  epoch: 1
   description: "Displays where a particular program in your path is located"
+  url: https://savannah.gnu.org/projects/which/
   copyright:
-    - license: "GPL-3.0-only"
+    - license: GPL-3.0-or-later
 
 environment:
   contents:

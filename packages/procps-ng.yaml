@@ -1,14 +1,14 @@
 # SPDX-FileCopyrightText: 2026 Igor Zubkov <igor.zubkov@gmail.com>
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: 0BSD
 
 package:
   name: procps-ng
-  version: 4.0.7
-  epoch: 1
-  description: "System and process monitoring utilities"
+  version: 4.0.8
+  epoch: 0
+  description: System and process monitoring utilities
   url: https://gitlab.com/procps-ng/procps/
   copyright:
-    - license: "GPL-2.0-or-later"
+    - license: GPL-2.0-or-later
 
 environment:
   contents:
@@ -22,24 +22,23 @@ environment:
 pipeline:
   - uses: fetch
     with:
-      uri: https://sourceforge.net/projects/procps-ng/files/Production/procps-ng-4.0.7.tar.xz
-      expected-sha256: 9d2021f47a4501c667862c9942a92d1953694b21d11bcd1702e83eb594e3d67d
+      uri: https://sourceforge.net/projects/procps-ng/files/Production/procps-ng-4.0.8.tar.xz
+      expected-sha256: a809a371a568a35d7d827ab585061e0cea344b2967c3af864cfd3d3ba3c2d0b3
 
   - uses: autoconf/configure
     with:
       opts: |
+        --disable-silent-rules \
+        --disable-dependency-tracking \
+        --disable-static \
+        --enable-shared \
         --exec-prefix=/usr \
         --sbindir=/usr/bin \
-        --disable-static \
-        --disable-w-from \
-        --disable-kill \
         --enable-watch8bit \
-        --enable-skill \
-        --enable-sigwinch \
-        --enable-libselinux \
         --with-systemd \
         --disable-modern-top \
-        --enable-pidwait
+        --disable-kill \
+        --enable-libselinux
 
   - uses: autoconf/make
 
@@ -48,8 +47,8 @@ pipeline:
   - uses: strip
 
 subpackages:
-  - name: "procps-ng-dev"
-    description: "procps-ng dev"
+  - name: procps-ng-dev
+    description: procps-ng dev
     pipeline:
       - uses: split/dev
     dependencies:

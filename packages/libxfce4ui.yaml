@@ -4,11 +4,11 @@
 package:
   name: libxfce4ui
   version: 4.20.3
-  epoch: 0
-  description: "library is used to share commonly used Xfce widgets among the Xfce applications"
+  epoch: 1
+  description: library is used to share commonly used Xfce widgets among the Xfce applications
   url: https://www.xfce.org
-  # copyright:
-  #   - license: LGPL-2.0-or-later
+  copyright:
+    - license: LGPL-2.0-or-later
 
 environment:
   contents:
@@ -20,11 +20,11 @@ environment:
       - gtk-3-dev
       - libxfce4util-dev
       - xfconf-dev
+      - startup-notification-dev
       # - gtk-doc
       # - gobject-introspection-dev
       # - vala
       # - glib-gir
-      # - startup-notification-dev
 
 pipeline:
   - uses: fetch
@@ -32,29 +32,30 @@ pipeline:
       uri: https://archive.xfce.org/src/xfce/libxfce4ui/4.20/libxfce4ui-4.20.3.tar.bz2
       expected-sha256: 86cd6de5d2096887115dbe1e3fb1f678566f577f3393e6788f17e90eef91b620
 
-  # 2026/12/25 20:11:16 INFO checking for optional package gladeui-2.0 >= 3.5.0... not found
-  # TODO: gtk-doc
-
-  # 2026/12/25 20:26:01 INFO Build Configuration:
-  # 2026/12/25 20:26:01 INFO
-  # 2026/12/25 20:26:01 INFO * Glade 3.0 UI Designer:     no
-  # 2026/12/25 20:26:01 INFO * Keyboard library support:  yes
-  # 2026/12/25 20:26:01 INFO * X11 Support:               yes
-  # 2026/12/25 20:26:01 INFO   * Libsm support:           yes
-  # 2026/12/25 20:26:01 INFO   * Startup notif support:   no
-  # 2026/12/25 20:26:01 INFO * Wayland Support:           yes
-  # 2026/12/25 20:26:01 INFO * Debug support:             minimum
-  # 2026/12/25 20:26:01 INFO * Build tests:               no
-  # 2026/12/25 20:26:01 INFO * GNU Visibility:            yes
-  # 2026/12/25 20:26:01 INFO * Vendor:                    none
-  # 2026/12/25 20:26:01 INFO * System Info (libgtop):     no
-  # 2026/12/25 20:26:01 INFO * System Info (epoxy):       no (assumes libgtop)
-  # 2026/12/25 20:26:01 INFO * System Info (gudev):       no (assumes libgtop)
-  # 2026/12/25 20:26:01 INFO * Manual website:            https://docs.xfce.org/help.php
+  # 2026/12/27 14:07:01 INFO Build Configuration:
+  # 2026/12/27 14:07:01 INFO
+  # 2026/12/27 14:07:01 INFO * Glade 3.0 UI Designer:     no
+  # 2026/12/27 14:07:01 INFO * Keyboard library support:  yes
+  # 2026/12/27 14:07:01 INFO * X11 Support:               yes
+  # 2026/12/27 14:07:01 INFO   * Libsm support:           yes
+  # 2026/12/27 14:07:01 INFO   * Startup notif support:   yes
+  # 2026/12/27 14:07:01 INFO * Wayland Support:           yes
+  # 2026/12/27 14:07:01 INFO * Debug support:             minimum
+  # 2026/12/27 14:07:01 INFO * Build tests:               no
+  # 2026/12/27 14:07:01 INFO * GNU Visibility:            yes
+  # 2026/12/27 14:07:01 INFO * Vendor:                    Unfriedly OS
+  # 2026/12/27 14:07:01 INFO
+  # 2026/12/27 14:07:01 INFO Note you can put additional info about the vendor
+  # 2026/12/27 14:07:01 INFO in this text file: "${prefix}/share/xfce4/vendorinfo"
+  # 2026/12/27 14:07:01 INFO * System Info (libgtop):     no
+  # 2026/12/27 14:07:01 INFO * System Info (epoxy):       no (assumes libgtop)
+  # 2026/12/27 14:07:01 INFO * System Info (gudev):       no (assumes libgtop)
+  # 2026/12/27 14:07:01 INFO * Manual website:            https://docs.xfce.org/help.php
+  # 2026/12/27 14:07:01 INFO
   - uses: autoconf/configure
-    # with:
-    #   opts: |
-    #     --sbindir=/usr/bin
+    with:
+      opts: |
+        --with-vendor-info="Unfriedly OS"
 
   - uses: autoconf/make
 

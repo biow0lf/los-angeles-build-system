@@ -61,7 +61,7 @@
 * kmod -- DONE
 * Coreutils-9.12
 * Diffutils-3.12
-* Findutils-4.11.0
+* findutils -- DONE
 * groff -- DONE
 * GRUB-2.16
 * gzip -- DONE

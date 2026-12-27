@@ -1,10 +1,10 @@
 # SPDX-FileCopyrightText: 2026 Igor Zubkov <igor.zubkov@gmail.com>
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: 0BSD
 
 package:
   name: psmisc
   version: 23.7
-  epoch: 0
+  epoch: 1
   description: "This package contains miscellaneous utilities that use the proc file-system"
   url: https://gitlab.com/psmisc/psmisc
   copyright:
@@ -20,13 +20,10 @@ environment:
       - ncurses-dev
 
 pipeline:
-  - uses: git-checkout
+  - uses: fetch
     with:
-      repository: https://gitlab.com/psmisc/psmisc
-      tag: v${{package.version}}
-      expected-commit: 9091d6dbcce3d8fb87adf9249a2eb346d25a562c
-
-  - runs: ./autogen.sh
+      uri: https://sourceforge.net/projects/psmisc/files/psmisc/psmisc-23.7.tar.xz/download
+      expected-sha256: 58c55d9c1402474065adae669511c191de374b0871eec781239ab400b907c327
 
   - uses: autoconf/configure
 

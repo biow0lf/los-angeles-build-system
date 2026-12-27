@@ -178,6 +178,7 @@ packages:
   - wiremix
   - findutils
   - procps-ng
+  - psmisc
 
   # - sdl2_image
   # - supertux

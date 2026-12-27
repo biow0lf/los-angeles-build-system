@@ -34,7 +34,7 @@
 * GCC-16.2.0
 * Ncurses-6.6
 * sed -- DONE
-* Psmisc-23.7
+* psmisc -- DONE
 * Gettext-1.0
 * bison -- DONE
 * grep -- DONE

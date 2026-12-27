@@ -1,0 +1,50 @@
+# SPDX-FileCopyrightText: 2026 Igor Zubkov <igor.zubkov@gmail.com>
+# SPDX-License-Identifier: 0BSD
+
+package:
+  name: onefetch
+  version: 3.6.0
+  epoch: 0
+  description: Git repository summary on your terminal
+  url: https://onefetch.dev
+  copyright:
+    - license: MIT
+
+environment:
+  contents:
+    packages:
+      - build-base
+      - busybox
+
+pipeline:
+  - uses: fetch
+    with:
+      uri: https://github.com/o2sh/onefetch/archive/refs/tags/3.6.0.tar.gz
+      expected-sha256: 116492e31d24e9f3a69701c6ab2774cb8a43deeadb72aa7d953ec9f0f91a074b
+
+  - uses: cargo/build
+    with:
+      opts: |
+        --all-features
+
+  - name: "install..."
+    runs: |
+      set -x
+
+      mkdir -p ${{targets.destdir}}/usr/bin
+
+      install -m755 target/release/onefetch ${{targets.destdir}}/usr/bin
+
+      mkdir -p ${{targets.destdir}}/usr/share/bash-completion/completions/
+      mkdir -p ${{targets.destdir}}/usr/share/fish/vendor_completions.d/
+      mkdir -p ${{targets.destdir}}/usr/share/zsh/site-functions/
+
+      target/release/onefetch --generate bash > ${{targets.destdir}}/usr/share/bash-completion/completions/onefetch
+      target/release/onefetch --generate fish > ${{targets.destdir}}/usr/share/fish/vendor_completions.d/onefetch.fish
+      target/release/onefetch --generate zsh > ${{targets.destdir}}/usr/share/zsh/site-functions/_onefetch
+
+      mkdir -p ${{targets.destdir}}/usr/share/man/man1/
+
+      install -m644 docs/onefetch.1 ${{targets.destdir}}/usr/share/man/man1/
+
+  - uses: strip

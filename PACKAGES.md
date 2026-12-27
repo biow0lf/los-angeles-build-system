@@ -78,7 +78,7 @@
 * Systemd-262.2
 * dbus -- DONE
 * man-db -- DONE
-* Procps-ng-4.0.8
+* procps-ng -- DONE
 * Util-linux-2.42.4
 * E2fsprogs-1.47.4
 

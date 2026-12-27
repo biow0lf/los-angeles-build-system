@@ -177,6 +177,7 @@ packages:
   - onefetch
   - wiremix
   - findutils
+  - procps-ng
 
   # - sdl2_image
   # - supertux
@@ -235,7 +236,6 @@ packages:
   # - paprefs
   # - pavucontrol
   # - po4a
-  # - procps-ng
   # - quickshell
   # - scenefx
   # - sdbus-cpp

@@ -27,14 +27,11 @@ pipeline:
       opts: |
         --release \
         --all-features
+      output: onefetch
 
   - name: "install..."
     runs: |
       set -x
-
-      mkdir -p ${{targets.destdir}}/usr/bin
-
-      install -m755 target/release/onefetch ${{targets.destdir}}/usr/bin
 
       mkdir -p ${{targets.destdir}}/usr/share/bash-completion/completions/
       mkdir -p ${{targets.destdir}}/usr/share/fish/vendor_completions.d/

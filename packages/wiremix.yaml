@@ -1,17 +1,14 @@
 # SPDX-FileCopyrightText: 2026 Igor Zubkov <igor.zubkov@gmail.com>
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: 0BSD
 
 package:
   name: wiremix
   version: 0.11.0
-  epoch: 0
+  epoch: 1
   description: "Simple TUI audio mixer for PipeWire"
   url: https://github.com/tsowell/wiremix
   copyright:
     - license: Apache-2.0, MIT
-
-vars:
-  rust-version: "1.99"
 
 environment:
   contents:
@@ -19,7 +16,7 @@ environment:
       - build-base
       - busybox
       - pipewire-dev
-      - rust-${{vars.rust-version}}
+      - rust
       - clang-22
 
 pipeline:

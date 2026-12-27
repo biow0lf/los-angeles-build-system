@@ -175,6 +175,7 @@ packages:
   - xfconf
   - xfce4-terminal
   - onefetch
+  - wiremix
 
   # - sdl2_image
   # - supertux

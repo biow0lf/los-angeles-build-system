@@ -4,7 +4,7 @@
 package:
   name: ripgrep
   version: 16.0.0
-  epoch: 0
+  epoch: 1
   description: A search tool that combines the usability of ag with the raw speed of grep
   url: https://github.com/BurntSushi/ripgrep
   copyright:
@@ -23,9 +23,11 @@ pipeline:
       uri: https://github.com/BurntSushi/ripgrep/archive/refs/tags/16.0.0.tar.gz
       expected-sha256: 17e7a1a0db80ed9618a0963c7ae4aecb8fce25c70cf7ebed514daf2b38a0d153
 
-  # TODO: cargo build --release --features 'pcre2'
   - uses: cargo/build
     with:
+      opts: |
+        --release \
+        --features pcre2
       output: rg
 
   - uses: strip

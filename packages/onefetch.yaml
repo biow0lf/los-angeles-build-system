@@ -25,6 +25,7 @@ pipeline:
   - uses: cargo/build
     with:
       opts: |
+        --release \
         --all-features
 
   - name: "install..."

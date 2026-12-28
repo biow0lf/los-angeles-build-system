@@ -1,0 +1,103 @@
+# SPDX-FileCopyrightText: 2026 Igor Zubkov <igor.zubkov@gmail.com>
+# SPDX-License-Identifier: 0BSD
+
+package:
+  name: sqlite
+  version: 3.55.0
+  epoch: 0
+  description: A C library that implements an SQL database engine
+  url: https://www.sqlite.org
+  copyright:
+    - license: Public Domain
+
+environment:
+  contents:
+    packages:
+      - build-base
+      - busybox
+      - unzip
+      - zlib-dev
+      - readline-dev
+      - ncurses-dev
+
+pipeline:
+  - uses: fetch
+    with:
+      uri: https://www.sqlite.org/2026/sqlite-src-3550000.zip
+      expected-sha256: 253298b330bb5c78035db3334610b7aad3f03f92f6079a667ab22d58e3c91a8f
+      extract: false
+
+  - name: "extract..."
+    runs: |
+      unzip sqlite-src-3550000.zip
+
+  # 2026/12/28 16:20:20 INFO Checking for a suitable tcl...
+  # 2026/12/28 16:20:20 INFO Checking for tclsh9.1...no
+  # 2026/12/28 16:20:20 INFO Checking for tclsh9.0...no
+  # 2026/12/28 16:20:20 INFO Checking for tclsh8.6...no
+  # 2026/12/28 16:20:20 INFO Checking for tclsh...no
+  # 2026/12/28 16:20:20 WARN WARNING: [ sqlite-check-tcl ]: Cannot determine TCLLIBDIR.
+  # 2026/12/28 16:20:20 INFO
+  # 2026/12/28 16:20:20 INFO     WARNING: Cannot find a usable tclConfig.sh file.  Use
+  # 2026/12/28 16:20:20 INFO     --with-tcl=DIR to specify a directory where tclConfig.sh can be
+  # 2026/12/28 16:20:20 INFO     found.  SQLite does not use Tcl internally, but some optional
+  # 2026/12/28 16:20:20 INFO     components require Tcl, including tests and sqlite3_analyzer.
+  # 2026/12/28 16:20:20 INFO
+  # 2026/12/28 16:20:25 INFO ICU support is disabled.
+  # 2026/12/28 16:20:28 INFO Feature flags...
+  # 2026/12/28 16:20:28 INFO   - fts3
+  # 2026/12/28 16:20:28 INFO   + fts4
+  # 2026/12/28 16:20:28 INFO   + fts5
+  # 2026/12/28 16:20:28 INFO   - geopoly
+  # 2026/12/28 16:20:28 INFO   - rtree
+  # 2026/12/28 16:20:28 INFO   - rbu
+  # 2026/12/28 16:20:28 INFO   - session
+  # 2026/12/28 16:20:28 INFO   - update-limit
+  # 2026/12/28 16:20:28 INFO   - memsys5
+  # 2026/12/28 16:20:28 INFO   - memsys3
+  # 2026/12/28 16:20:28 INFO   - scanstatus
+  # 2026/12/28 16:20:28 INFO   - column-metadata
+  # 2026/12/28 16:20:28 INFO   - dbpage
+  # 2026/12/28 16:20:28 INFO   - dbstat
+  # 2026/12/28 16:20:28 INFO   - carray
+  # 2026/12/28 16:20:28 INFO   + json
+  - name: "configure..."
+    runs: |
+      set -x
+
+      cd sqlite-src-3550000
+
+      export CPPFLAGS="-D SQLITE_ENABLE_COLUMN_METADATA=1 \
+                       -D SQLITE_ENABLE_UNLOCK_NOTIFY=1   \
+                       -D SQLITE_ENABLE_DBSTAT_VTAB=1     \
+                       -D SQLITE_SECURE_DELETE=1"
+
+      ./configure --prefix=/usr \
+                  --disable-static \
+                  --enable-fts4 \
+                  --enable-fts5
+
+  - name: "make..."
+    runs: |
+      set -x
+
+      cd sqlite-src-3550000
+
+      make LDFLAGS.rpath="" V=1
+
+  - name: "make install..."
+    runs: |
+      set -x
+
+      cd sqlite-src-3550000
+
+      make install DESTDIR=${{targets.destdir}}
+
+subpackages:
+  - name: sqlite-dev
+    pipeline:
+      - uses: split/dev
+    dependencies:
+      runtime:
+        - sqlite=${{package.full-version}}
+    description: sqlite dev

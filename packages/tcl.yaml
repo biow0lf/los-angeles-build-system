@@ -32,13 +32,10 @@
 package:
   name: tcl
   version: "9.1.0"
-  epoch: 2
+  epoch: 3
   description: The Tcl scripting language
   copyright:
     - license: TCL
-  dependencies:
-    runtime:
-      - sqlite-libs
 
 environment:
   contents:

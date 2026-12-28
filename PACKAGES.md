@@ -50,7 +50,7 @@
 * automake -- DONE
 * openssl -- DONE
 * Libffi-3.8.3
-* Sqlite-3550000
+* sqlite -- DONE
 * mpdecimal -- DONE
 * python -- DONE
 * python-flit-core -- DONE

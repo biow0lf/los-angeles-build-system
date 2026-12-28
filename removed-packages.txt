@@ -165,3 +165,5 @@ bluez-cups
 bluez-meshctl
 
 py3.13-xcbgen
+sqlite-doc
+sqlite-libs

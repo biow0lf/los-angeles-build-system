@@ -179,6 +179,7 @@ packages:
   - findutils
   - procps-ng
   - psmisc
+  - sqlite
 
   # - sdl2_image
   # - supertux

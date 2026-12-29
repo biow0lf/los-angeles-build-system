@@ -4,7 +4,7 @@
 package:
   name: sqlite
   version: 3.55.0
-  epoch: 1
+  epoch: 2
   description: A C library that implements an SQL database engine
   url: https://www.sqlite.org
   copyright:
@@ -94,6 +94,8 @@ pipeline:
       cd sqlite-src-3550000
 
       make install DESTDIR=${{targets.destdir}}
+
+  - uses: strip
 
 subpackages:
   - name: sqlite-dev

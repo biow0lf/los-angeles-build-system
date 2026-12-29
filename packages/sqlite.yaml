@@ -4,12 +4,13 @@
 package:
   name: sqlite
   version: 3.55.0
-  epoch: 0
+  epoch: 1
   description: A C library that implements an SQL database engine
   url: https://www.sqlite.org
   copyright:
     - license: Public Domain
 
+# TODO: tcl-dev
 environment:
   contents:
     packages:
@@ -75,7 +76,8 @@ pipeline:
       ./configure --prefix=/usr \
                   --disable-static \
                   --enable-fts4 \
-                  --enable-fts5
+                  --enable-fts5 \
+                  --soname=legacy
 
   - name: "make..."
     runs: |

@@ -3,9 +3,9 @@
 
 package:
   name: labwc
-  version: 0.20.3
-  epoch: 3
-  description: "A Wayland window-stacking compositor"
+  version: 0.20.4
+  epoch: 0
+  description: A Wayland window-stacking compositor
   url: https://labwc.github.io/
   copyright:
     - license: GPL-2.0-only
@@ -33,11 +33,10 @@ environment:
       - cmocka-dev
 
 pipeline:
-  - uses: git-checkout
+  - uses: fetch
     with:
-      repository: https://github.com/labwc/labwc.git
-      tag: ${{package.version}}
-      expected-commit: e0a3970b0c70e321814e8004ff7c6dbc7aeaf884
+      uri: https://github.com/labwc/labwc/archive/refs/tags/0.20.4.tar.gz
+      expected-sha256: 5147d06c53fb685828b8f5893af5909096544687170c9c380a3f8a26597c41d0
 
   - uses: meson/configure
     with:

@@ -182,6 +182,7 @@ packages:
   - sqlite
   - adwaita-icon-theme
   - libevdev
+  - libei
 
   # - sdl2_image
   # - supertux

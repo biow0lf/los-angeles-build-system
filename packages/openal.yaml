@@ -1,10 +1,10 @@
 # SPDX-FileCopyrightText: 2026 Igor Zubkov <igor.zubkov@gmail.com>
-# SPDX-License-Identifier: MIT
+# SPDX-License-Identifier: 0BSD
 
 package:
   name: openal
   version: 1.25.2
-  epoch: 1
+  epoch: 2
   description: "Cross-platform 3D audio library, software implementation"
   url: https://github.com/kcat/openal-soft
   copyright:
@@ -23,6 +23,7 @@ environment:
       - zlib-dev
       - jack-dev
       - cmake
+      - libsndfile-dev
 
 pipeline:
   - uses: fetch
@@ -30,8 +31,10 @@ pipeline:
       uri: https://github.com/kcat/openal-soft/archive/refs/tags/1.25.2.tar.gz
       expected-sha256: fb27e5839aa11f0e5b9d33756965291fad5d6909ab928ea1f796f4a1a6877894
 
-  # 2026/12/04 04:24:56 INFO -- Could NOT find SndFile (missing: SNDFILE_LIBRARY SNDFILE_INCLUDE_DIR)
   - uses: cmake/configure
+    with:
+      opts: |
+        -Wno-author
 
   - uses: cmake/build
 

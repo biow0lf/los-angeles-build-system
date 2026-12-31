@@ -180,6 +180,7 @@ packages:
   - procps-ng
   - psmisc
   - sqlite
+  - adwaita-icon-theme
 
   # - sdl2_image
   # - supertux

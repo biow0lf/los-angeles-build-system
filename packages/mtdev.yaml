@@ -1,0 +1,46 @@
+# SPDX-FileCopyrightText: 2026 Igor Zubkov <igor.zubkov@gmail.com>
+# SPDX-License-Identifier: 0BSD
+
+package:
+  name: mtdev
+  version: 1.1.7
+  epoch: 7
+  description: A stand-alone library which transforms all variants of kernel MT events to the slotted type B protocol
+  url: https://bitmath.org/code/mtdev/
+  copyright:
+    - license: MIT
+
+environment:
+  contents:
+    packages:
+      - build-base
+      - busybox
+
+pipeline:
+  - uses: fetch
+    with:
+      uri: https://bitmath.se/org/code/mtdev/mtdev-1.1.7.tar.bz2
+      expected-sha256: a107adad2101fecac54ac7f9f0e0a0dd155d954193da55c2340c97f2ff1d814e
+
+  - uses: autoconf/configure
+    with:
+      opts: |
+        --disable-silent-rules \
+        --disable-dependency-tracking \
+        --disable-static \
+        --enable-shared
+
+  - uses: autoconf/make
+
+  - uses: autoconf/make-install
+
+  - uses: strip
+
+subpackages:
+  - name: mtdev-dev
+    pipeline:
+      - uses: split/dev
+    dependencies:
+      runtime:
+        - mtdev=${{package.full-version}}
+    description: mtdev dev

@@ -167,3 +167,5 @@ bluez-meshctl
 py3.13-xcbgen
 sqlite-doc
 sqlite-libs
+libevdev-doc
+libevdev-tools

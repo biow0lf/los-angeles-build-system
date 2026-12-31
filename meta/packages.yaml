@@ -181,6 +181,7 @@ packages:
   - psmisc
   - sqlite
   - adwaita-icon-theme
+  - libevdev
 
   # - sdl2_image
   # - supertux
